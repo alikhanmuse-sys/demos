@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d20">
+<title>A Birthday Wish for Hamayal Zeb</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--pink:#ff83b5;--gold:#ffe0a0;--lav:#bca8ff;--white:#fff8fc}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow:hidden;color:var(--white);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 0%,#422653 0%,#201831 42%,#100d20 82%)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:43px 43px}
+.glow{position:fixed;width:390px;height:390px;border-radius:50%;filter:blur(100px);opacity:.17;pointer-events:none;background:#ff5d9e;top:5%;left:-210px;animation:glow 9s ease-in-out infinite alternate}
+.glow.two{background:#8064ff;left:auto;right:-220px;top:auto;bottom:0}
+@keyframes glow{to{transform:translate(80px,35px) scale(1.2)}}
+main{position:relative;z-index:1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:42px 22px 58px}
+.page{display:none;width:min(760px,100%);text-align:center;animation:enter .8s ease both;margin:auto;padding:18px 0 28px}
+.page.active{display:block}
+@keyframes enter{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+.kicker{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#e5c8df;margin-bottom:22px}
+h1,h2{font-family:'Playfair Display',serif;font-weight:600}
+h1{font-size:clamp(49px,10vw,88px);line-height:1.05;letter-spacing:-2px;margin:0;background:linear-gradient(115deg,#fff 10%,#ffc0dc 52%,#ffe5a8 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(34px,7vw,54px);color:#ffe1ef;margin:0 0 18px}
+.name{font:500 clamp(27px,5vw,40px) 'Playfair Display',serif;color:#f4d8e9;margin:17px 0 22px}
+.lead{max-width:580px;margin:0 auto;color:#d4c8dc;line-height:2.05;font-size:16px;overflow-wrap:anywhere}
+.panel{max-width:660px;margin:0 auto;padding:42px 38px;border:1px solid #ffffff25;border-radius:27px;background:linear-gradient(140deg,#ffffff13,#ffffff06);box-shadow:0 25px 80px #0003;backdrop-filter:blur(14px);overflow:visible}
+.dua{color:#ffe2b0;font-size:17px;line-height:2.15;margin:22px auto 0;max-width:570px;overflow-wrap:anywhere}
+.arabic{font-family:serif;font-size:25px;line-height:1.9;color:#f8d6ed;margin:20px 0}
+.controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:32px}
+button{font:600 14px 'DM Sans',sans-serif;border:0;border-radius:30px;padding:14px 24px;cursor:pointer;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 10px 30px #ed78b344}
+.primary{background:linear-gradient(110deg,#ff83b5,#c4a0ff);color:#28162b}
+.secondary{background:#ffffff0c;border:1px solid #ffffff35;color:#fff}
+.cake-wrap{width:190px;height:190px;position:relative;margin:48px auto 0;display:flex;align-items:flex-end;justify-content:center;animation:bob 4s ease-in-out infinite}
+.cake{width:160px;height:86px;margin:0;position:relative;border-radius:12px 12px 18px 18px;background:linear-gradient(145deg,#ffc5dc,#e987b5);box-shadow:inset 0 -10px #d96e9e,0 18px 35px #0005}
+.cake-top{position:absolute;left:0;top:-13px;width:100%;height:27px;border-radius:50%;background:#fff0f6;box-shadow:inset 0 -5px #f3b1cf}
+.cake-drip{position:absolute;top:8px;left:25px;width:13px;height:22px;border-radius:0 0 10px 10px;background:#fff0f6;box-shadow:37px 4px #fff0f6,77px -1px #fff0f6,112px 5px #fff0f6}
+.cake-plate{position:absolute;bottom:-10px;width:184px;height:14px;border-radius:50%;background:linear-gradient(90deg,#c9b8e9,#fff0f6,#b7a3d9);box-shadow:0 8px 16px #0004}
+
+.cake:before{content:"";position:absolute;top:-13px;left:0;width:100%;height:27px;border-radius:50%;background:#fff0f6;box-shadow:inset 0 -5px #f3b1cf}
+.candle{position:absolute;width:9px;height:40px;left:calc(50% - 4px);top:-53px;border-radius:4px;background:repeating-linear-gradient(135deg,#fff 0 5px,#a98aff 5px 10px);z-index:2}
+.flame{position:absolute;left:-4px;top:-22px;width:16px;height:22px;border-radius:50%;background:radial-gradient(ellipse at 50% 70%,#fff8b0 0 20%,#ffb34d 45%,#ff6b5e 75%,transparent 77%);filter:drop-shadow(0 0 9px #ffbb55);animation:flicker .6s infinite alternate}
+@keyframes flicker{to{transform:rotate(7deg) scale(.86)}}@keyframes bob{50%{transform:translateY(-8px)}}
+.balloon{position:fixed;bottom:-100px;width:43px;height:55px;border-radius:50%;z-index:0;pointer-events:none;box-shadow:inset -8px -7px #00000012,inset 7px 5px #ffffff35;animation:rise linear forwards}
+.balloon:before{content:"";position:absolute;bottom:-7px;left:17px;border-left:4px solid transparent;border-right:4px solid transparent;border-top:9px solid var(--c)}
+.balloon:after{content:"";position:absolute;top:61px;left:20px;height:65px;width:1px;background:#ffffff70}
+@keyframes rise{to{transform:translateY(-125vh) rotate(12deg);opacity:0}}
+.heart{position:fixed;bottom:-50px;font-size:23px;z-index:0;pointer-events:none;animation:rise linear forwards;filter:drop-shadow(0 0 8px #ff78ad66)}
+.confetti{position:fixed;top:-15px;width:8px;height:13px;z-index:4;pointer-events:none;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.small{font-size:12px;color:#a99bb5;margin-top:22px}
+@media(max-width:520px){
+ html,body{width:100%;height:100%;min-height:100%;overflow:hidden}
+ main{width:100%;height:100svh;min-height:100svh;padding:10px 14px;align-items:center;justify-content:center;overflow:hidden}
+ .page{width:100%;max-height:100%;padding:0;margin:auto;overflow:visible}
+ .kicker{font-size:9px;letter-spacing:2px;margin-bottom:12px}
+ h1{font-size:clamp(39px,10vw,58px);letter-spacing:-1.5px}
+ h2{font-size:clamp(27px,7vw,36px);margin-bottom:10px}
+ .name{font-size:clamp(22px,5.5vw,30px);margin:10px 0 12px}
+ .lead{font-size:clamp(12px,3.35vw,14px);line-height:1.65;max-width:100%}
+ .panel{width:100%;max-height:calc(100svh - 90px);padding:19px 17px;margin:0 auto;overflow:hidden}
+ .dua{font-size:clamp(12px,3.25vw,14px);line-height:1.65;margin:10px auto 0}
+ .arabic{font-size:19px;line-height:1.5;margin:10px 0}
+ .controls{gap:8px;margin-top:15px}
+ button{font-size:12px;padding:11px 16px}
+ .small{font-size:10px;margin-top:12px}
+ .cake-wrap{width:135px;height:125px;margin:24px auto 0}
+ .cake{width:125px;height:65px}
+ .cake-plate{width:145px;height:11px}
+ .cake-top{top:-10px;height:21px}
+ .cake-drip{top:6px;left:20px;transform:scale(.82);transform-origin:top left}
+ .candle{height:30px;top:-40px}
+ .flame{top:-19px;transform:scale(.85)}
+}
+@media(max-width:380px){
+ .panel{padding:15px 14px}
+ .dua{font-size:11.5px;line-height:1.55}
+ .arabic{font-size:17px;margin:7px 0}
+ .controls{margin-top:11px}
+ button{padding:10px 13px;font-size:11px}
+}
+@media(max-height:700px) and (max-width:520px){
+ .kicker{margin-bottom:8px}
+ .panel{padding:14px 15px}
+ .dua{line-height:1.5;margin-top:8px}
+ .arabic{margin:6px 0}
+ .controls{margin-top:10px}
+ .cake-wrap{margin-top:15px;height:110px}
+ .small{margin-top:8px}
+}.page{padding-top:14px}}
+</style>
+</head>
+<body>
+<div class="glow"></div><div class="glow two"></div>
+<main>
+<section class="page active" id="page1">
+  <div class="kicker">A little moment made just for you</div>
+  <h1>Happy Birthday</h1>
+  <div class="name">Dear Hamayal Zeb</div>
+  <p class="lead">Today is your day. A day to celebrate your smile, your beautiful heart, and the wonderful person you are.</p>
+  <div class="cake-wrap" aria-label="Decorative birthday cake">
+    <div class="cake-plate"></div>
+    <div class="cake"><div class="cake-top"></div><div class="cake-drip"></div><div class="candle"><div class="flame"></div></div></div>
+  </div>
+  <div class="controls"><button class="primary" onclick="nextPage()">Begin your wishes ♡</button></div>
+  <div class="small">A special birthday surprise awaits</div>
+</section>
+
+<section class="page" id="page2">
+  <div class="kicker">A wish from the heart</div>
+  <div class="panel">
+    <h2>For You, Hamayal Zeb</h2>
+    <p class="lead">May this new year of your life bring you beautiful beginnings, unforgettable memories, endless smiles, and success in everything you set your heart on.</p>
+    <p class="lead" style="margin-top:17px">May you always find reasons to smile, strength in difficult moments, and people who make life even more beautiful.</p>
+    <div class="name" style="font-size:23px;margin-bottom:0">You deserve all the happiness in the world ♡</div>
+  </div>
+  <div class="controls">
+    <button class="secondary" onclick="previousPage()">Go Back</button>
+    <button class="primary" onclick="nextPage()">A special dua for you ✨</button>
+  </div>
+</section>
+
+<section class="page" id="page3">
+  <div class="kicker">A prayer for your beautiful life</div>
+  <div class="panel">
+    <h2>May Allah Bless You</h2>
+    <p class="dua">May Allah bless you with good health, endless happiness, peace of heart, and success in this life and the Hereafter. May He make every difficult path easy for you, protect you from every harm, accept your prayers, and grant you everything that is best for you.</p>
+    <p class="dua">May your home always be filled with love, your heart with contentment, and your life with countless blessings and barakah.</p>
+    <div class="arabic">آمِين يَا رَبَّ الْعَالَمِينَ</div>
+    <div class="name" style="font-size:23px;margin:0">Ameen ♡</div>
+  </div>
+  <div class="controls">
+    <button class="secondary" onclick="previousPage()">Go Back</button>
+    <button class="primary" onclick="nextPage()">One last surprise 🎈</button>
+  </div>
+</section>
+
+<section class="page" id="page4">
+  <div class="kicker">Let the celebration begin</div>
+  <h1>Keep Shining</h1>
+  <div class="name">Hamayal Zeb ♡</div>
+  <p class="lead">May the year ahead be as lovely and special as you are. Keep smiling and keep making beautiful memories.</p>
+  <div class="controls">
+    <button class="primary" onclick="celebrate()">Celebrate! 🎉</button>
+    <button class="secondary" onclick="showPage(1)">Start Again</button>
+  </div>
+  <div class="small">Made with love, just for you</div>
+</section>
+</main>
+<script>
+let current=1;
+function showPage(n){
+ current=n;
+ document.querySelectorAll('.page').forEach((p,i)=>p.classList.toggle('active',i===n-1));
+ if(n===2){for(let i=0;i<4;i++)setTimeout(makeHeart,i*180)}
+ if(n===3){for(let i=0;i<5;i++)setTimeout(makeHeart,i*160)}
+ if(n===4)celebrate();
+}
+function nextPage(){showPage(Math.min(4,current+1))}
+function previousPage(){showPage(Math.max(1,current-1))}
+const palette=['#ff83b5','#ad91ff','#ffd078','#79d8d0','#ff9b82'];
+function makeBalloon(){
+ const e=document.createElement('div');e.className='balloon';const c=palette[Math.floor(Math.random()*palette.length)];e.style.setProperty('--c',c);e.style.background=c;e.style.left=Math.random()*96+'vw';e.style.animationDuration=(8+Math.random()*6)+'s';e.style.transform='scale('+(0.7+Math.random()*.5)+')';document.body.appendChild(e);setTimeout(()=>e.remove(),15000)
+}
+function makeHeart(){
+ const e=document.createElement('div');e.className='heart';e.textContent=Math.random()>.5?'♥':'♡';e.style.left=Math.random()*98+'vw';e.style.color=palette[Math.floor(Math.random()*palette.length)];e.style.animationDuration=(6+Math.random()*4)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),11000)
+}
+let birthdayAudio;
+function playFireworkSound(){
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  birthdayAudio=birthdayAudio||new AC();if(birthdayAudio.state==='suspended')birthdayAudio.resume();
+  const t=birthdayAudio.currentTime;
+  // Rising whistle
+  const osc=birthdayAudio.createOscillator(),og=birthdayAudio.createGain();
+  osc.type='sine';osc.frequency.setValueAtTime(380,t);osc.frequency.exponentialRampToValueAtTime(1250,t+.42);
+  og.gain.setValueAtTime(.0001,t);og.gain.exponentialRampToValueAtTime(.10,t+.12);og.gain.exponentialRampToValueAtTime(.0001,t+.5);
+  osc.connect(og);og.connect(birthdayAudio.destination);osc.start(t);osc.stop(t+.52);
+  // Sparkling burst made from filtered noise
+  const dur=.85,buf=birthdayAudio.createBuffer(1,Math.floor(birthdayAudio.sampleRate*dur),birthdayAudio.sampleRate),a=buf.getChannelData(0);
+  for(let i=0;i<a.length;i++)a[i]=(Math.random()*2-1)*Math.pow(1-i/a.length,2.1);
+  const src=birthdayAudio.createBufferSource(),filter=birthdayAudio.createBiquadFilter(),gain=birthdayAudio.createGain();
+  src.buffer=buf;filter.type='highpass';filter.frequency.value=850;
+  gain.gain.setValueAtTime(.0001,t+.4);gain.gain.exponentialRampToValueAtTime(.2,t+.47);gain.gain.exponentialRampToValueAtTime(.0001,t+1.2);
+  src.connect(filter);filter.connect(gain);gain.connect(birthdayAudio.destination);src.start(t+.4);src.stop(t+1.22);
+ }catch(err){/* Browser audio may be unavailable. */}
+}
+function launchFireworks(){
+ const canvas=document.createElement('canvas');canvas.style.cssText='position:fixed;inset:0;width:100%;height:100%;z-index:8;pointer-events:none';document.body.appendChild(canvas);
+ const ctx=canvas.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2);
+ canvas.width=innerWidth*dpr;canvas.height=innerHeight*dpr;ctx.scale(dpr,dpr);
+ const particles=[],palette=['#ff83b5','#ffd078','#bca8ff','#79d8d0','#ffffff','#ff9b82'];
+ function burst(){const x=innerWidth*(.12+Math.random()*.76),y=innerHeight*(.12+Math.random()*.42),color=palette[Math.floor(Math.random()*palette.length)];
+  for(let i=0;i<85;i++){const angle=Math.PI*2*i/85,speed=1.2+Math.random()*4.2;particles.push({x,y,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed,life:65+Math.random()*20,max:85,color,r:1+Math.random()*2});}}
+ let frame=0;function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);
+  for(let i=particles.length-1;i>=0;i--){const q=particles[i];q.x+=q.vx;q.y+=q.vy;q.vy+=.035;q.vx*=.99;q.vy*=.99;q.life--;
+   ctx.globalAlpha=Math.max(0,q.life/q.max);ctx.fillStyle=q.color;ctx.beginPath();ctx.arc(q.x,q.y,q.r,0,Math.PI*2);ctx.fill();if(q.life<=0)particles.splice(i,1);}
+  ctx.globalAlpha=1;frame++;if(frame%23===1&&frame<175)burst();if(frame<270||particles.length)requestAnimationFrame(draw);else canvas.remove();}
+ burst();draw();
+}
+function celebrate(){
+ playFireworkSound();launchFireworks();
+ for(let i=0;i<22;i++)setTimeout(makeBalloon,i*140);
+ for(let i=0;i<18;i++)setTimeout(makeHeart,i*120);
+ for(let i=0;i<100;i++){const e=document.createElement('i');e.className='confetti';e.style.left=Math.random()*100+'vw';e.style.background=palette[i%palette.length];e.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),4500)}
+}
+setInterval(()=>{if(Math.random()>.4)makeHeart()},3000);
+</script>
+</body>
+</html>
