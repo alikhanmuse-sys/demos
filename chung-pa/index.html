@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chung Pa Chinese Restaurant — Saddar &amp; Rafay Mall, Rawalpindi</title>
+<meta name="description" content="Concept demo website for Chung Pa Chinese Restaurant, Rawalpindi. Soups, chow mein, Manchurian and family deals at Saddar and Rafay Mall.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17100c; --coal:#211712; --cream:#f7efe3; --paper:#fffaf1;
+  --red:#b3261e; --red-dark:#7e1712; --gold:#c99a3c; --muted:#7a6a5c;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;line-height:1.05}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.95rem 1.7rem;border-radius:999px;font-weight:800;font-size:.92rem;transition:.25s;border:1px solid transparent;cursor:pointer}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(247,239,227,.55);color:var(--cream)}
+.btn-ghost:hover{background:rgba(247,239,227,.12)}
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:.3s}
+header.scrolled{background:rgba(23,16,12,.92);backdrop-filter:blur(10px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:1.05rem 0;color:var(--cream)}
+.logo{display:flex;align-items:center;gap:.8rem}
+.logo-mark{width:44px;height:44px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--gold)}
+.logo b{font-family:'Cormorant Garamond',serif;font-size:1.55rem;letter-spacing:.04em;display:block;line-height:1}
+.logo small{letter-spacing:.28em;text-transform:uppercase;font-size:.58rem;color:#d8c7ab}
+.nav-links{display:flex;gap:2rem;font-size:.88rem;font-weight:700}
+.nav-links a{opacity:.88}.nav-links a:hover{opacity:1;color:var(--gold)}
+.nav .btn{padding:.65rem 1.3rem}
+@media(max-width:820px){.nav-links{display:none}}
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);position:relative;
+  background:linear-gradient(180deg,rgba(23,16,12,.45),rgba(23,16,12,.25) 40%,rgba(23,16,12,.92)),
+  url('https://images.unsplash.com/photo-1563245372-f21724e3856d?w=2000&q=80') center/cover}
+.hero-inner{padding:9rem 0 4.5rem;width:100%}
+.hero h1{font-size:clamp(3.4rem,9vw,7.2rem);font-weight:600;max-width:12ch}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{max-width:34rem;margin:1.4rem 0 2rem;color:#eadfcb;font-size:1.05rem}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-meta{display:flex;gap:2.6rem;flex-wrap:wrap;margin-top:3.2rem;padding-top:1.6rem;border-top:1px solid rgba(247,239,227,.25)}
+.hero-meta div b{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--gold);display:block;line-height:1}
+.hero-meta div span{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#d8c7ab}
+/* marquee */
+.marquee{background:var(--red);color:#ffe9d6;overflow:hidden;padding:.8rem 0;font-family:'Cormorant Garamond',serif;font-size:1.25rem;letter-spacing:.06em}
+.marquee-track{display:flex;gap:3rem;width:max-content;animation:scroll 26s linear infinite;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:6.5rem 0}
+.sec-head{max-width:42rem;margin-bottom:3rem}
+.sec-head h2{font-size:clamp(2.4rem,5vw,3.6rem);margin:.7rem 0 .8rem}
+.sec-head p{color:var(--muted)}
+/* signatures */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 18px 45px rgba(60,35,15,.10);transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card img{height:230px;width:100%;object-fit:cover}
+.card-body{padding:1.6rem}
+.card-body h3{font-size:1.7rem;margin-bottom:.4rem}
+.card-body p{color:var(--muted);font-size:.94rem}
+.tag{display:inline-block;background:#fbeedd;color:var(--red-dark);font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;margin-bottom:.8rem}
+/* menu */
+.menu-sec{background:var(--ink);color:var(--cream)}
+.menu-sec .sec-head p{color:#cbb99d}
+.tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2.4rem}
+.tab{background:transparent;border:1px solid rgba(247,239,227,.35);color:var(--cream);padding:.65rem 1.35rem;border-radius:999px;font-family:inherit;font-weight:700;cursor:pointer;transition:.25s}
+.tab.active,.tab:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem 3.5rem}
+@media(max-width:820px){.menu-grid{grid-template-columns:1fr}}
+.menu-item{display:flex;justify-content:space-between;gap:1rem;padding:1.05rem 0;border-bottom:1px dashed rgba(247,239,227,.22)}
+.menu-item h3{font-size:1.45rem;font-weight:600}
+.menu-item p{color:#cbb99d;font-size:.9rem}
+.menu-item .dot{color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:1.3rem;white-space:nowrap}
+.menu-note{margin-top:2rem;color:#cbb99d;font-size:.9rem}
+/* deals */
+.deals{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+@media(max-width:820px){.deals{grid-template-columns:1fr}}
+.deal{border-radius:24px;padding:2.4rem;color:var(--cream);position:relative;overflow:hidden}
+.deal.a{background:linear-gradient(135deg,#8f1d16,#5d110c)}
+.deal.b{background:linear-gradient(135deg,#2b1c12,#17100c)}
+.deal h3{font-size:2.3rem;margin:.5rem 0 1rem}
+.deal ul{list-style:none;color:#eadfcb}
+.deal li{padding:.45rem 0;border-bottom:1px solid rgba(247,239,227,.16)}
+.deal li:last-child{border:0}
+.deal .btn{margin-top:1.6rem;background:var(--cream);color:var(--ink)}
+/* story */
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center}
+@media(max-width:900px){.story{grid-template-columns:1fr}}
+.story img{border-radius:26px;height:560px;width:100%;object-fit:cover}
+.story h2{font-size:clamp(2.4rem,5vw,3.6rem);margin:.7rem 0 1.1rem}
+.story p{color:var(--muted);margin-bottom:1rem}
+.story-stats{display:flex;gap:2.4rem;margin-top:2rem}
+.story-stats b{font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--red);display:block;line-height:1}
+.story-stats span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+/* branches */
+.branches{background:#f3e8d7}
+.branch-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+@media(max-width:820px){.branch-grid{grid-template-columns:1fr}}
+.branch{background:var(--paper);border-radius:24px;padding:2.3rem;box-shadow:0 14px 36px rgba(60,35,15,.08)}
+.branch h3{font-size:2.1rem;margin:.4rem 0 .6rem}
+.branch p{color:var(--muted)}
+.branch .row{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px dashed #e0cfb2;font-size:.94rem}
+.branch .row b{text-align:right}
+.branch .btn{margin-top:1.5rem}
+/* footer */
+footer{background:var(--ink);color:#cbb99d;padding:4rem 0 7rem;text-align:center}
+footer .serif{font-size:2.4rem;color:var(--cream)}
+footer p{font-size:.88rem;margin-top:.7rem}
+.demo-note{max-width:36rem;margin:1.6rem auto 0;font-size:.8rem;border:1px solid rgba(201,154,60,.45);border-radius:14px;padding:1rem;color:#e6d3ab}
+.sticky-call{position:fixed;left:50%;transform:translateX(-50%);bottom:1.1rem;z-index:60;box-shadow:0 14px 34px rgba(126,23,18,.4)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap nav">
+    <a class="logo" href="#top">
+      <span class="logo-mark">C</span>
+      <span><b>Chung Pa</b><small>Chinese Restaurant</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#signatures">Signatures</a>
+      <a href="#menu">Menu</a>
+      <a href="#deals">Family Deals</a>
+      <a href="#story">Our Story</a>
+      <a href="#branches">Branches</a>
+    </nav>
+    <a class="btn btn-red" href="tel:+92515700462">Call to Order</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Rawalpindi · Since 1989</p>
+      <h1>Saddar's table for <em>Chinese classics.</em></h1>
+      <p>Steaming soups, wok-tossed chow mein and the Manchurian Rawalpindi families have ordered for over three decades — now at Saddar and Rafay Mall.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="#menu">Explore the Menu</a>
+        <a class="btn btn-ghost" href="#branches">Find a Branch</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>1989</b><span>Serving since</span></div>
+        <div><b>2</b><span>Branches</span></div>
+        <div><b>4.0 ★</b><span>217 reviews</span></div>
+        <div><b>12–11</b><span>Open daily</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Hot &amp; Sour Soup ✦ Chicken Chow Mein ✦ Chicken Manchurian ✦ Special Fried Rice ✦ Mongolian Beef ✦ Sizzling Prawns ✦</span>
+      <span>Hot &amp; Sour Soup ✦ Chicken Chow Mein ✦ Chicken Manchurian ✦ Special Fried Rice ✦ Mongolian Beef ✦ Sizzling Prawns ✦</span>
+    </div>
+  </div>
+
+  <section id="signatures">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">House Signatures</p>
+        <h2>The dishes people come back for</h2>
+        <p>Pakistani-style Chinese, made the way Saddar likes it — generous, saucy and built for sharing.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1541696490-8744a5dc0228?w=1000&q=80" alt="Bowl of Chinese soup">
+          <div class="card-body">
+            <span class="tag">Start Here</span>
+            <h3>Chung Pa Special Soup</h3>
+            <p>The house bowl, alongside hot &amp; sour, Thai and chicken corn — the way every family order begins.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=1000&q=80" alt="Chicken chow mein noodles">
+          <div class="card-body">
+            <span class="tag">Most Loved</span>
+            <h3>Chicken Chow Mein</h3>
+            <p>Wok-tossed noodles with chicken and vegetables. Simple, smoky and consistently the table's favourite.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=1000&q=80" alt="Chicken Manchurian with fried rice">
+          <div class="card-body">
+            <span class="tag">Family Order</span>
+            <h3>Chicken Manchurian</h3>
+            <p>The classic sweet-sour gravy over special fried rice — order it for the middle of the table.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-sec" id="menu">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">The Menu</p>
+        <h2>From the wok, to your table</h2>
+        <p>A look at the favourites. Call either branch for today's complete menu and prices.</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="soups">Soups</button>
+        <button class="tab" data-tab="mains">Mains</button>
+        <button class="tab" data-tab="rice">Rice &amp; Noodles</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="menu-note">Prices change with the market, so we keep them off this page — one quick call gets you today's rates and deals.</p>
+    </div>
+  </section>
+
+  <section id="deals">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Family Deals</p>
+        <h2>One order, whole family sorted</h2>
+      </div>
+      <div class="deals">
+        <article class="deal a reveal">
+          <p class="eyebrow">For 2–3 Persons</p>
+          <h3>Budget Deal</h3>
+          <ul>
+            <li>Hot &amp; sour soup</li>
+            <li>Vegetable rice</li>
+            <li>Black pepper chicken</li>
+            <li>Finger fish</li>
+            <li>Drink included</li>
+          </ul>
+          <a class="btn" href="tel:+92515700462">Call Saddar Branch</a>
+        </article>
+        <article class="deal b reveal">
+          <p class="eyebrow">For 4–5 Persons</p>
+          <h3>Family Deal</h3>
+          <ul>
+            <li>Hot &amp; sour soup</li>
+            <li>Chicken chow mein</li>
+            <li>Egg fried rice</li>
+            <li>Finger fish &amp; chicken Manchurian</li>
+            <li>Drink included</li>
+          </ul>
+          <a class="btn" href="tel:+92515465083">Call Rafay Mall Branch</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" style="padding-top:1rem">
+    <div class="wrap story">
+      <img class="reveal" src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=1200&q=80" alt="Chinese dishes served for sharing">
+      <div class="reveal">
+        <p class="eyebrow">Our Story</p>
+        <h2>A Saddar institution since 1989</h2>
+        <p>Chung Pa began on Bank Road in 1989 and grew into the place Rawalpindi families choose for birthdays, family dinners and a proper Chinese spread — without the fuss.</p>
+        <p>Two branches, the same kitchen standards: soups that arrive steaming, noodles straight off the wok, and portions made for sharing.</p>
+        <div class="story-stats">
+          <div><b>35+</b><span>Years</span></div>
+          <div><b>2</b><span>Branches</span></div>
+          <div><b>217</b><span>Reviews</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="branches" id="branches">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Visit Us</p>
+        <h2>Two branches, one kitchen standard</h2>
+      </div>
+      <div class="branch-grid">
+        <article class="branch reveal">
+          <p class="eyebrow">Saddar</p>
+          <h3>Bank Road Branch</h3>
+          <p>163 Majeed Plaza, Bank Road, opposite City Center, Saddar, Rawalpindi.</p>
+          <div class="row"><span>Hours</span><b>12:00 pm – 11:00 pm daily</b></div>
+          <div class="row"><span>Phone</span><b>(051) 5700462</b></div>
+          <a class="btn btn-red" href="tel:+92515700462">Call Saddar</a>
+        </article>
+        <article class="branch reveal">
+          <p class="eyebrow">Mall Road</p>
+          <h3>Rafay Mall Branch</h3>
+          <p>3rd Floor, Rafay Mall, Mall Road, Rawalpindi.</p>
+          <div class="row"><span>Hours</span><b>12:00 pm – 11:00 pm daily</b></div>
+          <div class="row"><span>Phone</span><b>(051) 5465083</b></div>
+          <a class="btn btn-red" href="tel:+92515465083">Call Rafay Mall</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="serif">Chung Pa</p>
+    <p>Chinese Restaurant · Saddar &amp; Rafay Mall, Rawalpindi · Open daily 12 pm – 11 pm</p>
+    <p class="demo-note">Concept demo website prepared by Builder Digital to show what Chung Pa's own website could look like. Not the restaurant's official site — menu details and hours to be confirmed by the owner before launch.</p>
+  </div>
+</footer>
+
+<a class="btn btn-red sticky-call" href="tel:+92515700462">📞 Call to Order</a>
+
+<script>
+const MENU = {
+  soups: [
+    ["Chung Pa Special Soup","The house signature bowl."],
+    ["Hot & Sour Soup","Peppery, tangy, always ordered first."],
+    ["Special Hot & Sour Soup","The loaded version of the classic."],
+    ["Thai Soup","Aromatic and warming."],
+    ["Chicken Almond Soup","Mild, rich and comforting."],
+    ["Chicken Corn Soup","The family favourite for kids and elders alike."]
+  ],
+  mains: [
+    ["Chicken Manchurian","Sweet-sour gravy, best with fried rice."],
+    ["Mongolian Beef","Savoury beef, wok-seared."],
+    ["Black Pepper Chicken","Bold pepper heat, family-deal regular."],
+    ["Sizzling Prawns","Served hot and dramatic."],
+    ["Prawn Chop Suey","A Chung Pa old-school classic."],
+    ["Finger Fish","Crisp, golden, made for sharing."]
+  ],
+  rice: [
+    ["Chung Pa Special Fried Rice","The house rice, loaded."],
+    ["Chicken Chow Mein","Wok-tossed noodles, most-loved plate."],
+    ["Egg Fried Rice","Simple, smoky, goes with everything."],
+    ["Vegetable Rice","Light and fresh."],
+    ["Dumplings","Steamed and served hot."],
+    ["Family Deals","Soup, mains, rice and drink — sorted."]
+  ]
+};
+const grid = document.getElementById('menuGrid');
+function render(key){
+  grid.innerHTML = MENU[key].map(([name,desc]) =>
+    `<div class="menu-item"><div><h3>${name}</h3><p>${desc}</p></div><span class="dot">✦</span></div>`
+  ).join('');
+}
+render('soups');
+document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  t.classList.add('active');
+  render(t.dataset.tab);
+}));
+const header = document.getElementById('header');
+addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 40), {passive:true});
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
