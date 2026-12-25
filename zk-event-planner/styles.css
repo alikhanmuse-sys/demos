@@ -141,7 +141,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--green-bright);o
 .menu-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
 .menu-card-featured{border:2px solid var(--green-600)}
 .menu-media{position:relative}
-.menu-media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.menu-media{height:220px;overflow:hidden}.menu-media img{width:100%;height:220px;object-fit:cover;display:block}
 .menu-badge{
   position:absolute;top:14px;left:14px;background:var(--green-800);color:#fff;
   font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;
