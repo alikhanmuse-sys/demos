@@ -17,8 +17,23 @@ h2{font-size:clamp(32px,5vw,52px);text-align:center;margin:12px 0 14px}h2 em{col
 #splash{position:fixed;inset:0;z-index:200;background:#050403;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .9s,visibility .9s;cursor:pointer}
 #splash.gone{opacity:0;visibility:hidden}
 .mono{width:92px;height:92px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:34px;color:var(--gold2);animation:monoIn 1.4s ease both;box-shadow:0 0 60px rgba(201,162,75,.25),inset 0 0 30px rgba(201,162,75,.12)}
-#splash h1{letter-spacing:.34em;font-size:clamp(20px,4vw,34px);animation:fadeUp 1.2s .35s ease both;text-align:center;padding-left:.34em}
-#splash p{letter-spacing:.5em;text-transform:uppercase;font-size:10px;color:var(--gold);animation:fadeUp 1.2s .65s ease both;padding-left:.5em}
+#splash h1{letter-spacing:.34em;font-size:clamp(20px,4vw,34px);animation:fadeUp 1.1s 1.15s ease both;text-align:center;padding-left:.34em}
+#splash p{letter-spacing:.5em;text-transform:uppercase;font-size:10px;color:var(--gold);animation:fadeUp 1.1s 1.45s ease both;padding-left:.5em}
+.perfumeLoader{position:relative;width:120px;height:158px;display:flex;flex-direction:column;align-items:center;animation:fadeUp .8s ease both}
+.loadCap{width:34px;height:26px;border:1px solid var(--gold);border-bottom:none;background:linear-gradient(120deg,#2a2113,#0d0a06);position:relative;z-index:2}
+.loadCap:before{content:"";position:absolute;top:7px;right:-9px;width:9px;height:7px;background:var(--gold)}
+.loadNeck{width:18px;height:12px;border-inline:1px solid var(--gold);background:#0d0a06}
+.loadBody{position:relative;width:84px;height:112px;border:1px solid var(--gold);border-radius:14px 14px 10px 10px;overflow:hidden;background:rgba(201,162,75,.05);box-shadow:0 0 54px rgba(201,162,75,.28),inset 0 0 24px rgba(201,162,75,.12)}
+.loadFill{position:absolute;left:0;right:0;bottom:0;height:6%;background:linear-gradient(180deg,#f4dc96,#c9a24b 55%,#8a6824);animation:fillBottle 1.9s .25s ease forwards}
+.loadFill:before{content:"";position:absolute;top:-7px;left:-20%;width:140%;height:14px;border-radius:50%;background:rgba(244,220,150,.75);animation:slosh 1.1s ease-in-out infinite alternate}
+.loadBody span{position:absolute;inset:0;display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:27px;letter-spacing:.08em;color:#fff3d2;text-shadow:0 2px 14px rgba(0,0,0,.75);opacity:0;animation:logoAppear .8s 1.35s ease forwards}
+.spray{position:absolute;top:2px;left:76px;width:8px;height:8px;z-index:3}
+.spray i{position:absolute;left:0;top:0;width:5px;height:5px;border-radius:50%;background:radial-gradient(circle,#fff0bd,rgba(201,162,75,0));opacity:0;animation:mist 1.15s ease-out infinite}
+.spray i:nth-child(2){animation-delay:.18s}.spray i:nth-child(3){animation-delay:.36s}.spray i:nth-child(4){animation-delay:.54s}.spray i:nth-child(5){animation-delay:.72s}
+@keyframes fillBottle{to{height:84%}}
+@keyframes slosh{from{transform:translateX(-4%) rotate(-2deg)}to{transform:translateX(4%) rotate(2deg)}}
+@keyframes mist{0%{opacity:0;transform:translate(0,0) scale(.5)}25%{opacity:.95}100%{opacity:0;transform:translate(48px,-22px) scale(2.6)}}
+@keyframes logoAppear{from{opacity:0;transform:scale(.82)}to{opacity:1;transform:none}}
 @keyframes monoIn{from{opacity:0;transform:scale(.8) rotate(-6deg)}to{opacity:1;transform:none}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 /* header */
@@ -37,8 +52,7 @@ nav{display:flex;gap:26px}nav a{letter-spacing:.18em;text-transform:uppercase;fo
 .hero p{color:var(--mut);font-weight:300;line-height:1.8;max-width:520px;margin-bottom:30px}
 .heroBtns{display:flex;gap:14px;flex-wrap:wrap}.heroMeta{display:flex;gap:34px;margin-top:42px}.heroMeta b{font-family:"Playfair Display",serif;font-size:24px;color:var(--gold2);display:block}.heroMeta span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
 .bottleWrap{position:relative;display:grid;place-items:center}
-.bottle{width:min(430px,86vw);aspect-ratio:4/5;background:var(--hero) center/cover;border:1px solid rgba(201,162,75,.45);border-radius:210px 210px 18px 18px;box-shadow:0 40px 90px rgba(0,0,0,.7),0 0 80px rgba(201,162,75,.22);animation:float 6s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-.4deg)}50%{transform:translateY(-18px) rotate(.4deg)}}
+.bottle{width:min(430px,86vw);aspect-ratio:4/5;background:var(--hero) center/cover;border:1px solid rgba(201,162,75,.45);border-radius:210px 210px 18px 18px;box-shadow:0 40px 90px rgba(0,0,0,.7),0 0 80px rgba(201,162,75,.22)}
 .ring{position:absolute;width:min(520px,96vw);aspect-ratio:1;border:1px solid rgba(201,162,75,.28);border-radius:50%;animation:spin 36s linear infinite}
 .ring:before{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;background:var(--gold2);border-radius:50%;box-shadow:0 0 18px var(--gold)}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -99,7 +113,7 @@ footer .brand{justify-content:center;margin-bottom:14px}
 @media(max-width:540px){.grid4{grid-template-columns:1fr}.brand b{font-size:13px}section{padding:62px 0}.gal{grid-auto-rows:165px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#splash{display:none}}
 </style></head><body class="lock">
-<div id="splash" role="button" aria-label="Enter Imperial Scents"><div class="mono">IS</div><h1>IMPERIAL SCENTS</h1><p>Premium Perfumes</p></div>
+<div id="splash" role="button" aria-label="Enter Imperial Scents"><div class="perfumeLoader" aria-hidden="true"><div class="spray"><i></i><i></i><i></i><i></i><i></i></div><div class="loadCap"></div><div class="loadNeck"></div><div class="loadBody"><div class="loadFill"></div><span>IS</span></div></div><h1>IMPERIAL SCENTS</h1><p>Premium Perfumes</p></div>
 <header><div class="nav"><a class="brand" href="#top"><span class="m">IS</span><span><b>IMPERIAL SCENTS</b><small>PREMIUM PERFUMES</small></span></a>
 <button id="menuBtn">MENU</button><nav id="nav"><a href="#collection">Collection</a><a href="#categories">Men &amp; Women</a><a href="#why">Why Us</a><a href="#gallery">Gallery</a><a href="#order">Order</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top">
@@ -134,7 +148,7 @@ footer .brand{justify-content:center;margin-bottom:14px}
 </div></div></section>
 
 <section id="gallery" style="background:#0a0806"><div class="wrap"><p class="label reveal">Gallery</p><h2 class="reveal">Moments in <em>Gold</em></h2><p class="sub reveal">A glimpse of the moods inside the collection.</p>
-<div class="gal reveal"><div class="big evening"></div><div class="citrus"></div><div class="floral"></div><div class="oud"></div><div class="floral" style="background-position:bottom"></div><div class="citrus" style="background-position:top"></div></div>
+<div class="gal reveal"><div class="big evening"></div><div class="citrus"></div><div class="floral"></div><div class="oud"></div><div class="floral" style="background-position:bottom"></div></div>
 <p class="note">Concept imagery for this demo. The final website will feature Imperial Scents' own product photography.</p></div></section>
 
 <section id="order"><div class="wrap"><p class="label reveal">Ordering</p><h2 class="reveal">Three Steps to <em>Your Scent</em></h2><p class="sub reveal">No complicated checkout. One message is all it takes.</p>
@@ -174,7 +188,7 @@ footer .brand{justify-content:center;margin-bottom:14px}
 // splash
 var splash=document.getElementById('splash');
 function enter(){if(!splash||splash.classList.contains('gone'))return;splash.classList.add('gone');document.body.classList.remove('lock');setTimeout(function(){splash.remove()},1000)}
-splash.addEventListener('click',enter);setTimeout(enter,2400);
+splash.addEventListener('click',enter);setTimeout(enter,3200);
 // particles
 var box=document.getElementById('particles');
 for(var i=0;i<42;i++){var s=document.createElement('span');s.className='particle';var sz=2+Math.random()*5;
