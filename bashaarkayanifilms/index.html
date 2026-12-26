@@ -96,10 +96,10 @@ section[id]{scroll-margin-top:92px}
 .carousel::-webkit-scrollbar{display:none;width:0;height:0}
 .carousel.dragging{cursor:grabbing;scroll-behavior:auto;scroll-snap-type:none;user-select:none}
 .carousel img{-webkit-user-drag:none;user-select:none}
-.car-btn{position:absolute;top:42%;z-index:5;width:42px;height:42px;border:1px solid #c6a15b;background:rgba(5,4,3,.82);color:#c6a15b;font-size:1.35rem;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .3s,color .3s,opacity .3s;backdrop-filter:blur(3px)}
+.carousel{position:relative;z-index:1}.carousel-wrap{isolation:isolate}.carousel-wrap::before,.carousel-wrap::after{pointer-events:none!important}.car-btn{position:absolute;top:42%;z-index:30;pointer-events:auto;width:42px;height:42px;border:1px solid #c6a15b;background:rgba(5,4,3,.82);color:#c6a15b;font-size:1.35rem;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .3s,color .3s,opacity .3s;backdrop-filter:blur(3px)}
 .car-btn:hover{background:#c6a15b;color:#111}
 .car-btn.prev{left:-8px}.car-btn.next{right:-8px}
-.car-btn:disabled{opacity:.28;cursor:default;background:rgba(5,4,3,.82);color:#c6a15b}
+.car-btn.at-end{opacity:.55;cursor:default;background:rgba(5,4,3,.82);color:#c6a15b}
 @media(max-width:760px){.car-btn{width:36px;height:36px}.car-btn.prev{left:-4px}.car-btn.next{right:-4px}section[id]{scroll-margin-top:84px}}
 @media(prefers-reduced-motion:reduce){.carousel{scroll-behavior:auto}}
 </style><noscript><style>html,body{overflow:auto!important}#splash{display:none}.hero,.hero .cap{opacity:1!important;transform:none!important}</style></noscript></head><body class=locked>
@@ -201,16 +201,28 @@ function enterSite(btn){
   function maxScroll(){return Math.max(0,car.scrollWidth-car.clientWidth)}
   function syncArrows(){
     var m=maxScroll();
-    prev.disabled=car.scrollLeft<=2;
-    next.disabled=car.scrollLeft>=m-2;
+    prev.classList.toggle('at-end',car.scrollLeft<=2);
+    next.classList.toggle('at-end',car.scrollLeft>=m-2);
+    prev.disabled=false; next.disabled=false;
   }
   function step(dir){
-    var card=car.querySelector('.card');
-    var amt=card?card.getBoundingClientRect().width+22:car.clientWidth*.8;
-    car.scrollBy({left:dir*amt,behavior:reduced?'auto':'smooth'});
+    var cards=[].slice.call(car.querySelectorAll('.card'));
+    var m=maxScroll(); if(!cards.length||m<=0)return;
+    var cur=car.scrollLeft, target;
+    if(dir>0&&cur>=m-4){target=0}
+    else if(dir<0&&cur<=4){target=m}
+    else if(dir>0){
+      var nxt=cards.filter(function(c){return c.offsetLeft-2>cur+4})[0];
+      target=nxt?Math.min(m,nxt.offsetLeft-2):0; /* wrap to start at end */
+    }else{
+      var prv=cards.filter(function(c){return c.offsetLeft-2<cur-4}).pop();
+      target=prv?Math.max(0,prv.offsetLeft-2):m; /* wrap to end at start */
+    }
+    car.scrollTo({left:target,behavior:reduced?'auto':'smooth'});
+    setTimeout(syncArrows,650);
   }
-  prev.addEventListener('click',function(){step(-1)});
-  next.addEventListener('click',function(){step(1)});
+  prev.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();step(-1)});
+  next.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();step(1)});
   car.addEventListener('scroll',syncArrows,{passive:true});
   addEventListener('resize',syncArrows);
   syncArrows();
@@ -238,29 +250,9 @@ function enterSite(btn){
   car.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
   car.querySelectorAll('img').forEach(function(img){img.draggable=false});
 
-  /* Wheel / trackpad: vertical wheel moves carousel sideways while it can move;
-     at either end the page scrolls normally. Smooth via eased target. */
-  var target=null,raf=null;
-  function animate(){
-    if(target===null){raf=null;return}
-    var diff=target-car.scrollLeft;
-    if(Math.abs(diff)<.5){car.scrollLeft=target;target=null;raf=null;syncArrows();return}
-    car.scrollLeft+=diff*.16;
-    raf=requestAnimationFrame(animate);
-  }
-  car.addEventListener('wheel',function(e){
-    var delta=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;
-    if(!delta)return;
-    if(e.deltaMode===1)delta*=16; else if(e.deltaMode===2)delta*=car.clientWidth;
-    var base=(target===null?car.scrollLeft:target);
-    var nextPos=Math.max(0,Math.min(maxScroll(),base+delta));
-    if(nextPos===base&&target===null)return; /* at end: let page scroll */
-    e.preventDefault();
-    if(reduced){car.scrollLeft=nextPos;syncArrows();return}
-    target=nextPos;
-    if(raf===null)raf=requestAnimationFrame(animate);
-  },{passive:false});
-  car.addEventListener('pointerdown',function(){target=null;if(raf!==null){cancelAnimationFrame(raf);raf=null}});
+  /* No wheel handler: vertical mouse wheel scrolls the PAGE normally.
+     Trackpad horizontal swipe uses native overflow-x scrolling.
+     Carousel moves by drag, gold arrows, or horizontal swipe only. */
 })();
 </script>
 </body></html>
