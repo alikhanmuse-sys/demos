@@ -111,11 +111,37 @@ footer .brand{justify-content:center;margin-bottom:14px}
 @media(max-width:900px){nav{display:none;position:absolute;top:100%;left:0;right:0;background:#0a0806;flex-direction:column;padding:20px 24px;border-bottom:1px solid rgba(201,162,75,.3)}nav.open{display:flex}#menuBtn{display:block}
 .heroGrid,.grid2,.formBox{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.hero{padding:64px 0 84px}.hero .label{text-align:center}.hero{text-align:center}.hero p{margin-inline:auto}.heroBtns,.heroMeta{justify-content:center}}
 @media(max-width:540px){.grid4{grid-template-columns:1fr}.brand b{font-size:13px}section{padding:62px 0}.gal{grid-auto-rows:165px}}
+
+.price{font-family:"Playfair Display",serif;font-size:24px;color:var(--gold2)}
+.price small{display:block;font-family:Jost;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin-top:2px}
+button.ask{background:none;cursor:pointer;font-family:Jost}
+.shopSec{display:none}.shopSec.open{display:block;animation:fadeUp .7s ease both}
+.genderBtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:-18px 0 34px}
+.genderBtns button{cursor:pointer;font-family:Jost}
+.genderBtns button.active{background:var(--gold);color:#140f05}
+/* order modal */
+#orderModal{position:fixed;inset:0;z-index:180;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(3,2,1,.82);backdrop-filter:blur(6px)}
+#orderModal.open{display:flex}
+.modalBox{width:min(560px,100%);max-height:92vh;overflow:auto;background:linear-gradient(165deg,#171208,#0a0806);border:1px solid var(--gold);padding:34px 30px;position:relative;box-shadow:0 40px 100px rgba(0,0,0,.8);animation:fadeUp .45s ease both}
+.modalBox h3{font-size:30px;text-align:center}.modalBox h3 em{color:var(--gold2)}
+.mClose{position:absolute;top:12px;right:12px;background:none;border:1px solid rgba(201,162,75,.5);color:var(--gold2);width:36px;height:36px;cursor:pointer;font-size:16px}
+.mSteps{display:flex;justify-content:center;gap:8px;margin:18px 0 24px}
+.mSteps span{width:34px;height:3px;background:rgba(201,162,75,.25)}.mSteps span.on{background:var(--gold)}
+.mStep{display:none}.mStep.on{display:grid;gap:14px;animation:fadeUp .4s ease both}
+.mStep label{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.qtyRow{display:flex;align-items:center;gap:16px;justify-content:center}
+.qtyRow button{width:44px;height:44px;background:none;border:1px solid var(--gold);color:var(--gold2);font-size:20px;cursor:pointer}
+.qtyRow b{font-family:"Playfair Display",serif;font-size:26px;min-width:36px;text-align:center}
+.mTotal{text-align:center;font-family:"Playfair Display",serif;font-size:26px;color:var(--gold2)}
+.mBtns{display:flex;gap:12px;justify-content:space-between;margin-top:8px}.mBtns .btn{cursor:pointer;font-family:Jost;flex:1;text-align:center}
+.sumRow{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid rgba(201,162,75,.18);font-weight:300}
+.sumRow span{color:var(--mut);letter-spacing:.14em;text-transform:uppercase;font-size:11px;padding-top:3px}.sumRow b{text-align:right;font-weight:500}
+.mNote{text-align:center;color:var(--mut);font-size:12px;font-weight:300;line-height:1.6}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#splash{display:none}}
 </style></head><body class="lock">
 <div id="splash" role="button" aria-label="Enter Imperial Scents"><div class="perfumeLoader" aria-hidden="true"><div class="spray"><i></i><i></i><i></i><i></i><i></i></div><div class="loadCap"></div><div class="loadNeck"></div><div class="loadBody"><div class="loadFill"></div><span>IS</span></div></div><h1>IMPERIAL SCENTS</h1><p>Premium Perfumes</p></div>
 <header><div class="nav"><a class="brand" href="#top"><span class="m">IS</span><span><b>IMPERIAL SCENTS</b><small>PREMIUM PERFUMES</small></span></a>
-<button id="menuBtn">MENU</button><nav id="nav"><a href="#collection">Collection</a><a href="#categories">Men &amp; Women</a><a href="#why">Why Us</a><a href="#gallery">Gallery</a><a href="#order">Order</a><a href="#contact">Contact</a></nav></div></header>
+<button id="menuBtn">MENU</button><nav id="nav"><a href="#collection">Collection</a><a href="#categories">Boys &amp; Girls</a><a href="#why">Why Us</a><a href="#gallery">Gallery</a><a href="#order">Order</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top">
 <section class="hero" style="padding-top:56px"><div id="particles"></div><div class="wrap heroGrid">
 <div><p class="label">Peshawar · Guaranteed Satisfaction</p><h1>Wear a scent<br>they <em>remember.</em></h1>
@@ -126,19 +152,22 @@ footer .brand{justify-content:center;margin-bottom:14px}
 </div><div class="scrollHint">Scroll</div></section>
 <div class="marquee"><div>IMPERIAL SCENTS ✦ PREMIUM PERFUMES ✦ OUD ✦ CITRUS ✦ FLORAL ✦ EVENING ✦ GUARANTEED SATISFACTION ✦ IMPERIAL SCENTS ✦ PREMIUM PERFUMES ✦ OUD ✦ CITRUS ✦ FLORAL ✦ EVENING ✦ GUARANTEED SATISFACTION ✦&nbsp;</div></div>
 
-<section id="collection"><div class="wrap"><p class="label reveal">Best Sellers</p><h2 class="reveal">The <em>Collection</em></h2><p class="sub reveal">Four moods, one signature. Tell us the occasion and we will help you pick the bottle that fits it.</p>
+<section id="collection"><div class="wrap"><p class="label reveal">Best Sellers</p><h2 class="reveal">The <em>Collection</em></h2><p class="sub reveal">Four moods, one signature. Demo prices shown — final prices will be confirmed by the owner.</p>
 <div class="grid4">
-<article class="card reveal"><div class="ph oud"></div><div class="bd"><p class="notes">Oud · Amber · Smoke</p><h3>Oud &amp; Amber</h3><p>Dark, warm and commanding. For evenings when you want the room to notice.</p><a class="ask" href="https://wa.me/923299725198?text=Assalamualaikum,%20I%20want%20to%20ask%20about%20Oud%20%26%20Amber" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
-<article class="card reveal"><div class="ph citrus"></div><div class="bd"><p class="notes">Orange · Lemon · Musk</p><h3>Fresh Citrus</h3><p>Bright and clean, like morning light. Easy to wear every single day.</p><a class="ask" href="https://wa.me/923299725198?text=Assalamualaikum,%20I%20want%20to%20ask%20about%20Fresh%20Citrus" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
-<article class="card reveal"><div class="ph floral"></div><div class="bd"><p class="notes">Rose · Jasmine · Musk</p><h3>Floral Musk</h3><p>Soft petals over a smooth musk base. Elegant without ever shouting.</p><a class="ask" href="https://wa.me/923299725198?text=Assalamualaikum,%20I%20want%20to%20ask%20about%20Floral%20Musk" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
-<article class="card reveal"><div class="ph evening"></div><div class="bd"><p class="notes">Gold · Spice · Woods</p><h3>Evening Signature</h3><p>Our after-dark statement. Rich, polished and made to be remembered.</p><a class="ask" href="https://wa.me/923299725198?text=Assalamualaikum,%20I%20want%20to%20ask%20about%20Evening%20Signature" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="card reveal"><div class="ph oud"></div><div class="bd"><p class="notes">Oud · Amber · Smoke</p><h3>Oud &amp; Amber</h3><p>Dark, warm and commanding. For evenings when you want the room to notice.</p><p class="price">PKR 4,500<small>Demo price</small></p><button class="ask" data-order="Oud & Amber" data-price="4500">Order Now</button></div></article>
+<article class="card reveal"><div class="ph citrus"></div><div class="bd"><p class="notes">Orange · Lemon · Musk</p><h3>Fresh Citrus</h3><p>Bright and clean, like morning light. Easy to wear every single day.</p><p class="price">PKR 3,500<small>Demo price</small></p><button class="ask" data-order="Fresh Citrus" data-price="3500">Order Now</button></div></article>
+<article class="card reveal"><div class="ph floral"></div><div class="bd"><p class="notes">Rose · Jasmine · Musk</p><h3>Floral Musk</h3><p>Soft petals over a smooth musk base. Elegant without ever shouting.</p><p class="price">PKR 3,800<small>Demo price</small></p><button class="ask" data-order="Floral Musk" data-price="3800">Order Now</button></div></article>
+<article class="card reveal"><div class="ph evening"></div><div class="bd"><p class="notes">Gold · Spice · Woods</p><h3>Evening Signature</h3><p>Our after-dark statement. Rich, polished and made to be remembered.</p><p class="price">PKR 5,200<small>Demo price</small></p><button class="ask" data-order="Evening Signature" data-price="5200">Order Now</button></div></article>
 </div></div></section>
 
-<section id="categories" style="background:#0a0806"><div class="wrap"><p class="label reveal">For Him · For Her</p><h2 class="reveal">Choose Your <em>Presence</em></h2><p class="sub reveal">Deep woods and oud for him. Petals, citrus and soft musk for her. Both unmistakably Imperial.</p>
+<section id="categories" style="background:#0a0806"><div class="wrap"><p class="label reveal">For Boys · For Girls</p><h2 class="reveal">For Boys, <em>For Girls</em></h2><p class="sub reveal">Tap a side to see its perfumes, demo prices and order buttons.</p>
 <div class="grid2">
-<div class="cat oud reveal"><div><h3>For Men</h3><p>Oud, amber, spice and woods — scents with weight, warmth and confidence.</p><a class="btn" href="https://wa.me/923299725198?text=Assalamualaikum,%20show%20me%20men%27s%20perfumes" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
-<div class="cat floral reveal"><div><h3>For Women</h3><p>Rose, jasmine, citrus and musk — graceful scents that stay close and linger.</p><a class="btn" href="https://wa.me/923299725198?text=Assalamualaikum,%20show%20me%20women%27s%20perfumes" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="cat oud reveal"><div><h3>For Boys</h3><p>Oud, amber, spice and woods — scents with weight, warmth and confidence.</p><button class="btn genderToggle" data-target="boys" style="cursor:pointer;font-family:Jost">View Boys Perfumes</button></div></div>
+<div class="cat floral reveal"><div><h3>For Girls</h3><p>Rose, jasmine, citrus and musk — graceful scents that stay close and linger.</p><button class="btn genderToggle" data-target="girls" style="cursor:pointer;font-family:Jost">View Girls Perfumes</button></div></div>
 </div></div></section>
+
+<section id="boys" class="shopSec"><div class="wrap"><p class="label">For Boys</p><h2>Boys <em>Perfumes</em></h2><p class="sub">Demo prices shown — final prices will be confirmed by the owner.</p><div class="grid3"><article class="card"><div class="ph oud"></div><div class="bd"><p class="notes">Oud · Amber · Smoke</p><h3>Imperial Oud</h3><p>Dark and commanding, made for evenings that matter.</p><p class="price">PKR 4,500<small>Demo price</small></p><button class="ask" data-order="Imperial Oud" data-price="4500">Order Now</button></div></article><article class="card"><div class="ph evening"></div><div class="bd"><p class="notes">Gold · Spice · Woods</p><h3>Royal Amber</h3><p>Warm spice over polished woods. Confident, never loud.</p><p class="price">PKR 5,200<small>Demo price</small></p><button class="ask" data-order="Royal Amber" data-price="5200">Order Now</button></div></article><article class="card"><div class="ph citrus"></div><div class="bd"><p class="notes">Orange · Lemon · Musk</p><h3>Citrus Sport</h3><p>Fresh, clean energy for every day and every plan.</p><p class="price">PKR 3,200<small>Demo price</small></p><button class="ask" data-order="Citrus Sport" data-price="3200">Order Now</button></div></article></div></div></section>
+<section id="girls" class="shopSec" style="background:#0a0806"><div class="wrap"><p class="label">For Girls</p><h2>Girls <em>Perfumes</em></h2><p class="sub">Demo prices shown — final prices will be confirmed by the owner.</p><div class="grid3"><article class="card"><div class="ph floral"></div><div class="bd"><p class="notes">Rose · Jasmine · Musk</p><h3>Floral Musk</h3><p>Soft petals over smooth musk. Elegant and lasting.</p><p class="price">PKR 3,800<small>Demo price</small></p><button class="ask" data-order="Floral Musk" data-price="3800">Order Now</button></div></article><article class="card"><div class="ph evening"></div><div class="bd"><p class="notes">Rose · Gold · Vanilla</p><h3>Rose Gold</h3><p>A warm golden glow with a romantic heart.</p><p class="price">PKR 4,800<small>Demo price</small></p><button class="ask" data-order="Rose Gold" data-price="4800">Order Now</button></div></article><article class="card"><div class="ph citrus"></div><div class="bd"><p class="notes">Jasmine · Citrus · Musk</p><h3>Jasmine Pearl</h3><p>Bright jasmine with a clean, graceful finish.</p><p class="price">PKR 3,600<small>Demo price</small></p><button class="ask" data-order="Jasmine Pearl" data-price="3600">Order Now</button></div></article></div></div></section>
 
 <section id="why"><div class="wrap"><p class="label reveal">Why Imperial</p><h2 class="reveal">Premium, <em>Promised</em></h2><p class="sub reveal">Guaranteed satisfaction is not a slogan for us. It is how every bottle leaves the shop.</p>
 <div class="grid3">
@@ -154,12 +183,12 @@ footer .brand{justify-content:center;margin-bottom:14px}
 <section id="order"><div class="wrap"><p class="label reveal">Ordering</p><h2 class="reveal">Three Steps to <em>Your Scent</em></h2><p class="sub reveal">No complicated checkout. One message is all it takes.</p>
 <div class="grid3">
 <div class="step reveal"><b>I</b><h3>Pick a Mood</h3><p>Choose from the collection, or describe the scent you love.</p></div>
-<div class="step reveal"><b>II</b><h3>Message Us</h3><p>WhatsApp 0329 9725198 and we confirm availability and price.</p></div>
+<div class="step reveal"><b>II</b><h3>Message Us</h3><p>WhatsApp 0329 9725198 and the owner confirms availability and final price.</p></div>
 <div class="step reveal"><b>III</b><h3>Receive &amp; Wear</h3><p>Collect from our Kohat Road shop or ask about delivery.</p></div>
 </div></div></section>
 
 <section style="background:#0a0806"><div class="wrap"><p class="label reveal">Questions</p><h2 class="reveal">Before You <em>Ask</em></h2><div class="faq reveal">
-<details><summary>How do I know the price?</summary><p>Prices depend on the perfume and size. Message us on WhatsApp 0329 9725198 and we will share the current price right away.</p></details>
+<details><summary>How do I know the price?</summary><p>Demo prices are shown on each perfume. Final prices are confirmed by the owner on WhatsApp 0329 9725198 before your order is completed.</p></details>
 <details><summary>Which scent lasts the longest?</summary><p>Oud and evening blends usually last the longest. Tell us how many hours you need and we will guide you honestly.</p></details>
 <details><summary>Can I gift a perfume?</summary><p>Yes. Tell us who it is for and the occasion, and we will suggest a bottle that feels personal.</p></details>
 <details><summary>Where is the shop?</summary><p>Alfalah Twins Tower, near PFC Restaurant, Kohat Road, Peshawar.</p></details>
@@ -182,7 +211,29 @@ footer .brand{justify-content:center;margin-bottom:14px}
 </main>
 <footer id="footer"><a class="brand" href="#top"><span class="m">IS</span><span><b>IMPERIAL SCENTS</b><small>PREMIUM PERFUMES</small></span></a>
 <p>Alfalah Twins Tower, near PFC Restaurant, Kohat Road, Peshawar<br>WhatsApp 0329 9725198 · Instagram @imperial_scents_pk</p>
-<p style="margin-top:14px;font-size:12px">Concept demo website. Final site will use Imperial Scents' own product photography and confirmed prices.</p></footer>
+<p style="margin-top:14px;font-size:12px">Concept demo website. Demo prices shown; final prices confirmed by the owner. Final site will use Imperial Scents' own product photography.</p></footer>
+
+<div id="orderModal" role="dialog" aria-modal="true" aria-label="Place your order"><div class="modalBox">
+<button class="mClose" id="mClose" aria-label="Close">✕</button>
+<p class="label">Imperial Scents</p><h3>Place Your <em>Order</em></h3>
+<div class="mSteps"><span class="on"></span><span></span><span></span></div>
+<div class="mStep on" data-step="1">
+<label for="oItem">Perfume</label><select id="oItem"></select>
+<p class="mTotal" id="oPrice"></p>
+<label>Quantity</label><div class="qtyRow"><button type="button" id="qMinus">−</button><b id="oQty">1</b><button type="button" id="qPlus">+</button></div>
+<p class="mTotal" id="oTotal"></p>
+<div class="mBtns"><button class="btn solid" id="toStep2" type="button">Continue</button></div>
+<p class="mNote">Demo price — final price confirmed by the owner.</p></div>
+<div class="mStep" data-step="2">
+<label for="oName">Your name</label><input id="oName" placeholder="Full name" autocomplete="name">
+<label for="oPhone">Phone / WhatsApp</label><input id="oPhone" placeholder="03xx xxxxxxx" autocomplete="tel">
+<label for="oAddress">Address</label><textarea id="oAddress" rows="2" placeholder="House, street, area"></textarea>
+<label for="oCity">City</label><input id="oCity" placeholder="City">
+<div class="mBtns"><button class="btn" data-back="1" type="button">Back</button><button class="btn solid" id="toStep3" type="button">Review Order</button></div></div>
+<div class="mStep" data-step="3"><div id="oSummary"></div>
+<div class="mBtns"><button class="btn" data-back="2" type="button">Back</button><button class="btn solid" id="placeOrder" type="button">Place Order</button></div>
+<p class="mNote">Place Order opens WhatsApp 0329 9725198 with your full order ready to send. Demo price — final price confirmed by the owner, no commitment yet.</p></div>
+</div></div>
 <a id="waFloat" href="https://wa.me/923299725198" target="_blank" rel="noopener">✦ WhatsApp 0329 9725198</a>
 <script>
 // splash
@@ -203,6 +254,43 @@ document.querySelectorAll('#nav a').forEach(function(a){a.addEventListener('clic
 // floating pill hides over footer so it never overlaps the card/footer content
 var wa=document.getElementById('waFloat');
 new IntersectionObserver(function(es){es.forEach(function(e){wa.classList.toggle('hide',e.isIntersecting)})},{threshold:.15}).observe(document.getElementById('footer'));
+
+// gender sections
+document.querySelectorAll('.genderToggle').forEach(function(b){b.addEventListener('click',function(){
+ var t=document.getElementById(b.dataset.target),was=t.classList.contains('open');
+ document.querySelectorAll('.shopSec').forEach(function(x){x.classList.remove('open')});
+ if(!was){t.classList.add('open');setTimeout(function(){t.scrollIntoView({behavior:'smooth'})},60)}})});
+// order process
+var PRODUCTS=[['Oud & Amber',4500],['Fresh Citrus',3500],['Floral Musk',3800],['Evening Signature',5200],['Imperial Oud',4500],['Royal Amber',5200],['Citrus Sport',3200],['Rose Gold',4800],['Jasmine Pearl',3600]];
+var oItem=document.getElementById('oItem'),qty=1;
+PRODUCTS.forEach(function(pr){var o=document.createElement('option');o.value=pr[0];o.dataset.price=pr[1];o.textContent=pr[0]+' — PKR '+pr[1].toLocaleString();oItem.appendChild(o)});
+function fmt(n){return 'PKR '+n.toLocaleString()}
+function curPrice(){return +oItem.options[oItem.selectedIndex].dataset.price}
+function upd(){document.getElementById('oQty').textContent=qty;document.getElementById('oPrice').textContent=fmt(curPrice());document.getElementById('oTotal').textContent='Total: '+fmt(curPrice()*qty)}
+oItem.addEventListener('change',upd);
+document.getElementById('qPlus').addEventListener('click',function(){if(qty<20)qty++;upd()});
+document.getElementById('qMinus').addEventListener('click',function(){if(qty>1)qty--;upd()});
+function showStep(n){document.querySelectorAll('.mStep').forEach(function(x){x.classList.toggle('on',+x.dataset.step===n)});
+ document.querySelectorAll('.mSteps span').forEach(function(x,i){x.classList.toggle('on',i<n)})}
+function openOrder(name){qty=1;for(var i=0;i<oItem.options.length;i++){if(oItem.options[i].value===name)oItem.selectedIndex=i}
+ upd();showStep(1);document.getElementById('orderModal').classList.add('open');document.body.classList.add('lock')}
+function closeOrder(){document.getElementById('orderModal').classList.remove('open');document.body.classList.remove('lock')}
+document.querySelectorAll('[data-order]').forEach(function(b){b.addEventListener('click',function(){openOrder(b.dataset.order)})});
+document.getElementById('mClose').addEventListener('click',closeOrder);
+document.getElementById('orderModal').addEventListener('click',function(e){if(e.target===this)closeOrder()});
+document.getElementById('toStep2').addEventListener('click',function(){showStep(2)});
+document.querySelectorAll('[data-back]').forEach(function(b){b.addEventListener('click',function(){showStep(+b.dataset.back)})});
+document.getElementById('toStep3').addEventListener('click',function(){
+ var n=document.getElementById('oName').value.trim(),ph=document.getElementById('oPhone').value.trim(),
+ ad=document.getElementById('oAddress').value.trim(),ci=document.getElementById('oCity').value.trim();
+ if(!n||!ph||!ad||!ci){alert('Please fill name, phone, address and city.');return}
+ var rows=[['Perfume',oItem.value],['Price',fmt(curPrice())+' (demo)'],['Quantity',qty],['Total',fmt(curPrice()*qty)],['Name',n],['Phone',ph],['Address',ad],['City',ci]];
+ document.getElementById('oSummary').innerHTML=rows.map(function(r){return '<div class="sumRow"><span>'+r[0]+'</span><b></b></div>'}).join('');
+ document.querySelectorAll('#oSummary .sumRow b').forEach(function(b,i){b.textContent=rows[i][1]});
+ showStep(3)});
+document.getElementById('placeOrder').addEventListener('click',function(){
+ var t='Assalamualaikum Imperial Scents, I want to place an order.\n\nPerfume: '+oItem.value+'\nPrice: '+fmt(curPrice())+' (demo price, please confirm final)\nQuantity: '+qty+'\nTotal: '+fmt(curPrice()*qty)+'\n\nName: '+document.getElementById('oName').value.trim()+'\nPhone: '+document.getElementById('oPhone').value.trim()+'\nAddress: '+document.getElementById('oAddress').value.trim()+'\nCity: '+document.getElementById('oCity').value.trim();
+ window.open('https://wa.me/923299725198?text='+encodeURIComponent(t),'_blank')});
 // form -> WhatsApp
 document.getElementById('orderForm').addEventListener('submit',function(ev){ev.preventDefault();
 var t='Assalamualaikum Imperial Scents, I am '+document.getElementById('fName').value+'. I am interested in '+document.getElementById('fItem').value+' ('+document.getElementById('fFor').value+'). '+document.getElementById('fMsg').value;
