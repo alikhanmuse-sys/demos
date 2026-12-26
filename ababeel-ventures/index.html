@@ -2,7 +2,7 @@
 <title>Ababeel Ventures | Real Estate Pakistan</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0}body{font-family:Jost,sans-serif;color:#2b2118;background:#fffaf2}a{text-decoration:none}
+*{box-sizing:border-box;margin:0}*{box-sizing:border-box}html,body{overflow-x:hidden;max-width:100%}body{font-family:Jost,sans-serif;color:#2b2118;background:#fffaf2;margin:0}img{max-width:100%}a{text-decoration:none}
 header{position:sticky;top:0;z-index:9;background:#4a0e1c;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:8px 16px;gap:10px;min-height:60px;box-sizing:border-box}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;white-space:nowrap;font-family:"Playfair Display",serif;font-size:clamp(1rem,3vw,1.35rem)}
 .brand{display:flex;align-items:center;gap:10px;font-size:19px;white-space:nowrap}.brand img{width:40px;height:40px;flex:0 0 auto;border-radius:50%;object-fit:cover}nav{display:flex;gap:20px}nav a{color:#f3d9a4;white-space:nowrap}
@@ -74,14 +74,13 @@ footer{background:#2e0510;color:#f3d9a4;padding:38px 28px;text-align:center}foot
 <p><strong>Ababeel Ventures</strong></p><p>Real Estate Sector, Khyber Pakhtunkhwa, Pakistan</p>
 <p style="margin-top:16px">Facebook: <a href="https://www.facebook.com/ababeelmarketinganddevelopers" target="_blank" rel="noopener">Ababeel Ventures</a></p>
 <p>Instagram: <a href="https://www.instagram.com/ababeelventure" target="_blank" rel="noopener">@ababeelventure</a></p>
-<p style="margin-top:16px">Message us on Facebook or Instagram for current projects, prices and site visits.</p></div></div></section>
+<p style="margin-top:16px">WhatsApp: <a href="https://wa.me/923029666444" target="_blank" rel="noopener"><strong>0302 9666444</strong></a></p><p>Phone: <a href="tel:+923129187541"><strong>0312 9187541</strong></a></p><p>Email: ababeelmarketing@gmail.com</p><p style="margin-top:16px"><a class="btn" href="https://wa.me/923029666444" target="_blank" rel="noopener">Chat on WhatsApp</a></p></div></div></section>
 
 <footer><p><a href="#about">About</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></p>
 <p style="margin-top:14px">Ababeel Ventures, Khyber Pakhtunkhwa, Pakistan</p><p>&copy; 2026 Ababeel Ventures. All rights reserved.</p></footer>
 <script>
 function sendEnquiry(e){e.preventDefault();
 const t=`Assalamualaikum Ababeel Ventures, my name is ${name.value}. Phone: ${phone.value}. Interested in: ${interest.value}. Visit date: ${date.value||'flexible'}. ${msg.value}`;
-navigator.clipboard&&navigator.clipboard.writeText(t);
-alert('Your enquiry is copied. Please paste it in a Facebook message to Ababeel Ventures.');
-window.open('https://www.facebook.com/ababeelmarketinganddevelopers','_blank');}
+window.open('https://wa.me/923029666444?text='+encodeURIComponent(t),'_blank');
+}
 </script></body></html>
