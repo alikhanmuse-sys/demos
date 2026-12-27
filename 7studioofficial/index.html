@@ -19,7 +19,8 @@ nav{display:flex;gap:30px}nav a{letter-spacing:.25em;font-size:11px;text-transfo
 @keyframes loaderFailsafe{to{opacity:0;visibility:hidden;pointer-events:none}}
 /* MOSAIC-7 LOADER: huge 7 silhouette made of many small wedding photo tiles */
 .sevenShape{position:relative;width:min(410px,84vw);aspect-ratio:.78;filter:drop-shadow(0 18px 42px rgba(0,0,0,.55))}
-.sevenShape svg{position:absolute;inset:0;width:100%;height:100%}
+.mosaicClip{position:absolute;inset:0;clip-path:polygon(2% 1%,98% 1%,98% 17%,56% 99%,33% 99%,71% 17%,2% 17%);-webkit-clip-path:polygon(2% 1%,98% 1%,98% 17%,56% 99%,33% 99%,71% 17%,2% 17%)}
+.sevenShape svg{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
 .mtile{position:absolute;overflow:hidden;border:1px solid rgba(231,198,106,.5);opacity:0;transform:scale(.55);transition:opacity .45s ease,transform .45s ease;background:#161410}
 .mtile.on{opacity:1;transform:none}
 .mtile img{width:100%;height:100%;object-fit:cover;display:block}
@@ -83,7 +84,7 @@ footer{padding:60px 6vw;border-top:1px solid rgba(201,164,76,.25);display:flex;j
 .studio,.founder{grid-template-columns:1fr}.studio img{height:420px}.founder .stack{height:520px}
 .steps{grid-template-columns:1fr}.row{grid-template-columns:56px 1fr}.row p,.row a{grid-column:2}.grid{columns:2}form{grid-template-columns:1fr}section{padding:80px 6vw}}
 </style></head><body>
-<div id="loader" role="status" aria-label="Loading 7Studioofficial"><div class="sevenShape" id="sevenShape" aria-hidden="true"><svg viewBox="0 0 100 128" preserveAspectRatio="none"><polygon points="2,1.3 98,1.3 98,21.8 56,126.7 33,126.7 71,21.8 2,21.8" fill="rgba(201,164,76,.07)" stroke="rgba(231,198,106,.65)" stroke-width="1"/></svg></div>
+<div id="loader" role="status" aria-label="Loading 7Studioofficial"><div class="sevenShape" id="sevenShape" aria-hidden="true"><div class="mosaicClip" id="mosaicClip"></div><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="2,1 98,1 98,17 56,99 33,99 71,17 2,17" fill="none" stroke="rgba(231,198,106,.8)" stroke-width=".7"/></svg></div>
 <div class="loadBar"><i id="loadFill"></i></div>
 <div class="loadMeta"><span>Loading your story</span><span id="loadPct">0%</span></div></div>
 <header><a class="logo" href="index.html"><svg width="58" height="58" viewBox="0 0 58 58" fill="none" aria-label="7 monogram"><circle cx="29" cy="29" r="27" stroke="#c9a44c" stroke-width="1.4"/><text x="29" y="41" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="34" fill="#c9a44c">7</text></svg><span><b>7STUDIO</b><small>OFFICIAL</small></span></a>
@@ -141,8 +142,12 @@ const loader=document.getElementById('loader'),
 /* Build huge 7 mosaic: many small wedding tiles clipped inside 7 silhouette */
 const POLY=[[2,1],[98,1],[98,17],[56,99],[33,99],[71,17],[2,17]];
 function inPoly(x,y){let ins=false;for(let i=0,j=POLY.length-1;i<POLY.length;j=i++){const xi=POLY[i][0],yi=POLY[i][1],xj=POLY[j][0],yj=POLY[j][1];if(((yi>y)!==(yj>y))&&(x<(xj-xi)*(y-yi)/(yj-yi)+xi))ins=!ins;}return ins;}
-const shapeEl=document.getElementById('sevenShape'),COLS=13,ROWS=17,cells=[];
-for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++){const cx=(c+.5)*100/COLS,cy=(r+.5)*100/ROWS;if(inPoly(cx,cy))cells.push({r,c});}
+const shapeEl=document.getElementById('mosaicClip'),COLS=13,ROWS=17,cells=[];
+function cellHits(c,r){const x0=c*100/COLS,x1=(c+1)*100/COLS,y0=r*100/ROWS,y1=(r+1)*100/ROWS;
+ for(let i=0;i<=4;i++){const fx=x0+(x1-x0)*i/4,fy=y0+(y1-y0)*i/4;
+  if(inPoly(fx,y0+.01)||inPoly(fx,y1-.01)||inPoly(x0+.01,fy)||inPoly(x1-.01,fy))return true;}
+ return POLY.some(([px,py])=>px>=x0&&px<=x1&&py>=y0&&py<=y1);}
+for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++){if(cellHits(c,r))cells.push({r,c});}
 cells.sort((a,b)=>((a.r<3?a.c*.6:12+a.r)-(b.r<3?b.c*.6:12+b.r)));
 cells.forEach(({r,c},k)=>{const t=document.createElement('span');t.className='mtile';
  t.style.left=`calc(${c*100/COLS}% + 1px)`;t.style.top=`calc(${r*100/ROWS}% + 1px)`;
