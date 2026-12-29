@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Natasha Bridal Studio &amp; Beauty Salon — Islamabad</title>
+<meta name="description" content="Natasha Bridal Studio & Beauty Salon, Bangash Plaza, Ghauri Town Phase 4A, Islamabad. Bridal, party makeup, hair and skin. WhatsApp 0345 9669979.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#fffaf6; --cream:#fdf3ec; --blush:#f6ddd3; --blush2:#efd0c2;
+  --rose:#b76e5d; --rose-deep:#96513f; --gold:#c49a7c; --ink:#3d2b28; --muted:#7d655e;
+  --line:rgba(183,110,93,.22); --white:#fff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);line-height:1.65;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600;line-height:1.12}
+.serif-i{font-family:'Cormorant Garamond',serif;font-style:italic}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.68rem;font-weight:600;color:var(--rose)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;padding:15px 30px;border-radius:999px;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;transition:.35s;border:1px solid var(--rose)}
+.btn-solid{background:var(--rose);color:#fff}
+.btn-solid:hover{background:var(--rose-deep);transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--rose-deep)}
+.btn-line:hover{background:var(--blush)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* top strip + header */
+.topstrip{background:var(--ink);color:#f3ddd2;text-align:center;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;padding:9px 16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header{position:sticky;top:0;z-index:50;background:rgba(255,250,246,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 28px;max-width:1180px;margin:0 auto}
+.logo{white-space:nowrap;line-height:1}
+.logo b{font-family:'Playfair Display',serif;font-size:1.65rem;font-weight:700;letter-spacing:.04em}
+.logo span{display:block;font-size:.58rem;letter-spacing:.38em;text-transform:uppercase;color:var(--rose);margin-top:4px}
+nav.links{display:flex;gap:34px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+nav.links a{position:relative;padding:4px 0;white-space:nowrap}
+nav.links a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--rose);transition:.3s}
+nav.links a:hover:after{width:100%}
+.nav .btn{padding:11px 22px}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:999px;width:44px;height:44px;cursor:pointer;flex:none}
+.burger i{display:block;width:18px;height:1.5px;background:var(--ink);margin:4px auto;transition:.3s}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:10px 28px 22px;background:var(--ivory)}
+.mobile-menu a{display:block;padding:13px 0;border-bottom:1px solid var(--line);letter-spacing:.2em;text-transform:uppercase;font-size:.8rem}
+.mobile-menu.open{display:block}
+
+/* hero — airy editorial split */
+.hero{position:relative;padding:74px 0 84px;background:
+  radial-gradient(560px 380px at 88% 8%,rgba(246,221,211,.9),transparent 65%),
+  radial-gradient(480px 340px at 4% 92%,rgba(239,208,194,.55),transparent 65%),var(--ivory)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(2.7rem,5.6vw,4.6rem);margin:20px 0 8px}
+.hero h1 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;color:var(--rose)}
+.hero .lede{font-size:1.08rem;color:var(--muted);max-width:520px;font-weight:300;margin:18px 0 32px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:0;margin-top:44px;border-top:1px solid var(--line);max-width:560px}
+.hero-meta div{flex:1;padding:18px 18px 0 0}
+.hero-meta b{font-family:'Playfair Display',serif;font-size:1.02rem;display:block;white-space:nowrap}
+.hero-meta span{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hero-art{position:relative}
+.arch{border-radius:999px 999px 22px 22px;overflow:hidden;aspect-ratio:4/5.1;border:1px solid var(--line);box-shadow:0 34px 70px rgba(150,81,63,.18)}
+.arch img{animation:slowzoom 14s ease-in-out infinite alternate}
+@keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hero-card{position:absolute;left:-46px;bottom:38px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:18px;padding:18px 22px;box-shadow:0 20px 44px rgba(61,43,40,.13);max-width:270px}
+.hero-card .serif-i{font-size:1.28rem;color:var(--rose-deep);line-height:1.25}
+.hero-card p{font-size:.82rem;color:var(--muted);margin-top:6px}
+.hero-card a{font-weight:600;color:var(--rose-deep);white-space:nowrap}
+.ring{position:absolute;right:-26px;top:-26px;width:118px;height:118px;border:1px solid var(--gold);border-radius:50%;opacity:.55}
+.ring:after{content:"";position:absolute;inset:12px;border:1px solid var(--blush2);border-radius:50%}
+
+/* section heads */
+section{padding:92px 0}
+.sec-head{max-width:680px;margin-bottom:52px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head h2{font-size:clamp(2rem,4vw,3.1rem);margin:16px 0 14px}
+.sec-head h2 em{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--rose)}
+.sec-head p{color:var(--muted);font-weight:300}
+.rule{width:64px;height:1px;background:var(--gold);margin:22px 0}
+.center .rule{margin-left:auto;margin-right:auto}
+
+/* services & bridal first */
+#services{background:linear-gradient(180deg,var(--cream),var(--ivory))}
+.bridal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pkg{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:34px 28px;display:flex;flex-direction:column;transition:.4s;position:relative}
+.pkg:hover{transform:translateY(-7px);box-shadow:0 26px 50px rgba(150,81,63,.14);border-color:var(--blush2)}
+.pkg .day{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.pkg h3{font-size:1.45rem;margin:12px 0 10px}
+.pkg>p{font-size:.92rem;color:var(--muted);font-weight:300}
+.pkg ul{list-style:none;margin:20px 0 26px;flex:1}
+.pkg li{font-size:.9rem;padding:8px 0 8px 22px;position:relative;border-bottom:1px dashed rgba(183,110,93,.16)}
+.pkg li:before{content:"";position:absolute;left:2px;top:17px;width:7px;height:7px;border-radius:50%;background:var(--blush2);border:1px solid var(--rose)}
+.pkg .ask{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--rose-deep);white-space:nowrap}
+.pkg.featured{background:var(--ink);color:#f7e8df;border-color:var(--ink)}
+.pkg.featured>p,.pkg.featured li{color:#e6cdc1}
+.pkg.featured .ask{color:#f0c9b8}
+.pkg .tag{position:absolute;top:-13px;left:26px;background:var(--rose);color:#fff;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.note{margin-top:26px;font-size:.88rem;color:var(--muted);text-align:center;font-weight:300}
+.note a{color:var(--rose-deep);font-weight:600;white-space:nowrap}
+
+.salon-title{display:flex;align-items:end;justify-content:space-between;gap:28px;margin:74px 0 34px;flex-wrap:wrap}
+.salon-title h3{font-size:clamp(1.7rem,3vw,2.3rem)}
+.salon-title h3 em{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--rose)}
+.salon-title p{color:var(--muted);font-weight:300;max-width:420px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{border:1px solid var(--line);border-radius:20px;padding:30px 28px;background:rgba(255,255,255,.72);transition:.35s}
+.svc:hover{background:#fff;transform:translateY(-5px);box-shadow:0 20px 40px rgba(150,81,63,.11)}
+.svc .num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--gold)}
+.svc h4{font-family:'Playfair Display',serif;font-size:1.22rem;margin:10px 0 8px}
+.svc p{font-size:.92rem;color:var(--muted);font-weight:300}
+
+/* editorial strip */
+.strip{background:var(--blush);padding:0}
+.strip-grid{display:grid;grid-template-columns:1fr 1fr;min-height:480px}
+.strip-img{min-height:380px}
+.strip-copy{padding:78px 64px;display:flex;flex-direction:column;justify-content:center}
+.strip-copy h2{font-size:clamp(2rem,3.6vw,2.9rem);margin:16px 0 16px}
+.strip-copy h2 em{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--rose-deep)}
+.strip-copy p{color:#6d4c43;font-weight:300;max-width:480px}
+.steps{margin-top:32px;display:grid;gap:0;max-width:500px}
+.step{display:flex;gap:18px;padding:16px 0;border-top:1px solid rgba(150,81,63,.25)}
+.step b{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.35rem;color:var(--rose-deep);flex:none;width:38px}
+.step div strong{display:block;font-weight:600;letter-spacing:.04em}
+.step div span{font-size:.9rem;color:#6d4c43;font-weight:300}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:16px}
+.gal figure{border-radius:18px;overflow:hidden;position:relative}
+.gal figure.tall{grid-row:span 2}
+.gal figure.wide{grid-column:span 2}
+.gal img{transition:transform .8s ease}
+.gal figure:hover img{transform:scale(1.07)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#fff;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;background:linear-gradient(transparent,rgba(45,28,24,.62));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.disclose{margin-top:22px;text-align:center;font-size:.84rem;color:var(--muted);font-weight:300}
+
+/* booking */
+#booking{background:linear-gradient(180deg,var(--ivory),var(--cream))}
+.book-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:start}
+.book-info h2{font-size:clamp(2rem,4vw,3rem);margin:16px 0 14px}
+.book-info h2 em{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--rose)}
+.book-info>p{color:var(--muted);font-weight:300;max-width:440px}
+.info-list{margin-top:36px;border-top:1px solid var(--line)}
+.info-list div{display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.info-list span{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:600;padding-top:4px;white-space:nowrap}
+.info-list b{font-weight:500;text-align:right}
+.info-list a{color:var(--rose-deep);font-weight:600;white-space:nowrap}
+form{background:#fff;border:1px solid var(--line);border-radius:26px;padding:40px;box-shadow:0 28px 60px rgba(150,81,63,.12)}
+form h3{font-size:1.55rem;margin-bottom:6px}
+form>p{font-size:.92rem;color:var(--muted);font-weight:300;margin-bottom:28px}
+.field{margin-bottom:18px}
+label{display:block;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--muted);margin-bottom:8px}
+input,select,textarea{width:100%;font-family:'Jost',sans-serif;font-size:1rem;color:var(--ink);background:var(--ivory);border:1px solid var(--line);border-radius:12px;padding:14px 16px;outline:none;transition:.3s}
+input:focus,select:focus,textarea:focus{border-color:var(--rose);background:#fff}
+textarea{resize:vertical;min-height:92px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{width:100%;margin-top:6px}
+.form-note{text-align:center;font-size:.84rem;color:var(--muted);margin-top:16px;font-weight:300}
+.form-note a{color:var(--rose-deep);font-weight:600;white-space:nowrap}
+
+footer{background:var(--ink);color:#e9d5ca;padding:64px 0 34px;text-align:center}
+footer .logo b{color:#fff;font-size:2rem}
+footer .logo span{color:#d9a892}
+footer p{font-weight:300;font-size:.94rem;max-width:560px;margin:20px auto 8px}
+footer a{color:#f0c9b8;font-weight:600;white-space:nowrap}
+.foot-links{display:flex;gap:30px;justify-content:center;margin:26px 0;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;flex-wrap:wrap}
+.copy{border-top:1px solid rgba(255,255,255,.14);padding-top:24px;margin-top:10px;font-size:.8rem;color:#b99a8e;font-weight:300}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;background:#25d366;color:#fff;border-radius:999px;padding:14px 22px;font-weight:600;font-size:.86rem;white-space:nowrap;box-shadow:0 16px 36px rgba(0,0,0,.22);transition:.3s}
+.wa-float:hover{transform:translateY(-3px)}
+
+@media(max-width:980px){
+  nav.links,.nav .btn{display:none}
+  .burger{display:block}
+  .hero-grid,.strip-grid,.book-grid{grid-template-columns:1fr}
+  .hero{padding:52px 0 64px}
+  .hero-art{max-width:520px}
+  .hero-card{left:16px}
+  .bridal-grid{grid-template-columns:1fr 1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .strip-copy{padding:56px 28px}
+  section{padding:68px 0}
+}
+@media(max-width:560px){
+  .wrap{padding:0 20px}
+  .nav{padding:14px 20px}
+  .logo b{font-size:1.35rem}
+  .topstrip{font-size:.62rem;letter-spacing:.14em}
+  .hero h1{font-size:2.55rem}
+  .hero-cta .btn{flex:1;padding:15px 12px}
+  .hero-meta b{font-size:.92rem}
+  .bridal-grid,.svc-grid,.two{grid-template-columns:1fr}
+  .gal{grid-auto-rows:170px;gap:12px}
+  form{padding:30px 22px}
+  .info-list div{flex-direction:column;gap:4px}
+  .info-list b{text-align:left}
+  .wa-float{right:14px;bottom:14px;padding:13px 18px}
+}
+</style>
+</head>
+<body>
+
+<div class="topstrip">Bangash Plaza &middot; Ghauri Town Phase 4A &middot; Islamabad</div>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top"><b>Natasha</b><span>Bridal Studio &amp; Salon</span></a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#bridal">Bridal</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#booking">Booking</a>
+    </nav>
+    <a class="btn btn-line" href="#booking">Book Appointment</a>
+    <button class="burger" id="burger" aria-label="Open menu"><i></i><i></i><i></i></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#bridal">Bridal Packages</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Booking</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal in">
+        <p class="eyebrow">Bridal Studio &middot; Beauty Salon &middot; Islamabad</p>
+        <h1>Your shaadi look,<br><em>softly perfected.</em></h1>
+        <p class="lede">Mehndi, Barat and Walima — makeup, hair and finishing planned around your outfit, your jewellery and the way you want to feel on each day.</p>
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="https://wa.me/923459669979?text=Assalamualaikum%2C%20I%20would%20like%20to%20ask%20about%20a%20bridal%20booking%20at%20Natasha%20Bridal%20Studio." target="_blank" rel="noopener">WhatsApp the Studio</a>
+          <a class="btn btn-line" href="#bridal">View Bridal Looks</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>Mehndi</b><span>Fresh &amp; glowing</span></div>
+          <div><b>Barat</b><span>Signature glam</span></div>
+          <div><b>Walima</b><span>Soft &amp; luminous</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal in">
+        <div class="ring"></div>
+        <div class="arch">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=1200&auto=format&fit=crop" alt="Makeup artist applying elegant bridal makeup — illustrative image">
+        </div>
+        <div class="hero-card">
+          <p class="serif-i">Dates fill fast in shaadi season.</p>
+          <p>Ask about your date and package on WhatsApp:<br><a href="https://wa.me/923459669979" target="_blank" rel="noopener">0345 9669979</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES & BRIDAL — FIRST AFTER HERO -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head center reveal" id="bridal">
+        <p class="eyebrow">Services &amp; Bridal Packages</p>
+        <h2>Three events. Three looks.<br><em>One calm studio.</em></h2>
+        <div class="rule"></div>
+        <p>Every bridal look is planned with you first — outfit colours, jewellery, dupatta style and how soft or glam you want to go. Package details and prices are confirmed on WhatsApp.</p>
+      </div>
+
+      <div class="bridal-grid">
+        <article class="pkg reveal">
+          <p class="day">Day One</p>
+          <h3>Mehndi Look</h3>
+          <p>Fresh, dewy and full of colour — made to move, dance and glow in photos.</p>
+          <ul>
+            <li>Soft glam makeup</li>
+            <li>Hairstyling of your choice</li>
+            <li>Lashes &amp; finishing</li>
+            <li>Dupatta setting</li>
+          </ul>
+          <a class="ask" href="https://wa.me/923459669979?text=Assalamualaikum%2C%20please%20share%20details%20of%20the%20Mehndi%20bridal%20look." target="_blank" rel="noopener">Ask on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="pkg featured reveal">
+          <span class="tag">Signature</span>
+          <p class="day">The Big Day</p>
+          <h3>Barat Signature</h3>
+          <p>The classic bridal look — a sculpted base, defined eyes and a finish that lasts from entrance to rukhsati.</p>
+          <ul>
+            <li>Signature bridal makeup</li>
+            <li>Bridal hairstyling</li>
+            <li>Dupatta &amp; jewellery setting</li>
+            <li>Lashes &amp; final touch-up check</li>
+          </ul>
+          <a class="ask" href="https://wa.me/923459669979?text=Assalamualaikum%2C%20please%20share%20details%20of%20the%20Barat%20signature%20bridal%20package." target="_blank" rel="noopener">Ask on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="pkg reveal">
+          <p class="day">The Reception</p>
+          <h3>Walima Soft Glam</h3>
+          <p>Lighter and luminous — soft shimmer, gentle definition, entirely you.</p>
+          <ul>
+            <li>Soft glam makeup</li>
+            <li>Elegant hairstyling</li>
+            <li>Dupatta pinning &amp; setting</li>
+            <li>Lashes &amp; finishing</li>
+          </ul>
+          <a class="ask" href="https://wa.me/923459669979?text=Assalamualaikum%2C%20please%20share%20details%20of%20the%20Walima%20soft%20glam%20look." target="_blank" rel="noopener">Ask on WhatsApp &rarr;</a>
+        </article>
+
+        <article class="pkg reveal">
+          <p class="day">Complete Shaadi</p>
+          <h3>Full Bridal Package</h3>
+          <p>Mehndi, Barat and Walima with one team that knows your look across all three days.</p>
+          <ul>
+            <li>All three event looks</li>
+            <li>Pre-bridal consultation</li>
+            <li>Hair, dupatta &amp; jewellery setting</li>
+            <li>Priority date booking</li>
+          </ul>
+          <a class="ask" href="https://wa.me/923459669979?text=Assalamualaikum%2C%20please%20share%20details%20of%20the%20complete%20bridal%20package." target="_blank" rel="noopener">Ask on WhatsApp &rarr;</a>
+        </article>
+      </div>
+
+      <p class="note reveal">Package inclusions can be customised for your events. For current prices and date availability, message <a href="https://wa.me/923459669979" target="_blank" rel="noopener">0345 9669979</a> on WhatsApp.</p>
+
+      <div class="salon-title reveal">
+        <div>
+          <p class="eyebrow">Everyday Beauty</p>
+          <h3>Salon services, <em>beyond the bride</em></h3>
+        </div>
+        <p>For the dholki, the Eid facial, a fresh haircut — or a manicure that has nothing to do with anyone&rsquo;s wedding at all.</p>
+      </div>
+
+      <div class="svc-grid">
+        <article class="svc reveal"><p class="num">No. 01</p><h4>Party Makeup</h4><p>Soft glam to full glam for guests, sisters and mothers of the bride — finished with lashes and hairstyling.</p></article>
+        <article class="svc reveal"><p class="num">No. 02</p><h4>Hair Cut &amp; Styling</h4><p>Cuts, blow-dries, curls and updos shaped to your hair type and the look you are dressing for.</p></article>
+        <article class="svc reveal"><p class="num">No. 03</p><h4>Hair Colour</h4><p>Full colour, highlights and balayage tones — discussed first, so the shade suits your skin and style.</p></article>
+        <article class="svc reveal"><p class="num">No. 04</p><h4>Facials &amp; Skin</h4><p>Glow and clean-up facials to prep skin before the big days, or simply to refresh it.</p></article>
+        <article class="svc reveal"><p class="num">No. 05</p><h4>Manicure &amp; Pedicure</h4><p>Neat, polished hands and feet — ready for mehndi, rings and close-up photos.</p></article>
+        <article class="svc reveal"><p class="num">No. 06</p><h4>Waxing &amp; Threading</h4><p>Gentle, careful grooming services to complete your pre-event preparation.</p></article>
+      </div>
+      <p class="note reveal">Service availability and prices are confirmed on WhatsApp — <a href="https://wa.me/923459669979" target="_blank" rel="noopener">0345 9669979</a>.</p>
+    </div>
+  </section>
+
+  <!-- EDITORIAL STRIP -->
+  <section class="strip">
+    <div class="strip-grid">
+      <div class="strip-img reveal">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1400&auto=format&fit=crop" alt="Hair being styled in a beauty salon — illustrative image">
+      </div>
+      <div class="strip-copy reveal">
+        <p class="eyebrow">The Natasha Way</p>
+        <h2>Planned with you,<br><em>not done to you.</em></h2>
+        <p>A bridal look should still look like you — just the most polished version. That is why every booking starts with a conversation, not a chair.</p>
+        <div class="steps">
+          <div class="step"><b>01</b><div><strong>Tell us your dates</strong><span>Message your event dates and the looks you have saved.</span></div></div>
+          <div class="step"><b>02</b><div><strong>Plan the look together</strong><span>Outfit, jewellery and dupatta style shape the makeup and hair.</span></div></div>
+          <div class="step"><b>03</b><div><strong>Arrive, relax, glow</strong><span>Makeup, hair and setting finished in one calm appointment.</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2>Moments of <em>getting ready</em></h2>
+        <div class="rule"></div>
+        <p>The brushes, the hair, the final check in the mirror — a feel for the studio experience.</p>
+      </div>
+      <div class="gal">
+        <figure class="tall reveal"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=1000&auto=format&fit=crop" alt="Beauty salon interior — illustrative image"><figcaption>The Studio</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1000&auto=format&fit=crop" alt="Makeup and cosmetics — illustrative image"><figcaption>Makeup Kit</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1000&auto=format&fit=crop" alt="Hairstyling in a salon — illustrative image"><figcaption>Hair Styling</figcaption></figure>
+        <figure class="tall reveal"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=1000&auto=format&fit=crop" alt="Makeup being applied — illustrative image"><figcaption>Soft Glam</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1000&auto=format&fit=crop" alt="Makeup brushes and palette — illustrative image"><figcaption>Colour Palette</figcaption></figure>
+        <figure class="wide reveal"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=1400&auto=format&fit=crop" alt="Facial skincare treatment — illustrative image"><figcaption>Skin &amp; Facials</figcaption></figure>
+      </div>
+      <p class="disclose reveal">Gallery and hero images are illustrative stock photographs showing the style of services — they are not photographs of Natasha Bridal Studio&rsquo;s own work or premises.</p>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking">
+    <div class="wrap book-grid">
+      <div class="book-info reveal">
+        <p class="eyebrow">Booking</p>
+        <h2>Reserve your<br><em>shaadi dates</em></h2>
+        <p>Bridal dates in wedding season are booked well in advance. Send your dates on WhatsApp and the studio will confirm availability, package details and prices.</p>
+        <div class="info-list">
+          <div><span>WhatsApp</span><b><a href="https://wa.me/923459669979" target="_blank" rel="noopener">0345 9669979</a></b></div>
+          <div><span>Studio</span><b>Bangash Plaza, Ghauri Town<br>Phase 4A, Islamabad</b></div>
+          <div><span>Opening Hours</span><b>Please confirm on WhatsApp</b></div>
+          <div><span>Prices</span><b>Ask on WhatsApp</b></div>
+        </div>
+      </div>
+
+      <form id="bookForm" class="reveal">
+        <h3>Request an appointment</h3>
+        <p>Fill this in and it opens as a ready-to-send WhatsApp message to the studio.</p>
+        <div class="two">
+          <div class="field"><label for="name">Your Name</label><input id="name" type="text" placeholder="e.g. Ayesha Khan" autocomplete="name"></div>
+          <div class="field"><label for="date">Event Date</label><input id="date" type="date"></div>
+        </div>
+        <div class="field">
+          <label for="service">I am interested in</label>
+          <select id="service">
+            <option>Complete Bridal Package (Mehndi + Barat + Walima)</option>
+            <option>Barat Signature Bridal</option>
+            <option>Mehndi Look</option>
+            <option>Walima Soft Glam</option>
+            <option>Party Makeup</option>
+            <option>Hair Cut / Colour / Styling</option>
+            <option>Facial &amp; Skin</option>
+            <option>Manicure &amp; Pedicure</option>
+            <option>Other Salon Service</option>
+          </select>
+        </div>
+        <div class="field"><label for="msg">Anything we should know?</label><textarea id="msg" placeholder="Outfit colour, venue, preferred time, questions about prices..."></textarea></div>
+        <button class="btn btn-solid" type="submit">Send via WhatsApp</button>
+        <p class="form-note">Prefer to chat directly? Message <a href="https://wa.me/923459669979" target="_blank" rel="noopener">0345 9669979</a></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><b>Natasha</b><span>Bridal Studio &amp; Beauty Salon</span></a>
+    <p>Bangash Plaza, Ghauri Town Phase 4A, Islamabad<br>WhatsApp: <a href="https://wa.me/923459669979" target="_blank" rel="noopener">0345 9669979</a> &middot; Hours and prices confirmed on WhatsApp</p>
+    <div class="foot-links">
+      <a href="#services">Services</a><a href="#bridal">Bridal</a><a href="#gallery">Gallery</a><a href="#booking">Booking</a>
+    </div>
+    <p class="copy">Demo website concept for Natasha Bridal Studio &amp; Beauty Salon. Images are illustrative stock photographs, not the studio&rsquo;s own work. Please confirm services, prices and hours with the studio on WhatsApp.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923459669979?text=Assalamualaikum%2C%20I%20would%20like%20to%20ask%20about%20booking%20at%20Natasha%20Bridal%20Studio." target="_blank" rel="noopener">WhatsApp 0345 9669979</a>
+
+<script>
+var burger=document.getElementById('burger'),menu=document.getElementById('mobileMenu');
+burger.addEventListener('click',function(){menu.classList.toggle('open')});
+menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open')})});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+document.getElementById('bookForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var name=document.getElementById('name').value.trim();
+  var date=document.getElementById('date').value;
+  var service=document.getElementById('service').value;
+  var msg=document.getElementById('msg').value.trim();
+  var lines=['Assalamualaikum, I would like to ask about a booking at Natasha Bridal Studio & Beauty Salon.'];
+  if(name)lines.push('Name: '+name);
+  lines.push('Interested in: '+service);
+  if(date)lines.push('Event date: '+date);
+  if(msg)lines.push('Details: '+msg);
+  lines.push('Please share availability and prices. Thank you.');
+  window.open('https://wa.me/923459669979?text='+encodeURIComponent(lines.join('\n')),'_blank');
+});
+</script>
+</body>
+</html>
