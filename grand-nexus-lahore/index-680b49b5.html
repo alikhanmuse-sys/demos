@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Nexus Lahore — Luxury Wedding Marquee</title>
+<meta name="description" content="Grand Nexus Lahore wedding marquee at Frishta Farmhouse, PASCO Society, Main Canal Road, Lahore. Mehndi, Barat and Walima. WhatsApp 0333-4646463.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0d0c0a; --charcoal:#171512; --charcoal2:#201d18; --gold:#c9a24b; --gold2:#e6c87a;
+  --cream:#f3ead8; --muted:#b8ad97; --line:rgba(201,162,75,.35);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font-family:'Jost',sans-serif;font-weight:300;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.05}
+.eyebrow{letter-spacing:.38em;text-transform:uppercase;font-size:.68rem;color:var(--gold2);font-weight:500}
+.btn{display:inline-block;white-space:nowrap;padding:15px 30px;border:1px solid var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:.74rem;font-weight:500;transition:.3s;background:transparent;color:var(--cream);cursor:pointer;font-family:'Jost',sans-serif}
+.btn.gold{background:linear-gradient(135deg,#b98f35,var(--gold2));color:#171207;border-color:transparent}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(201,162,75,.25)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+
+/* Header — one line */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(13,12,10,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1320px;margin:0 auto;padding:0 28px;height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{white-space:nowrap;font-family:'Cormorant Garamond',serif;font-size:1.45rem;letter-spacing:.22em;font-weight:700}
+.logo span{color:var(--gold2)}
+.logo small{display:block;font-family:'Jost',sans-serif;font-size:.55rem;letter-spacing:.42em;color:var(--muted);font-weight:400;margin-top:-4px}
+.links{display:flex;gap:34px;white-space:nowrap}
+.links a{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.links a:hover{color:var(--gold2)}
+.nav .btn{padding:11px 20px}
+.burger{display:none;background:none;border:1px solid var(--line);width:44px;height:40px;cursor:pointer;flex:none}
+.burger i{display:block;width:20px;height:1px;background:var(--gold2);margin:5px auto}
+.mobile-menu{display:none;background:#12100d;border-top:1px solid var(--line);padding:14px 28px 20px}
+.mobile-menu a{display:block;padding:11px 0;letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;border-bottom:1px solid rgba(255,255,255,.06)}
+.mobile-menu.open{display:block}
+
+/* Hero — large full-bleed */
+.hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:slowzoom 18s ease-in-out infinite alternate}
+@keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,10,.55),rgba(13,12,10,.18) 42%,rgba(13,12,10,.94) 92%)}
+.hero-inner{position:relative;z-index:2;width:100%;max-width:1320px;margin:0 auto;padding:150px 28px 64px}
+.hero h1{font-size:clamp(3.4rem,9vw,7.6rem);letter-spacing:.02em;margin:16px 0 6px}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.rule{width:86px;height:1px;background:var(--gold);margin:24px 0}
+.hero p{max-width:620px;color:#e7dcc4;font-size:1.06rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:14px 34px;margin:26px 0 34px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+
+/* Booking — first after hero */
+.booking{background:linear-gradient(180deg,var(--black),var(--charcoal));padding:92px 0;border-bottom:1px solid var(--line)}
+.booking-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:start}
+.booking h2{font-size:clamp(2.5rem,5vw,4rem);margin:14px 0 18px}
+.booking h2 em{color:var(--gold2)}
+.booking .lead{color:var(--muted);max-width:480px}
+.contact-lines{margin-top:38px;border-top:1px solid var(--line)}
+.contact-lines div{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.contact-lines b{display:block;font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold2);font-weight:500;margin-bottom:5px}
+.contact-lines a.big{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;white-space:nowrap}
+form{background:rgba(255,255,255,.035);border:1px solid var(--line);padding:38px}
+form h3{font-size:1.9rem;margin-bottom:6px}
+form p{color:var(--muted);font-size:.92rem;margin-bottom:26px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+label{display:block;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px;font-weight:500}
+input,select,textarea{width:100%;background:#100e0b;border:1px solid rgba(201,162,75,.3);color:var(--cream);padding:14px 15px;font-family:'Jost',sans-serif;font-size:.96rem;border-radius:0;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--gold2)}
+textarea{min-height:96px;resize:vertical}
+form .btn{width:100%;text-align:center}
+.form-note{font-size:.8rem;color:var(--muted);text-align:center;margin-top:14px}
+
+/* Sections */
+section.block{padding:104px 0}
+.head{max-width:760px;margin-bottom:56px}
+.head h2{font-size:clamp(2.6rem,5.4vw,4.3rem);margin:14px 0 16px}
+.head h2 em{color:var(--gold2)}
+.head p{color:var(--muted)}
+
+/* Spaces — large editorial rows */
+.space{display:grid;grid-template-columns:1.25fr .75fr;gap:0;margin-bottom:34px;border:1px solid rgba(201,162,75,.22);background:var(--charcoal)}
+.space:nth-child(even){grid-template-columns:.75fr 1.25fr}
+.space:nth-child(even) .space-img{order:2}
+.space-img{min-height:460px;overflow:hidden}
+.space-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.space:hover .space-img img{transform:scale(1.06)}
+.space-copy{padding:52px 46px;display:flex;flex-direction:column;justify-content:center}
+.space-copy .num{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--gold2);letter-spacing:.3em}
+.space-copy h3{font-size:2.6rem;margin:12px 0 14px}
+.space-copy p{color:var(--muted)}
+.space-copy ul{list-style:none;margin-top:22px}
+.space-copy li{padding:9px 0;border-top:1px solid rgba(255,255,255,.07);font-size:.92rem;color:#ddd2ba}
+.space-copy li::before{content:"—  ";color:var(--gold)}
+
+/* Events */
+.events{background:var(--charcoal);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.event{position:relative;min-height:560px;overflow:hidden;display:flex;align-items:flex-end}
+.event img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.event:hover img{transform:scale(1.07)}
+.event::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 34%,rgba(10,9,7,.94))}
+.event-copy{position:relative;z-index:2;padding:34px 30px}
+.event-copy h3{font-size:2.5rem;margin:8px 0 10px}
+.event-copy p{color:#d9cfb6;font-size:.95rem}
+.event-copy a{display:inline-block;margin-top:18px;white-space:nowrap;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);border-bottom:1px solid var(--gold);padding-bottom:5px}
+
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px}
+.gallery-grid figure{overflow:hidden;position:relative}
+.gallery-grid figure.tall{grid-row:span 2}
+.gallery-grid figure.wide{grid-column:span 2}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1s ease}
+.gallery-grid figure:hover img{transform:scale(1.07)}
+.gallery-grid figcaption{position:absolute;left:16px;bottom:12px;z-index:2;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:#fff;text-shadow:0 2px 12px #000}
+.disclaimer{margin-top:26px;color:var(--muted);font-size:.84rem;border-left:2px solid var(--gold);padding-left:16px;max-width:820px}
+
+/* Visit / footer */
+.visit{position:relative;padding:120px 0;overflow:hidden;text-align:center}
+.visit img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.visit::after{content:"";position:absolute;inset:0;background:rgba(10,9,7,.82)}
+.visit .wrap{position:relative;z-index:2}
+.visit h2{font-size:clamp(2.8rem,6vw,4.8rem);margin:16px 0}
+.visit h2 em{color:var(--gold2)}
+.visit p{color:#ddd2ba;max-width:640px;margin:0 auto 14px}
+.visit .phone{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:700;white-space:nowrap;color:var(--gold2)}
+.visit .hero-actions{justify-content:center;margin-top:32px}
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.84rem}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:linear-gradient(135deg,#b98f35,var(--gold2));color:#171207;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;padding:15px 20px;white-space:nowrap;box-shadow:0 16px 38px rgba(0,0,0,.45)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .links,.nav .btn{display:none}
+  .burger{display:block}
+  .booking-grid,.space,.space:nth-child(even){grid-template-columns:1fr}
+  .space:nth-child(even) .space-img{order:0}
+  .space-img{min-height:320px}
+  .event-grid{grid-template-columns:1fr}
+  .event{min-height:440px}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .frow{grid-template-columns:1fr}
+  form{padding:28px 22px}
+  .space-copy{padding:36px 26px}
+  section.block{padding:76px 0}
+  .booking{padding:72px 0}
+}
+@media(max-width:480px){
+  .wrap,.nav,.hero-inner{padding-left:20px;padding-right:20px}
+  .logo{font-size:1.18rem}
+  .hero h1{font-size:3.35rem}
+  .btn{padding:14px 20px;font-size:.68rem}
+  .gallery-grid{grid-auto-rows:168px;gap:10px}
+  .contact-lines a.big{font-size:1.65rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top">GRAND <span>NEXUS</span><small>LAHORE &nbsp;·&nbsp; WEDDING MARQUEE</small></a>
+    <nav class="links">
+      <a href="#booking">Booking</a><a href="#spaces">Spaces</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="btn gold" href="https://wa.me/923334646463?text=Assalamualaikum%2C%20I%20want%20to%20check%20a%20date%20at%20Grand%20Nexus%20Lahore." target="_blank" rel="noopener">WhatsApp Us</a>
+    <button class="burger" id="burger" aria-label="Open menu"><i></i><i></i><i></i></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#booking">Booking</a><a href="#spaces">Spaces</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a>
+    <a href="https://wa.me/923334646463" target="_blank" rel="noopener">WhatsApp 0333-4646463</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=2000&auto=format&fit=crop" alt="Elegant wedding marquee hall with chandeliers and dressed tables — illustrative photo">
+  <div class="hero-inner">
+    <p class="eyebrow">Frishta Farmhouse · Main Canal Road · Lahore</p>
+    <h1>Grand Nexus<br><em>Lahore</em></h1>
+    <div class="rule"></div>
+    <p>A luxury wedding marquee for mehndi colour, barat grandeur and a walima evening under warm lights — in PASCO Society, on Main Canal Road.</p>
+    <div class="hero-meta">
+      <span>Mehndi</span><span>Barat</span><span>Walima</span><span>WhatsApp 0333-4646463</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn gold" href="#booking">Check Your Date</a>
+      <a class="btn" href="#gallery">View Gallery</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING FIRST -->
+<section class="booking" id="booking">
+  <div class="wrap booking-grid">
+    <div class="reveal">
+      <p class="eyebrow">Booking Inquiry</p>
+      <h2>Tell us your date.<br><em>We will take it from there.</em></h2>
+      <p class="lead">Share your function, preferred date and expected guests. Your inquiry opens directly in WhatsApp — no waiting on a form inbox, and the team can confirm availability and arrange your visit.</p>
+      <div class="contact-lines">
+        <div><b>WhatsApp / Call</b><a class="big" href="https://wa.me/923334646463" target="_blank" rel="noopener">0333-4646463</a></div>
+        <div><b>Address</b>Frishta Farmhouse, PASCO Society,<br>Main Canal Road, Lahore</div>
+        <div><b>Functions</b>Mehndi &nbsp;·&nbsp; Barat &nbsp;·&nbsp; Walima &nbsp;·&nbsp; Engagement</div>
+      </div>
+    </div>
+    <form id="inquiryForm" class="reveal">
+      <h3>Check date availability</h3>
+      <p>Fill this in and send it on WhatsApp in one tap.</p>
+      <div class="frow">
+        <div class="field"><label for="name">Your Name</label><input id="name" required placeholder="Full name"></div>
+        <div class="field"><label for="phone">Your Phone</label><input id="phone" required placeholder="03XX-XXXXXXX"></div>
+      </div>
+      <div class="frow">
+        <div class="field"><label for="eventType">Function</label>
+          <select id="eventType"><option>Mehndi</option><option>Barat</option><option>Walima</option><option>Engagement</option><option>Other Celebration</option></select>
+        </div>
+        <div class="field"><label for="date">Preferred Date</label><input id="date" type="date" required></div>
+      </div>
+      <div class="field"><label for="guests">Expected Guests</label><input id="guests" type="number" min="1" placeholder="Expected number of guests"></div>
+      <div class="field"><label for="notes">Anything We Should Know</label><textarea id="notes" placeholder="Decor theme, timing, or questions for the team"></textarea></div>
+      <button class="btn gold" type="submit">Send Inquiry on WhatsApp</button>
+      <p class="form-note">Opens WhatsApp to 0333-4646463 with your details filled in.</p>
+    </form>
+  </div>
+</section>
+
+<!-- SPACES -->
+<section class="block" id="spaces">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">The Spaces</p>
+      <h2>One address,<br><em>every kind of evening.</em></h2>
+      <p>From a colour-filled mehndi to a formal walima, the setting changes with your function. Tell the team your guest count on WhatsApp and they will guide you to the right layout for your date.</p>
+    </div>
+
+    <article class="space reveal">
+      <div class="space-img"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1600&auto=format&fit=crop" alt="Long dressed tables under warm string lights — illustrative photo"></div>
+      <div class="space-copy">
+        <span class="num">01 — THE MARQUEE</span>
+        <h3>The Marquee Hall</h3>
+        <p>The main celebration space — dressed tables, a stage framed in light, and room for the whole family to gather around the couple.</p>
+        <ul><li>Stage and decor styling</li><li>Dressed guest seating</li><li>Warm evening lighting</li></ul>
+      </div>
+    </article>
+
+    <article class="space reveal">
+      <div class="space-img"><img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=1600&auto=format&fit=crop" alt="Open-air evening reception with string lights — illustrative photo"></div>
+      <div class="space-copy">
+        <span class="num">02 — OPEN AIR</span>
+        <h3>The Lawn</h3>
+        <p>An open-air setting at Frishta Farmhouse for evenings that breathe — entrance moments, photographs and guests mingling under the lights.</p>
+        <ul><li>Open-air celebrations</li><li>Entrance and photo moments</li><li>Evening under string lights</li></ul>
+      </div>
+    </article>
+
+    <article class="space reveal">
+      <div class="space-img"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1600&auto=format&fit=crop" alt="Elegant banquet table setting with florals — illustrative photo"></div>
+      <div class="space-copy">
+        <span class="num">03 — THE DETAILS</span>
+        <h3>Stage &amp; Decor</h3>
+        <p>Blush and pastel for a soft walima, rich colour for mehndi, classic gold for barat — the decor follows your theme, down to the table.</p>
+        <ul><li>Theme-based stage decor</li><li>Floral and table styling</li><li>Colour palettes for every function</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="block events" id="events">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Your Functions</p>
+      <h2>Mehndi. Barat. <em>Walima.</em></h2>
+      <p>Three evenings, three moods — each one styled for the function it is, not copied from the last.</p>
+    </div>
+    <div class="event-grid">
+      <article class="event reveal">
+        <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=1200&auto=format&fit=crop" alt="Colourful mehndi-night lights and celebration — illustrative photo">
+        <div class="event-copy">
+          <p class="eyebrow">Colour &amp; Music</p><h3>Mehndi</h3>
+          <p>Dholki energy, marigold colour and a dance floor that does not sit down. The brightest night of the week, dressed like it.</p>
+          <a href="https://wa.me/923334646463?text=Assalamualaikum%2C%20I%20want%20to%20check%20a%20Mehndi%20date%20at%20Grand%20Nexus%20Lahore." target="_blank" rel="noopener">Check Mehndi Dates</a>
+        </div>
+      </article>
+      <article class="event reveal">
+        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1200&auto=format&fit=crop" alt="Rich floral wedding table decor in warm tones — illustrative photo">
+        <div class="event-copy">
+          <p class="eyebrow">Grandeur &amp; Tradition</p><h3>Barat</h3>
+          <p>The grand arrival, the stage, the family photographs — a formal evening with decor that carries the weight of the day.</p>
+          <a href="https://wa.me/923334646463?text=Assalamualaikum%2C%20I%20want%20to%20check%20a%20Barat%20date%20at%20Grand%20Nexus%20Lahore." target="_blank" rel="noopener">Check Barat Dates</a>
+        </div>
+      </article>
+      <article class="event reveal">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop" alt="Soft evening lights and celebration glow — illustrative photo">
+        <div class="event-copy">
+          <p class="eyebrow">Soft &amp; Elegant</p><h3>Walima</h3>
+          <p>Blush tones, twinkling lights and a calm, graceful reception — the evening everyone remembers for how it felt.</p>
+          <a href="https://wa.me/923334646463?text=Assalamualaikum%2C%20I%20want%20to%20check%20a%20Walima%20date%20at%20Grand%20Nexus%20Lahore." target="_blank" rel="noopener">Check Walima Dates</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="block" id="gallery">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Gallery</p>
+      <h2>Picture <em>your night</em> here.</h2>
+      <p>Hall, lawn, stage and table — the moments your guests will walk into.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <figure class="wide tall"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1600&auto=format&fit=crop" alt="Marquee hall with chandeliers — illustrative"><figcaption>The Hall</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=1000&auto=format&fit=crop" alt="Colourful celebration confetti — illustrative"><figcaption>Mehndi Colour</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1000&auto=format&fit=crop" alt="Elegant dressed dining table — illustrative"><figcaption>The Table</figcaption></figure>
+      <figure class="tall"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1200&auto=format&fit=crop" alt="Tables under string lights — illustrative"><figcaption>Evening Lights</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1000&auto=format&fit=crop" alt="Pink floral arrangement — illustrative"><figcaption>Florals</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?q=80&w=1000&auto=format&fit=crop" alt="Stage lights in rich colour — illustrative"><figcaption>Stage Lights</figcaption></figure>
+      <figure class="wide"><img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=1600&auto=format&fit=crop" alt="Open-air reception at dusk — illustrative"><figcaption>The Lawn</figcaption></figure>
+    </div>
+    <p class="disclaimer">Photos on this demo page are illustrative decor and venue images, not Grand Nexus's own event photographs. Visit the venue or message on WhatsApp to see real setups from recent functions.</p>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit">
+  <img class="bg" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=2000&auto=format&fit=crop" alt="">
+  <div class="wrap reveal">
+    <p class="eyebrow">Visit Grand Nexus</p>
+    <h2>Come and see<br><em>the lights come on.</em></h2>
+    <p>Frishta Farmhouse, PASCO Society, Main Canal Road, Lahore</p>
+    <a class="phone" href="https://wa.me/923334646463" target="_blank" rel="noopener">0333-4646463</a>
+    <div class="hero-actions">
+      <a class="btn gold" href="https://wa.me/923334646463?text=Assalamualaikum%2C%20I%20want%20to%20visit%20Grand%20Nexus%20Lahore%20and%20check%20my%20date." target="_blank" rel="noopener">Book a Visit</a>
+      <a class="btn" href="#booking">Check Your Date</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>Grand Nexus Lahore — Frishta Farmhouse, PASCO Society, Main Canal Road, Lahore</span>
+    <span>WhatsApp <a href="https://wa.me/923334646463" target="_blank" rel="noopener" style="color:var(--gold2)">0333-4646463</a></span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923334646463?text=Assalamualaikum%2C%20I%20want%20to%20check%20a%20date%20at%20Grand%20Nexus%20Lahore." target="_blank" rel="noopener">WhatsApp 0333-4646463</a>
+
+<script>
+document.getElementById('burger').addEventListener('click',function(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+document.querySelectorAll('#mobileMenu a').forEach(function(a){
+  a.addEventListener('click',function(){document.getElementById('mobileMenu').classList.remove('open')});
+});
+var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+document.getElementById('inquiryForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var v=function(id){return document.getElementById(id).value.trim()};
+  var lines=[
+    'Assalamualaikum, I want to check a date at Grand Nexus Lahore.',
+    'Name: '+v('name'),
+    'Phone: '+v('phone'),
+    'Function: '+v('eventType'),
+    'Preferred date: '+v('date')
+  ];
+  if(v('guests')) lines.push('Expected guests: '+v('guests'));
+  if(v('notes')) lines.push('Notes: '+v('notes'));
+  window.open('https://wa.me/923334646463?text='+encodeURIComponent(lines.join('\n')),'_blank');
+});
+</script>
+</body>
+</html>
