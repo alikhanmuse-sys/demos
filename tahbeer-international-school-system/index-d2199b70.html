@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tahbeer International School System — Abbottabad</title>
+<meta name="description" content="Tahbeer International School System, Jinnahabad Abbottabad. Admissions open Play Group to Grade 8. WhatsApp +92 333 5056317.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--sky:#0284c7;--sky2:#38bdf8;--pale:#e0f2fe;--sun:#facc15;--sun2:#fef9c3;--green:#16a34a;--green2:#dcfce7;--ink:#0c2d48;--mut:#4b6b82;--white:#fff;--r:24px}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Nunito',sans-serif;color:var(--ink);background:#f7fcff;overflow-x:hidden;line-height:1.6}
+h1,h2,h3,.logo{font-family:'Baloo 2',cursive;line-height:1.12}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-weight:900;border-radius:999px;padding:13px 24px;font-size:.95rem;transition:.25s;border:3px solid transparent;cursor:pointer}
+.btn:hover{transform:translateY(-3px)}
+.btn-sun{background:var(--sun);color:#713f12;box-shadow:0 8px 0 #eab308}
+.btn-green{background:var(--green);color:#fff;box-shadow:0 8px 0 #14532d}
+.btn-white{background:#fff;color:var(--sky);box-shadow:0 8px 0 rgba(2,132,199,.25)}
+.btn-outline{background:#fff;color:var(--sky);border-color:var(--sky2)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:4px solid var(--sun)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 22px;max-width:1180px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:11px;white-space:nowrap;font-size:1.18rem;font-weight:800;color:var(--sky)}
+.logo small{display:block;font-family:'Nunito';font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:900}
+.mark{width:46px;height:46px;flex:0 0 46px;border-radius:16px 16px 16px 4px;background:linear-gradient(135deg,var(--sky2),var(--green));color:#fff;display:grid;place-items:center;font-size:1.35rem;transform:rotate(-4deg)}
+.links{display:flex;gap:24px;font-weight:900;font-size:.92rem}
+.links a:hover{color:var(--sky)}
+.nav .btn{padding:10px 18px}
+.burger{display:none;background:var(--pale);border:0;width:46px;height:46px;border-radius:14px;font-size:1.3rem;color:var(--sky);cursor:pointer}
+.mobile{display:none;padding:8px 22px 18px;background:#fff}
+.mobile a{display:block;padding:11px 4px;font-weight:900;border-bottom:1px dashed #bae6fd}
+.mobile.open{display:block}
+/* hero */
+.hero{position:relative;background:linear-gradient(180deg,#bae6fd 0%,#e0f2fe 62%,#f7fcff 100%);overflow:hidden;padding:58px 0 0}
+.blob{position:absolute;border-radius:50%;opacity:.55}
+.b1{width:340px;height:340px;background:var(--sun);top:-150px;right:-70px}
+.b2{width:190px;height:190px;background:#86efac;bottom:90px;left:-80px}
+.b3{width:90px;height:90px;background:#7dd3fc;top:110px;left:44%}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+.pill{display:inline-flex;white-space:nowrap;background:#fff;color:var(--green);font-weight:900;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;padding:8px 16px;border-radius:999px;box-shadow:0 4px 14px rgba(2,132,199,.15)}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.4rem);font-weight:800;margin:18px 0 14px}
+.hero h1 .hl{background:linear-gradient(transparent 58%,var(--sun) 58%);padding:0 4px}
+.hero h1 .gr{color:var(--green)}
+.hero p{font-size:1.08rem;color:var(--mut);font-weight:700;max-width:520px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0 22px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:56px}
+.fact{background:#fff;border-radius:16px;padding:10px 16px;font-weight:900;font-size:.88rem;box-shadow:0 4px 12px rgba(2,132,199,.1)}
+.fact b{color:var(--sky)}
+.hero-img{position:relative;height:470px;border-radius:44px 44px 44px 12px;overflow:hidden;border:8px solid #fff;box-shadow:0 24px 50px rgba(2,132,199,.28);transform:rotate(1.5deg);margin-bottom:56px}
+.badge{position:absolute;left:-8px;bottom:78px;background:#fff;border-radius:20px;padding:14px 18px;box-shadow:0 14px 30px rgba(12,45,72,.18);transform:rotate(-3deg);z-index:2}
+.badge b{font-family:'Baloo 2';color:var(--sky);font-size:1.05rem;display:block;line-height:1.1}
+.badge span{font-size:.8rem;font-weight:800;color:var(--mut)}
+.wave{display:block;width:100%;height:54px;margin-bottom:-1px}
+/* sections */
+section{padding:72px 0}
+.kicker{color:var(--green);font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:800;margin:8px 0 12px}
+.lead{color:var(--mut);font-weight:700;max-width:640px}
+.center{text-align:center}.center .lead{margin:0 auto}
+/* admissions */
+#admissions{background:#fff;padding-top:18px}
+.adm-card{margin-top:36px;background:linear-gradient(135deg,var(--sky),#0369a1);border-radius:36px;padding:38px;color:#fff;position:relative;overflow:hidden}
+.adm-card:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:rgba(250,204,21,.35);top:-130px;right:-60px}
+.adm-grid{position:relative;display:grid;grid-template-columns:1fr 1.25fr;gap:36px;align-items:start}
+.adm-card h3{font-size:1.9rem;margin-bottom:10px}
+.adm-card p{color:#e0f2fe;font-weight:700}
+.adm-card .btn{margin-top:22px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.step{background:rgba(255,255,255,.14);border:2px dashed rgba(255,255,255,.45);border-radius:20px;padding:18px}
+.step i{font-style:normal;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--sun);color:#713f12;font-family:'Baloo 2';font-weight:800;font-size:1.1rem;margin-bottom:10px}
+.step b{display:block;font-family:'Baloo 2';font-size:1.05rem}
+.step span{font-size:.9rem;color:#e0f2fe;font-weight:700}
+.note{margin-top:16px;background:var(--sun2);border:2px dashed #eab308;border-radius:18px;padding:16px 20px;font-weight:800;color:#713f12}
+/* classes */
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.level{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 12px 30px rgba(2,132,199,.1);transition:.25s}
+.level:hover{transform:translateY(-6px) rotate(-.4deg)}
+.level .ph{height:190px}
+.level .bd{padding:24px}
+.tag{display:inline-block;white-space:nowrap;font-size:.72rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:10px}
+.t-sky{background:var(--pale);color:var(--sky)}.t-sun{background:var(--sun2);color:#a16207}.t-gr{background:var(--green2);color:var(--green)}
+.level h3{font-size:1.45rem;margin-bottom:8px}
+.level p{color:var(--mut);font-weight:700;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{font-size:.8rem;font-weight:900;background:#f0f9ff;border:2px solid #bae6fd;color:var(--sky);padding:5px 12px;border-radius:999px;white-space:nowrap}
+/* parent */
+#parents{background:linear-gradient(180deg,#f0fdf4,#f7fcff)}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.p-card{background:#fff;border-radius:var(--r);padding:28px;box-shadow:0 12px 30px rgba(22,163,74,.1)}
+.p-card .ic{width:56px;height:56px;border-radius:18px 18px 18px 5px;display:grid;place-items:center;font-family:'Baloo 2';font-weight:800;font-size:1.25rem;margin-bottom:16px}
+.ic1{background:var(--pale);color:var(--sky)}.ic2{background:var(--sun2);color:#a16207}.ic3{background:var(--green2);color:var(--green)}
+.p-card h3{font-size:1.3rem;margin-bottom:8px}
+.p-card p,.p-card li{color:var(--mut);font-weight:700;font-size:.95rem}
+.p-card ul{list-style:none;margin-top:8px}
+.p-card li{padding:5px 0 5px 24px;position:relative}
+.p-card li:before{content:"";position:absolute;left:2px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--sun);border:2px solid #eab308}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px}
+.gal figure{border-radius:22px;overflow:hidden;height:210px;position:relative;box-shadow:0 10px 24px rgba(2,132,199,.14)}
+.gal figure:nth-child(1){grid-column:span 2}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);font-weight:900;font-size:.82rem;padding:6px 14px;border-radius:999px;color:var(--sky)}
+.gal img{transition:.4s}.gal figure:hover img{transform:scale(1.07)}
+.disc{margin-top:18px;font-size:.85rem;color:var(--mut);font-weight:700;text-align:center}
+/* contact */
+#contact{background:#fff}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:38px;align-items:start}
+.c-info{background:var(--pale);border-radius:32px;padding:34px}
+.c-info h3{font-size:1.6rem;color:var(--sky);margin-bottom:14px}
+.row{display:flex;gap:14px;padding:14px 0;border-bottom:2px dashed #bae6fd;font-weight:800}
+.row:last-of-type{border:0}
+.row span{color:var(--mut);font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;display:block}
+.row a{color:var(--sky);font-size:1.15rem;font-family:'Baloo 2'}
+form{background:#fff;border:3px solid var(--pale);border-radius:32px;padding:34px;box-shadow:0 16px 36px rgba(2,132,199,.1)}
+form h3{font-size:1.5rem;margin-bottom:6px}
+form p{color:var(--mut);font-weight:700;font-size:.92rem;margin-bottom:18px}
+label{font-weight:900;font-size:.85rem;display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;font-family:'Nunito';font-weight:700;padding:13px 16px;border:2px solid #bae6fd;border-radius:16px;background:#f7fcff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--sun);border-color:var(--sky2)}
+form .btn{width:100%;justify-content:center;margin-top:20px;border:0}
+footer{background:var(--ink);color:#bae6fd;padding:44px 0 30px;text-align:center}
+footer .logo{color:#fff;justify-content:center}
+footer p{font-weight:700;font-size:.9rem;margin-top:10px}
+footer a{color:var(--sun);font-weight:900}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--green);color:#fff;font-weight:900;white-space:nowrap;padding:14px 20px;border-radius:999px;box-shadow:0 12px 28px rgba(22,163,74,.45)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.links,.nav .btn{display:none}.burger{display:block}
+.hero-grid,.adm-grid,.c-grid{grid-template-columns:1fr}
+.hero-img{height:320px;margin-bottom:70px}.badge{bottom:96px}
+.levels,.p-grid{grid-template-columns:1fr}
+.gal{grid-template-columns:1fr 1fr}.gal figure:nth-child(1){grid-column:span 2}
+.steps{grid-template-columns:1fr}
+section{padding:52px 0}.adm-card{padding:26px}
+.logo{font-size:1rem}.hero-facts{margin-bottom:8px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top"><span class="mark">T</span><span>Tahbeer International<small>School System · Abbottabad</small></span></a>
+    <nav class="links">
+      <a href="#admissions">Admissions</a><a href="#classes">Classes</a><a href="#parents">For Parents</a><a href="#campus">Campus Life</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-sun" href="https://wa.me/923335056317?text=Assalamualaikum%2C%20I%20want%20admission%20information%20for%20my%20child." target="_blank" rel="noopener">Admissions Open</a>
+    <button class="burger" id="burger" aria-label="Open menu">&#9776;</button>
+  </div>
+  <nav class="mobile" id="mobile">
+    <a href="#admissions">Admissions</a><a href="#classes">Classes</a><a href="#parents">For Parents</a><a href="#campus">Campus Life</a><a href="#contact">Contact</a>
+    <a href="https://wa.me/923335056317" target="_blank" rel="noopener">WhatsApp: +92 333 5056317</a>
+  </nav>
+</header>
+
+<div class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">Admissions Open — Play Group to Grade 8</span>
+      <h1>Where little learners <span class="hl">grow bright</span> and <span class="gr">dream big.</span></h1>
+      <p>A friendly school in Jinnahabad, Abbottabad where children learn with confidence, good manners and a love of reading — from their very first day in Play Group to Grade 8.</p>
+      <div class="hero-cta">
+        <a class="btn btn-green" href="https://wa.me/923335056317?text=Assalamualaikum%2C%20I%20want%20admission%20information%20for%20my%20child." target="_blank" rel="noopener">WhatsApp the School</a>
+        <a class="btn btn-white" href="#classes">See Our Classes</a>
+      </div>
+      <div class="hero-facts">
+        <span class="fact"><b>Play Group – Grade 8</b></span>
+        <span class="fact">Jinnahabad, Abbottabad</span>
+        <span class="fact"><b>+92 333 5056317</b></span>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div class="hero-img"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop" alt="Children raising hands happily in a bright classroom"></div>
+      <div class="badge"><b>Visit us in Jinnahabad</b><span>Come see a school day, meet the teachers</span></div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 54" preserveAspectRatio="none"><path d="M0,32 C240,54 480,4 720,26 C960,48 1200,10 1440,30 L1440,54 L0,54 Z" fill="#ffffff"/></svg>
+</div>
+
+<section id="admissions">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">Admissions</span>
+      <h2>Joining Tahbeer is simple</h2>
+      <p class="lead">Four easy steps for parents. Message us on WhatsApp and we will guide you from your first visit to your child's first day.</p>
+    </div>
+    <div class="adm-card reveal">
+      <div class="adm-grid">
+        <div>
+          <h3>Admissions open for Play Group to Grade 8</h3>
+          <p>Seats are limited in each class. The quickest way to check a seat for your child is a short WhatsApp message — tell us the class you are looking for and we will reply with the next steps.</p>
+          <a class="btn btn-sun" href="https://wa.me/923335056317?text=Assalamualaikum%2C%20I%20want%20to%20ask%20about%20admission%20for%20my%20child." target="_blank" rel="noopener">Ask About a Seat</a>
+        </div>
+        <div class="steps">
+          <div class="step"><i>1</i><b>Message or visit</b><span>WhatsApp +92 333 5056317 or visit us in Jinnahabad, Abbottabad.</span></div>
+          <div class="step"><i>2</i><b>Meet the school</b><span>See the classrooms, meet the teachers and ask every question.</span></div>
+          <div class="step"><i>3</i><b>Child interaction</b><span>A friendly, age-appropriate meeting so we place your child right.</span></div>
+          <div class="step"><i>4</i><b>Confirm the seat</b><span>Complete the admission form and documents with our office.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="note reveal">Fees, class timings and seat availability are confirmed directly by the school office — please ask on WhatsApp <a href="https://wa.me/923335056317" target="_blank" rel="noopener" style="color:#0284c7">+92 333 5056317</a> so you always get the latest, correct information.</div>
+  </div>
+</section>
+
+<section id="classes" style="padding-top:10px">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">Our Classes</span>
+      <h2>One happy journey, Play Group to Grade 8</h2>
+      <p class="lead">Each stage builds on the last — play and phonics first, then strong reading, writing, maths and science as children grow.</p>
+    </div>
+    <div class="levels">
+      <article class="level reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?q=80&w=900&auto=format&fit=crop" alt="Young children learning through play"></div>
+        <div class="bd">
+          <span class="tag t-sun">Early Years</span>
+          <h3>Play Group, Nursery &amp; KG</h3>
+          <p>Learning through play, songs, stories and hands-on activities. Children build language, numbers, motor skills and school confidence.</p>
+          <div class="chips"><span class="chip">Play Group</span><span class="chip">Nursery</span><span class="chip">KG</span><span class="chip">Phonics</span></div>
+        </div>
+      </article>
+      <article class="level reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=900&auto=format&fit=crop" alt="Teacher reading with primary school children"></div>
+        <div class="bd">
+          <span class="tag t-sky">Primary</span>
+          <h3>Grade 1 to Grade 5</h3>
+          <p>Strong foundations in English, Urdu, maths and science, with daily reading, neat handwriting and regular class activities.</p>
+          <div class="chips"><span class="chip">Grade 1–5</span><span class="chip">Reading</span><span class="chip">Maths</span><span class="chip">Science</span></div>
+        </div>
+      </article>
+      <article class="level reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=900&auto=format&fit=crop" alt="Student writing and studying at a desk"></div>
+        <div class="bd">
+          <span class="tag t-gr">Middle School</span>
+          <h3>Grade 6 to Grade 8</h3>
+          <p>Deeper subjects, study skills and confidence for the move to secondary school — with teachers who know every child by name.</p>
+          <div class="chips"><span class="chip">Grade 6–8</span><span class="chip">Study Skills</span><span class="chip">Projects</span><span class="chip">Sports</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="parents">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">For Parents</span>
+      <h2>Everything parents ask us first</h2>
+      <p class="lead">Honest, simple information. Anything not listed here, the school office will confirm for you directly.</p>
+    </div>
+    <div class="p-grid">
+      <article class="p-card reveal">
+        <div class="ic ic1">1</div>
+        <h3>Visit the school</h3>
+        <p>We are in Jinnahabad, Abbottabad. The best way to choose a school is to see it — message us first so a teacher can show you around properly.</p>
+        <ul><li>WhatsApp: +92 333 5056317</li><li>Ask for a visit time that suits you</li><li>Bring your child along, if you like</li></ul>
+      </article>
+      <article class="p-card reveal">
+        <div class="ic ic2">2</div>
+        <h3>Documents to keep ready</h3>
+        <p>Most admissions need a few standard documents. Keep these handy and the office will confirm the exact list for your child's class.</p>
+        <ul><li>Child's B-Form / birth certificate copy</li><li>Parent CNIC copy</li><li>Previous school report, if applicable</li><li>Passport-size photographs</li></ul>
+      </article>
+      <article class="p-card reveal">
+        <div class="ic ic3">3</div>
+        <h3>Timings &amp; fees</h3>
+        <p>School timings can change with the season, and fees depend on the class. We do not guess these online — the office confirms both for you.</p>
+        <ul><li>Confirm current timings on WhatsApp</li><li>Ask the fee for your child's class</li><li>Ask about books and uniform</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="campus" style="padding-top:10px">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">Campus Life</span>
+      <h2>Learning, playing, growing together</h2>
+      <p class="lead">Reading corners, art, sports and classroom celebrations — a school day children look forward to.</p>
+    </div>
+    <div class="gal reveal">
+      <figure><img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=1200&auto=format&fit=crop" alt="Children in a classroom lesson"><figcaption>Classroom Learning</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=900&auto=format&fit=crop" alt="Colourful books for young readers"><figcaption>Reading &amp; Books</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?q=80&w=900&auto=format&fit=crop" alt="Child painting with bright colours"><figcaption>Art &amp; Creativity</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?q=80&w=900&auto=format&fit=crop" alt="Young student reading a book"><figcaption>Story Time</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=900&auto=format&fit=crop" alt="Bright tidy classroom"><figcaption>Bright Classrooms</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=900&auto=format&fit=crop" alt="Students working together"><figcaption>Teamwork</figcaption></figure>
+    </div>
+    <p class="disc">Photos on this demo page are illustrative images of school life, not photographs of Tahbeer International School System's own campus or students. They will be replaced with the school's real photos in the final website.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">Contact</span>
+      <h2>Talk to the school today</h2>
+      <p class="lead">One WhatsApp message is all it takes. Tell us your child's class and we will reply with admission details.</p>
+    </div>
+    <div class="c-grid">
+      <div class="c-info reveal">
+        <h3>Tahbeer International School System</h3>
+        <div class="row"><div><span>WhatsApp / Phone</span><a href="https://wa.me/923335056317" target="_blank" rel="noopener">+92 333 5056317</a></div></div>
+        <div class="row"><div><span>Location</span>Jinnahabad, Abbottabad</div></div>
+        <div class="row"><div><span>Classes</span>Play Group to Grade 8</div></div>
+        <div class="row"><div><span>Admissions</span>Open — confirm seats, timings and fees with the office</div></div>
+        <a class="btn btn-green" style="margin-top:22px" href="https://wa.me/923335056317?text=Assalamualaikum%2C%20I%20want%20admission%20information%20for%20my%20child." target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+      <form id="enquiry" class="reveal">
+        <h3>Admission enquiry</h3>
+        <p>Fill this in and it opens WhatsApp with your message ready to send.</p>
+        <label for="pname">Parent name</label>
+        <input id="pname" required placeholder="Your name">
+        <label for="cls">Class for your child</label>
+        <select id="cls">
+          <option>Play Group</option><option>Nursery</option><option>KG</option>
+          <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option>
+          <option>Grade 5</option><option>Grade 6</option><option>Grade 7</option><option>Grade 8</option>
+        </select>
+        <label for="msg">Your question</label>
+        <textarea id="msg" rows="3" placeholder="e.g. Please share admission details and timings"></textarea>
+        <button class="btn btn-sun" type="submit">Send via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark">T</span><span>Tahbeer International</span></a>
+    <p>Jinnahabad, Abbottabad · Play Group to Grade 8 · WhatsApp <a href="https://wa.me/923335056317" target="_blank" rel="noopener">+92 333 5056317</a></p>
+    <p>Demo website prepared for the school — details to be confirmed by the school office before final launch.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923335056317?text=Assalamualaikum%2C%20I%20want%20admission%20information." target="_blank" rel="noopener">WhatsApp Us</a>
+
+<script>
+var burger=document.getElementById('burger'),mobile=document.getElementById('mobile');
+burger.addEventListener('click',function(){mobile.classList.toggle('open')});
+mobile.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mobile.classList.remove('open')})});
+document.getElementById('enquiry').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('pname').value.trim(),c=document.getElementById('cls').value,m=document.getElementById('msg').value.trim();
+  var text='Assalamualaikum, I am '+n+'. I want admission information for '+c+' at Tahbeer International School System.'+(m?' '+m:'');
+  window.open('https://wa.me/923335056317?text='+encodeURIComponent(text),'_blank');
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
