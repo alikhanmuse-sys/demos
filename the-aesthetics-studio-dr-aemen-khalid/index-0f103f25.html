@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Aesthetics Studio by Dr. Aemen Khalid — Bahria Town Phase 8, Rawalpindi</title>
+<meta name="description" content="Skin, hair, laser and aesthetic treatments in Bahria Town Phase 8, Rawalpindi. Book on WhatsApp 0330 9042828.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#faf6f1;--cream:#f3e9df;--plum:#4a2436;--plum2:#6d3550;--rose:#c48a9a;--gold:#b98a4e;--ink:#2e2026;--muted:#7a6670;--line:#e7d8cf;--white:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;line-height:1.12;color:var(--plum)}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--gold)}
+.btn{display:inline-block;white-space:nowrap;padding:14px 28px;border-radius:999px;font-weight:600;font-size:.95rem;letter-spacing:.04em;transition:.25s;border:1px solid transparent}
+.btn-wa{background:#1faa59;color:#fff}
+.btn-wa:hover{background:#178a48;transform:translateY(-2px)}
+.btn-plum{background:var(--plum);color:#fff}
+.btn-plum:hover{background:var(--plum2);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--plum);color:var(--plum);background:transparent}
+.btn-ghost:hover{background:var(--plum);color:#fff}
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 24px;max-width:1180px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.logo-mark{width:42px;height:42px;border-radius:50%;background:var(--plum);color:var(--cream);display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.05rem;flex:none}
+.logo b{font-family:'Fraunces',serif;font-size:1.08rem;color:var(--plum);display:block;line-height:1.1}
+.logo span{font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+nav.links{display:flex;gap:30px;font-weight:500;font-size:.95rem}
+nav.links a:hover{color:var(--plum2)}
+.nav-cta{white-space:nowrap}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;flex:none}
+.burger i{display:block;width:20px;height:2px;background:var(--plum);margin:4px auto}
+.mobile-menu{display:none;flex-direction:column;gap:4px;padding:10px 24px 20px;border-top:1px solid var(--line)}
+.mobile-menu a{padding:10px 4px;font-weight:500;border-bottom:1px solid var(--line)}
+.mobile-menu.open{display:flex}
+/* Hero */
+.hero{position:relative;padding:70px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.1rem);margin:16px 0 18px}
+.hero h1 em{color:var(--rose);font-style:italic}
+.hero p.lead{font-size:1.12rem;color:var(--muted);max-width:520px;font-weight:300}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 18px}
+.hero-note{font-size:.92rem;color:var(--muted)}
+.hero-note b{color:var(--plum)}
+.hero-img{position:relative}
+.hero-img img{width:100%;height:560px;object-fit:cover;border-radius:260px 260px 24px 24px}
+.hero-img::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);border-radius:260px 260px 24px 24px;z-index:-1}
+.hero-card{position:absolute;left:-34px;bottom:38px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 18px 40px rgba(74,36,54,.16);max-width:250px}
+.hero-card b{color:var(--plum);font-family:'Fraunces',serif}
+.hero-card span{display:block;font-size:.85rem;color:var(--muted)}
+.strip{margin-top:64px;background:var(--plum);color:var(--cream)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:26px;padding-bottom:26px}
+.strip b{font-family:'Fraunces',serif;font-size:1.05rem;display:block;color:#fff}
+.strip span{font-size:.86rem;opacity:.82}
+/* Sections */
+section{padding:84px 0}
+.sec-head{max-width:640px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:12px 0 12px}
+.sec-head p{color:var(--muted);font-weight:300}
+.treat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.treat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 24px;transition:.25s;display:flex;flex-direction:column}
+.treat:hover{transform:translateY(-5px);box-shadow:0 20px 38px rgba(74,36,54,.12);border-color:var(--rose)}
+.treat .num{font-family:'Fraunces',serif;font-style:italic;color:var(--gold);font-size:.95rem}
+.treat h3{font-size:1.22rem;margin:10px 0 8px}
+.treat p{color:var(--muted);font-size:.94rem;font-weight:300;flex:1}
+.treat a{margin-top:18px;font-weight:600;color:var(--plum2);font-size:.9rem;white-space:nowrap}
+.treat a:hover{color:#1faa59}
+.concerns{background:var(--cream)}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-weight:500;font-size:.94rem;transition:.2s}
+.chip:hover{background:var(--plum);color:#fff;border-color:var(--plum)}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+.about-grid img{width:100%;height:480px;object-fit:cover;border-radius:24px}
+.about-grid h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin:12px 0 16px}
+.about-grid p{color:var(--muted);font-weight:300;margin-bottom:14px}
+.checks{list-style:none;margin:20px 0 28px}
+.checks li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid var(--line);font-weight:500}
+.checks li::before{content:"";position:absolute;left:2px;top:16px;width:14px;height:8px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--plum);color:var(--cream);border-radius:20px;padding:32px 28px}
+.step .n{font-family:'Fraunces',serif;font-style:italic;font-size:2rem;color:var(--rose)}
+.step h3{color:#fff;font-size:1.3rem;margin:12px 0 8px}
+.step p{font-weight:300;font-size:.96rem;opacity:.88}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery-grid figure{border-radius:18px;overflow:hidden}
+.gallery-grid img{width:100%;height:300px;object-fit:cover;transition:.4s}
+.gallery-grid figure:hover img{transform:scale(1.06)}
+.caption{margin-top:16px;font-size:.86rem;color:var(--muted);font-style:italic}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.visit-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px}
+.visit-card h3{font-size:1.4rem;margin-bottom:16px}
+.visit-card p{color:var(--muted);font-weight:300;margin-bottom:10px}
+.visit-card b{color:var(--plum)}
+.hours{width:100%;border-collapse:collapse;font-size:.96rem}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600;color:var(--plum)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:12px}
+.faq summary{font-weight:600;color:var(--plum);cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq p{color:var(--muted);font-weight:300;margin-top:10px}
+.book{background:linear-gradient(135deg,var(--plum),var(--plum2));border-radius:28px;padding:52px;color:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.book h2{color:#fff;font-size:clamp(1.9rem,3.4vw,2.6rem);margin:12px 0 14px}
+.book p{font-weight:300;opacity:.9}
+.book .big-num{font-family:'Fraunces',serif;font-size:1.9rem;color:#fff;margin:22px 0 6px;white-space:nowrap}
+form{display:grid;gap:14px}
+input,select,textarea{width:100%;padding:14px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.98rem}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.65)}
+select option{color:var(--ink)}
+form .btn{border:none;cursor:pointer;font-family:inherit}
+footer{background:var(--ink);color:#cbb9c1;padding:52px 0 34px;font-size:.92rem}
+.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:30px}
+footer b{color:#fff;font-family:'Fraunces',serif;font-size:1.1rem}
+footer a:hover{color:#fff}
+.foot-links{display:flex;gap:24px;flex-wrap:wrap}
+.disclaimer{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;font-weight:300;font-size:.84rem;line-height:1.7}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:960px){
+ nav.links,.nav-cta{display:none}
+ .burger{display:block}
+ .hero-grid,.about-grid,.visit-grid,.book{grid-template-columns:1fr}
+ .hero-img img{height:420px}
+ .hero-card{left:14px}
+ .treat-grid{grid-template-columns:repeat(2,1fr)}
+ .gallery-grid{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:1fr}
+ .strip .wrap{grid-template-columns:repeat(2,1fr)}
+ .book{padding:34px 24px}
+ section{padding:60px 0}
+}
+@media(max-width:520px){
+ .treat-grid{grid-template-columns:1fr}
+ .gallery-grid img{height:220px}
+ .hero-cta .btn{width:100%;text-align:center}
+ .logo b{font-size:.98rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top"><span class="logo-mark">AK</span><span><b>The Aesthetics Studio</b><span>By Dr. Aemen Khalid</span></span></a>
+    <nav class="links">
+      <a href="#treatments">Treatments</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-wa nav-cta" href="https://wa.me/923309042828?text=Assalamualaikum%2C%20I%20want%20to%20book%20an%20appointment%20at%20The%20Aesthetics%20Studio." target="_blank" rel="noopener">WhatsApp 0330 9042828</a>
+    <button class="burger" id="burger" aria-label="Open menu"><i></i><i></i><i></i></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#treatments">Treatments</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#visit">Visit Us</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://wa.me/923309042828" target="_blank" rel="noopener">WhatsApp 0330 9042828</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Bahria Town Phase 8 · Rawalpindi</p>
+        <h1>Skin, hair &amp; laser care, <em>planned around you.</em></h1>
+        <p class="lead">The Aesthetics Studio by Dr. Aemen Khalid offers aesthetic, skin, hair, laser and dental treatments in Bahria Town Phase 8 — starting with a consultation, so the plan fits your skin and your goals.</p>
+        <div class="hero-cta">
+          <a class="btn btn-wa" href="https://wa.me/923309042828?text=Assalamualaikum%2C%20I%20want%20to%20book%20a%20consultation." target="_blank" rel="noopener">Book on WhatsApp</a>
+          <a class="btn btn-ghost" href="#treatments">View Treatments</a>
+        </div>
+        <p class="hero-note">Call / WhatsApp: <b>0330 9042828</b> · Mon–Sat from 12:00 PM</p>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1100&q=80" alt="Illustrative photo of a facial treatment at an aesthetics clinic">
+        <div class="hero-card"><b>Start with a consultation</b><span>Share your concern on WhatsApp and ask what suits you first.</span></div>
+      </div>
+    </div>
+    <div class="strip">
+      <div class="wrap">
+        <div><b>Dr. Aemen Khalid</b><span>The studio behind the name</span></div>
+        <div><b>Phase 8, Bahria Town</b><span>Opposite Bahria International Hospital</span></div>
+        <div><b>Skin · Hair · Laser</b><span>Plus dental whitening treatments</span></div>
+        <div><b>0330 9042828</b><span>Call or WhatsApp to book</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="treatments">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Treatments</p>
+        <h2>Care for skin, hair and smile</h2>
+        <p>Every treatment begins with an assessment. Message the studio on WhatsApp to ask about suitability, sessions and current prices before you book.</p>
+      </div>
+      <div class="treat-grid">
+        <article class="treat reveal"><span class="num">No. 01</span><h3>HydraFacial</h3><p>A deep-cleansing, hydrating facial treatment for dull, tired-looking skin.</p><a href="https://wa.me/923309042828?text=I%20want%20to%20ask%20about%20HydraFacial." target="_blank" rel="noopener">Ask on WhatsApp →</a></article>
+        <article class="treat reveal"><span class="num">No. 02</span><h3>Laser Hair Removal</h3><p>Laser sessions for face and body areas, planned around your skin type.</p><a href="https://wa.me/923309042828?text=I%20want%20to%20ask%20about%20laser%20hair%20removal." target="_blank" rel="noopener">Ask on WhatsApp →</a></article>
+        <article class="treat reveal"><span class="num">No. 03</span><h3>PRP &amp; Exosomes</h3><p>PRP, exosome and meso therapy options for skin and hair concerns.</p><a href="https://wa.me/923309042828?text=I%20want%20to%20ask%20about%20PRP%20and%20exosomes." target="_blank" rel="noopener">Ask on WhatsApp →</a></article>
+        <article class="treat reveal"><span class="num">No. 04</span><h3>Botox &amp; Fillers</h3><p>Injectable treatments discussed in consultation, with a natural-looking goal.</p><a href="https://wa.me/923309042828?text=I%20want%20to%20ask%20about%20Botox%20and%20fillers." target="_blank" rel="noopener">Ask on WhatsApp →</a></article>
+        <article class="treat reveal"><span class="num">No. 05</span><h3>Pico Carbon Facial</h3><p>A carbon laser facial option for oily, congested or uneven-looking skin.</p><a href="https://wa.me/923309042828?text=I%20want%20to%20ask%20about%20Pico%20Carbon%20Facial." target="_blank" rel="noopener">Ask on WhatsApp →</a></article>
+        <article class="treat reveal"><span class="num">No. 06</span><h3>Chemical Peels</h3><p>Peel options for acne marks and pigmentation concerns, after assessment.</p><a href="https://wa.me/923309042828?text=I%20want%20to%20ask%20about%20chemical%20peels." target="_blank" rel="noopener">Ask on WhatsApp →</a></article>
+        <article class="treat reveal"><span class="num">No. 07</span><h3>Skin Boosters &amp; Glow Drips</h3><p>Skin booster and glow drip options to discuss at your consultation.</p><a href="https://wa.me/923309042828?text=I%20want%20to%20ask%20about%20skin%20boosters%20and%20glow%20drips." target="_blank" rel="noopener">Ask on WhatsApp →</a></article>
+        <article class="treat reveal"><span class="num">No. 08</span><h3>Teeth Whitening</h3><p>Professional teeth whitening treatment for a brighter-looking smile.</p><a href="https://wa.me/923309042828?text=I%20want%20to%20ask%20about%20teeth%20whitening." target="_blank" rel="noopener">Ask on WhatsApp →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="concerns">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Start With Your Concern</p>
+        <h2>Not sure which treatment fits?</h2>
+        <p>Tap a concern to start a WhatsApp conversation — the studio will guide you on the next step.</p>
+      </div>
+      <div class="chips reveal">
+        <a class="chip" href="https://wa.me/923309042828?text=My%20concern%20is%20dull%20skin." target="_blank" rel="noopener">Dull skin</a>
+        <a class="chip" href="https://wa.me/923309042828?text=My%20concern%20is%20acne%20marks." target="_blank" rel="noopener">Acne marks</a>
+        <a class="chip" href="https://wa.me/923309042828?text=My%20concern%20is%20pigmentation." target="_blank" rel="noopener">Pigmentation</a>
+        <a class="chip" href="https://wa.me/923309042828?text=My%20concern%20is%20unwanted%20hair." target="_blank" rel="noopener">Unwanted hair</a>
+        <a class="chip" href="https://wa.me/923309042828?text=My%20concern%20is%20hair%20fall." target="_blank" rel="noopener">Hair fall</a>
+        <a class="chip" href="https://wa.me/923309042828?text=My%20concern%20is%20fine%20lines." target="_blank" rel="noopener">Fine lines</a>
+        <a class="chip" href="https://wa.me/923309042828?text=My%20concern%20is%20lip%20volume." target="_blank" rel="noopener">Lip volume</a>
+        <a class="chip" href="https://wa.me/923309042828?text=My%20concern%20is%20teeth%20stains." target="_blank" rel="noopener">Teeth stains</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <img class="reveal" src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1100&q=80" alt="Illustrative photo inside a beauty and aesthetics studio">
+      <div class="reveal">
+        <p class="eyebrow">About The Studio</p>
+        <h2>Beauty, confidence, you.</h2>
+        <p>The Aesthetics Studio by Dr. Aemen Khalid brings skin, hair, laser, aesthetic and dental treatments together at one address in Bahria Town Phase 8, Rawalpindi.</p>
+        <p>From HydraFacial and laser hair removal to PRP, skin boosters and teeth whitening, the first step is always a conversation about your concern — so you understand your options before deciding.</p>
+        <ul class="checks">
+          <li>Consultation before treatment planning</li>
+          <li>Skin, hair, laser and dental care in one studio</li>
+          <li>Easy booking by call or WhatsApp</li>
+          <li>Located opposite Bahria International Hospital</li>
+        </ul>
+        <a class="btn btn-plum" href="https://wa.me/923309042828?text=Assalamualaikum%2C%20I%20want%20to%20book%20a%20consultation." target="_blank" rel="noopener">Book a Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">How It Works</p>
+        <h2>Three simple steps</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="n">01</span><h3>Message on WhatsApp</h3><p>Send your concern to 0330 9042828 and ask for an appointment time that suits you.</p></div>
+        <div class="step reveal"><span class="n">02</span><h3>Consultation &amp; plan</h3><p>Discuss your skin, hair or smile goals and understand the options, sessions and current prices.</p></div>
+        <div class="step reveal"><span class="n">03</span><h3>Treatment &amp; aftercare</h3><p>Go ahead only when you are comfortable, and follow the aftercare guidance you are given.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2>A calm space for your care</h2>
+      </div>
+      <div class="gallery-grid reveal">
+        <figure><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Illustrative facial treatment photo"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Illustrative spa and wellness photo"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" alt="Illustrative beauty portrait photo"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80" alt="Illustrative skincare product photo"></figure>
+      </div>
+      <p class="caption">Photos on this demo page are illustrative stock images from Unsplash, not photographs of the studio or its patients.</p>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Visit Us</p>
+        <h2>Find the studio</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-card reveal">
+          <h3>Address &amp; contact</h3>
+          <p><b>The Aesthetics Studio by Dr. Aemen Khalid</b></p>
+          <p>Plaza 35, 1st Floor, Abubakar Avenue,<br>Opposite Bahria International Hospital,<br>Phase 8, Bahria Town, Rawalpindi</p>
+          <p>Call / WhatsApp: <b>0330 9042828</b></p>
+          <p>Instagram: <b>@aesthetics.studio.official</b></p>
+          <p style="margin-top:20px"><a class="btn btn-wa" href="https://wa.me/923309042828" target="_blank" rel="noopener">WhatsApp 0330 9042828</a></p>
+        </div>
+        <div class="visit-card reveal">
+          <h3>Opening hours</h3>
+          <table class="hours">
+            <tr><td>Monday – Thursday</td><td>12:00 PM – 8:00 PM</td></tr>
+            <tr><td>Friday</td><td>2:00 PM – 8:00 PM</td></tr>
+            <tr><td>Saturday</td><td>12:00 PM – 8:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Confirm on WhatsApp</td></tr>
+          </table>
+          <p style="margin-top:16px">Hours can change on holidays and special days — please confirm your appointment time on WhatsApp before visiting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Questions</p>
+        <h2>Before you book</h2>
+      </div>
+      <div class="reveal">
+        <details><summary>How do I book an appointment?</summary><p>Message or call 0330 9042828 on WhatsApp, share your concern, and ask for an available time. The studio will confirm your slot.</p></details>
+        <details><summary>Do I need a consultation first?</summary><p>Yes — a consultation helps the studio understand your concern and discuss which options may suit you before any treatment is planned.</p></details>
+        <details><summary>What are the treatment prices?</summary><p>Prices and offers change over time, so please ask for the current price of your treatment on WhatsApp before booking. No price is confirmed until the studio shares it with you directly.</p></details>
+        <details><summary>How many sessions will I need?</summary><p>It depends on the treatment and your individual assessment. This is discussed during your consultation, and individual results vary from person to person.</p></details>
+        <details><summary>Where exactly is the studio?</summary><p>Plaza 35, 1st Floor, Abubakar Avenue, opposite Bahria International Hospital, Phase 8, Bahria Town, Rawalpindi.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="book reveal">
+        <div>
+          <p class="eyebrow" style="color:var(--rose)">Book Your Visit</p>
+          <h2>Ready to start the conversation?</h2>
+          <p>Fill in the short form and WhatsApp will open with your message ready to send — or message the studio directly.</p>
+          <p class="big-num">0330 9042828</p>
+          <p>Phase 8, Bahria Town, Rawalpindi · Mon–Sat from 12:00 PM</p>
+        </div>
+        <form id="bookForm">
+          <input type="text" id="fName" placeholder="Your name" required>
+          <select id="fTreat" required>
+            <option value="">Select a treatment</option>
+            <option>HydraFacial</option><option>Laser Hair Removal</option><option>PRP / Exosomes</option>
+            <option>Botox / Fillers</option><option>Pico Carbon Facial</option><option>Chemical Peel</option>
+            <option>Skin Boosters / Glow Drips</option><option>Teeth Whitening</option><option>Not sure — need guidance</option>
+          </select>
+          <textarea id="fMsg" rows="3" placeholder="Your concern or preferred day/time (optional)"></textarea>
+          <button class="btn btn-wa" type="submit">Send on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><b>The Aesthetics Studio</b><br>By Dr. Aemen Khalid · Phase 8, Bahria Town, Rawalpindi<br>Call / WhatsApp: 0330 9042828</div>
+      <div class="foot-links">
+        <a href="#treatments">Treatments</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#visit">Visit Us</a>
+        <a href="https://www.facebook.com/270855039445404/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <p class="disclaimer">Demo website prepared for presentation. Treatment suitability, sessions and prices are confirmed by the studio directly; individual results vary and no outcome is guaranteed. Photos are illustrative Unsplash stock images, not the studio's own photographs. Please confirm hours and appointments on WhatsApp at 0330 9042828 before visiting.</p>
+  </div>
+</footer>
+
+<script>
+var burger=document.getElementById('burger'),menu=document.getElementById('mobileMenu');
+burger.addEventListener('click',function(){menu.classList.toggle('open')});
+menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.getElementById('bookForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var name=document.getElementById('fName').value.trim();
+  var treat=document.getElementById('fTreat').value;
+  var msg=document.getElementById('fMsg').value.trim();
+  var text='Assalamualaikum, I am '+name+'. I want to book an appointment for '+treat+' at The Aesthetics Studio.'+(msg?' '+msg:'');
+  window.open('https://wa.me/923309042828?text='+encodeURIComponent(text),'_blank');
+});
+</script>
+</body>
+</html>
