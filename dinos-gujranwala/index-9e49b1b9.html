@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dino's Gujranwala — It's All About The Smash</title>
+<meta name="description" content="Dino's Gujranwala: smash burgers, grill burgers, pizza, loaded fries and wraps at Liberty Market, Sialkot Road, opposite Gymkhana. Order on WhatsApp 0306-1500414.">
+<style>
+:root{--ink:#14100c;--coal:#1e1812;--cream:#fff6e9;--paper:#fffaf1;--amber:#f5a300;--flame:#e4571e;--muted:#6f6255;--line:#ead9c2;--green:#1faa55}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.display{font-family:"Archivo Black","Arial Black",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.02;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;padding:14px 24px;border-radius:999px;font-weight:800;font-size:15px;border:2px solid transparent;transition:.25s;cursor:pointer}
+.btn-wa{background:var(--green);color:#fff}
+.btn-wa:hover{background:#178a44;transform:translateY(-2px)}
+.btn-amber{background:var(--amber);color:var(--ink)}
+.btn-amber:hover{background:#ffb92e;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,246,233,.55);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--cream);background:rgba(255,246,233,.1)}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.eyebrow{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:var(--flame);margin-bottom:14px}
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(30px,4.6vw,48px);margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:17px}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(20,16,12,.92);backdrop-filter:blur(10px);color:var(--cream)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:68px;padding:0 22px;max-width:1280px;margin:0 auto}
+.logo{font-family:"Archivo Black","Arial Black",sans-serif;font-size:24px;letter-spacing:.01em;white-space:nowrap;line-height:1}
+.logo span{color:var(--amber)}
+.logo small{display:block;font-family:Inter,system-ui,sans-serif;font-size:9px;font-weight:800;letter-spacing:.32em;color:#cdb99e;margin-top:3px}
+.links{display:flex;gap:30px;font-weight:700;font-size:14.5px}
+.links a{opacity:.88}.links a:hover{opacity:1;color:var(--amber)}
+.nav-cta{padding:10px 18px;font-size:14px}
+.burger-btn{display:none;background:none;border:2px solid rgba(255,246,233,.4);border-radius:10px;width:44px;height:44px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger-btn i{display:block;width:20px;height:2px;background:var(--cream)}
+.mobile-menu{display:none;background:var(--coal);padding:10px 22px 22px;border-top:1px solid rgba(255,246,233,.12)}
+.mobile-menu a{display:block;padding:13px 2px;font-weight:800;border-bottom:1px solid rgba(255,246,233,.1)}
+.mobile-menu.open{display:block}
+/* hero */
+.hero{background:radial-gradient(900px 520px at 85% 10%,rgba(245,163,0,.28),transparent 60%),linear-gradient(160deg,#241a10 0%,var(--ink) 62%);color:var(--cream);padding:150px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(42px,6.4vw,76px)}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .sub{color:#e3d3ba;font-size:18px;max-width:520px;margin:20px 0 30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,246,233,.16);font-size:14px;color:#d8c6a8}
+.hero-meta b{display:block;color:var(--cream);font-size:15px}
+.hero-img{position:relative}
+.hero-img img{width:100%;height:540px;object-fit:cover;border-radius:28px 28px 0 0}
+.hero-badge{position:absolute;left:-18px;bottom:34px;background:var(--amber);color:var(--ink);border-radius:16px;padding:14px 18px;font-weight:900;box-shadow:0 18px 40px rgba(0,0,0,.35);line-height:1.25}
+.hero-badge small{display:block;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.marquee{background:var(--amber);color:var(--ink);overflow:hidden;padding:13px 0;border-block:3px solid var(--ink)}
+.marquee-track{display:flex;gap:44px;white-space:nowrap;font-family:"Archivo Black","Arial Black",sans-serif;text-transform:uppercase;font-size:15px;animation:slide 26s linear infinite;width:max-content}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(20,16,12,.13)}
+.card img{height:215px;width:100%;object-fit:cover}
+.card-body{padding:22px}
+.tag{display:inline-block;background:#fff0d6;color:#9a5b00;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin-bottom:11px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.card a{font-weight:900;color:var(--flame);white-space:nowrap}
+/* menu */
+.menu-sec{background:var(--ink);color:var(--cream)}
+.menu-sec .sec-head p{color:#cdb99e}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.menu-box{background:var(--coal);border:1px solid rgba(255,246,233,.13);border-radius:22px;padding:28px}
+.menu-box h3{color:var(--amber);font-size:21px;margin-bottom:18px}
+.menu-item{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed rgba(255,246,233,.16)}
+.menu-item:last-child{border-bottom:0}
+.menu-item b{font-size:16px}
+.menu-item span{color:#bfae94;font-size:14px;text-align:right;white-space:nowrap}
+.note{margin-top:26px;color:#cdb99e;font-size:15px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{border-top:4px solid var(--amber);padding:24px 4px 0}
+.step .num{font-family:"Archivo Black","Arial Black",sans-serif;font-size:44px;color:var(--flame);line-height:1}
+.step h3{font-size:19px;margin:14px 0 8px}
+.step p{color:var(--muted)}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery figure{border-radius:18px;overflow:hidden;position:relative}
+.gallery img{height:250px;width:100%;object-fit:cover;transition:.5s}
+.gallery figure:hover img{transform:scale(1.07)}
+.gallery figcaption{position:absolute;inset:auto 0 0 0;padding:34px 16px 14px;color:#fff;font-weight:900;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+/* visit / order */
+.visit{background:linear-gradient(150deg,#2a1d10,var(--ink));color:var(--cream)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.info-row{padding:18px 0;border-bottom:1px solid rgba(255,246,233,.15)}
+.info-row small{display:block;letter-spacing:.2em;text-transform:uppercase;font-size:11px;font-weight:900;color:var(--amber);margin-bottom:5px}
+.info-row b{font-size:19px}
+.order-box{background:var(--cream);color:var(--ink);border-radius:24px;padding:30px}
+.order-box h3{font-size:23px;margin-bottom:8px}
+.order-box p{color:var(--muted);margin-bottom:18px}
+label{display:block;font-weight:800;font-size:13.5px;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:#fff}
+textarea{resize:vertical;min-height:78px}
+.order-box .btn{width:100%;justify-content:center;margin-top:20px}
+footer{background:#0d0a07;color:#bfae94;padding:44px 0 110px;font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:70;background:var(--green);color:#fff;font-weight:900;padding:15px 22px;border-radius:999px;box-shadow:0 16px 36px rgba(0,0,0,.3);white-space:nowrap}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .links,.nav-cta{display:none}.burger-btn{display:flex}
+ .hero{padding-top:118px}.hero-grid,.visit-grid{grid-template-columns:1fr}
+ .hero-img img{height:360px;border-radius:24px}.hero-badge{left:14px;bottom:16px}
+ .cards,.steps{grid-template-columns:1fr}.menu-grid{grid-template-columns:1fr}
+ .gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:190px}
+ section{padding:62px 0}
+}
+@media(max-width:460px){.gallery{grid-template-columns:1fr}.hero-actions .btn{flex:1;justify-content:center}.menu-item span{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="#top">DINO<span>'S</span><small>Gujranwala</small></a>
+    <nav class="links">
+      <a href="#signatures">Signatures</a><a href="#menu">Menu</a><a href="#smash">The Smash</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-wa nav-cta" href="https://wa.me/923061500414?text=Assalamualaikum%20Dino%27s%2C%20mujhe%20order%20karna%20hai." target="_blank" rel="noopener">Order on WhatsApp</a>
+    <button class="burger-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="#signatures">Signatures</a><a href="#menu">Menu</a><a href="#smash">The Smash</a><a href="#gallery">Gallery</a><a href="#visit">Visit and Order</a>
+    <a href="https://wa.me/923061500414" target="_blank" rel="noopener">WhatsApp: 0306-1500414</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Liberty Market, Sialkot Road</span>
+        <h1>It's all<br>about<br>the <em>smash.</em></h1>
+        <p class="sub">Fresh. Juicy. Fully smashed. Smash burgers, grill burgers, cheesy pizza, loaded fries and wraps — opposite Gymkhana, Gujranwala.</p>
+        <div class="hero-actions">
+          <a class="btn btn-wa" href="https://wa.me/923061500414?text=Assalamualaikum%20Dino%27s%2C%20mujhe%20order%20karna%20hai." target="_blank" rel="noopener">WhatsApp 0306-1500414</a>
+          <a class="btn btn-ghost" href="#menu">See the Menu</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>12 PM – 2 AM</b>Open late, every day</div>
+          <div><b>Delivery available</b>Order on WhatsApp</div>
+          <div><b>055-3251414</b>Call the counter</div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1100&q=80" alt="Smash burger with melted cheese">
+        <div class="hero-badge"><small>From grill to thrill</small>Oklahoma Beef Burger</div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+  </div>
+
+  <section id="signatures">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Signatures</span>
+        <h2>Built on the hot grill</h2>
+        <p>The names Gujranwala keeps coming back for — smashed beef, crispy chicken and pizza straight out of the oven.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" alt="Beef smash burger">
+          <div class="card-body"><span class="tag">Signature</span><h3>Oklahoma Beef Burger</h3>
+          <p>Thin-sliced onions smashed straight into the beef on a hot grill — crispy, caramelized, juicy, loaded with melted cheese.</p>
+          <a href="https://wa.me/923061500414?text=Mujhe%20Oklahoma%20Beef%20Burger%20order%20karna%20hai." target="_blank" rel="noopener">Order this on WhatsApp</a></div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80" alt="Cheesy pizza">
+          <div class="card-body"><span class="tag">Freshly baked</span><h3>Dino's Pizza</h3>
+          <p>Every layer of flavour and every sprinkle of cheese, baked fresh and loaded to satisfy the pizza craving.</p>
+          <a href="https://wa.me/923061500414?text=Mujhe%20pizza%20order%20karna%20hai." target="_blank" rel="noopener">Order this on WhatsApp</a></div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=900&q=80" alt="Loaded fries">
+          <div class="card-body"><span class="tag">Crowd favourite</span><h3>Loaded Fries</h3>
+          <p>From cheesy pizza to loaded fries, every bite is worth the craving — the perfect partner to a smash burger.</p>
+          <a href="https://wa.me/923061500414?text=Mujhe%20loaded%20fries%20order%20karni%20hain." target="_blank" rel="noopener">Order this on WhatsApp</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-sec" id="menu">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Menu</span>
+        <h2>Pick your craving</h2>
+        <p>Message us on WhatsApp for today's prices and deals — the counter confirms your total before anything is fired.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-box reveal"><h3>Smash and Grill Burgers</h3>
+          <div class="menu-item"><b>Oklahoma Beef Burger</b><span>Onions smashed in</span></div>
+          <div class="menu-item"><b>Beef Smash Burger</b><span>Single or double patty</span></div>
+          <div class="menu-item"><b>Truffle Mushroom Burger</b><span>Rich and earthy</span></div>
+          <div class="menu-item"><b>Jalapeno Burger</b><span>For heat lovers</span></div>
+          <div class="menu-item"><b>Mild Grill Burger</b><span>Easy on the spice</span></div>
+          <div class="menu-item"><b>Zinger Burger</b><span>Crispy chicken</span></div>
+        </div>
+        <div class="menu-box reveal"><h3>Pizza, Wraps and Sides</h3>
+          <div class="menu-item"><b>Cheesy Pizza</b><span>Freshly baked</span></div>
+          <div class="menu-item"><b>Loaded Fries</b><span>Cheese loaded</span></div>
+          <div class="menu-item"><b>Regular Fries</b><span>Golden and crisp</span></div>
+          <div class="menu-item"><b>Wrap</b><span>Rolled fresh</span></div>
+          <div class="menu-item"><b>Family Combos</b><span>Ask for today's deal</span></div>
+          <div class="menu-item"><b>Chilled Drinks</b><span>With every combo</span></div>
+        </div>
+      </div>
+      <p class="note">Prices and deals change — confirm the current price on WhatsApp <b>0306-1500414</b> before ordering.</p>
+    </div>
+  </section>
+
+  <section id="smash">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">The Smash</span>
+        <h2>Why smashed tastes better</h2>
+        <p>A smash burger is pressed thin on a very hot grill, so the edges crisp and caramelize while the centre stays juicy.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="num">01</div><h3>Pressed on the grill</h3><p>The patty meets the hot plate and gets smashed flat, locking in the juices.</p></div>
+        <div class="step reveal"><div class="num">02</div><h3>Crispy caramelized edges</h3><p>Thin edges turn golden and crisp — that is where the deep beef flavour lives.</p></div>
+        <div class="step reveal"><div class="num">03</div><h3>Cheese, melted on top</h3><p>Melted cheese over a juicy centre, served fresh from grill to thrill.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Gallery</span>
+        <h2>Good times, great food</h2>
+      </div>
+      <div class="gallery">
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800&q=80" alt="Burger and fries"><figcaption>Burger and Fries</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80" alt="Pizza slice with cheese pull"><figcaption>Cheesy Pizza</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=800&q=80" alt="Grilled burger"><figcaption>Grill Burgers</figcaption></figure>
+        <figure class="reveal"><img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=80" alt="Burger meal with drink"><figcaption>Family Combos</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div class="reveal">
+        <span class="eyebrow">Visit and Order</span>
+        <h2 style="font-size:clamp(30px,4.4vw,46px);margin-bottom:10px">Find us opposite Gymkhana</h2>
+        <div class="info-row"><small>Address</small><b>Liberty Market, Sialkot Road, opp. Gymkhana, Gujranwala</b></div>
+        <div class="info-row"><small>WhatsApp orders</small><b>0306-1500414</b></div>
+        <div class="info-row"><small>Call</small><b>055-3251414</b></div>
+        <div class="info-row"><small>Hours</small><b>12 PM – 2 AM</b></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px">
+          <a class="btn btn-amber" href="https://www.facebook.com/189996448188574/" target="_blank" rel="noopener">Facebook Page</a>
+          <a class="btn btn-ghost" href="tel:+92553251414">Call the Counter</a>
+        </div>
+      </div>
+      <form class="order-box reveal" id="orderForm">
+        <h3>Order in one message</h3>
+        <p>Fill this in and it opens WhatsApp with your order ready to send.</p>
+        <label for="name">Your name</label>
+        <input id="name" type="text" placeholder="e.g. Ahmed" autocomplete="name">
+        <label for="item">What are you craving?</label>
+        <select id="item">
+          <option>Oklahoma Beef Burger</option><option>Beef Smash Burger</option><option>Truffle Mushroom Burger</option>
+          <option>Jalapeno Burger</option><option>Mild Grill Burger</option><option>Zinger Burger</option>
+          <option>Cheesy Pizza</option><option>Loaded Fries</option><option>Wrap</option><option>Family Combo</option>
+        </select>
+        <label for="qty">Quantity</label>
+        <input id="qty" type="number" min="1" value="1">
+        <label for="note">Delivery address or note</label>
+        <textarea id="note" placeholder="Address for delivery, or pickup time"></textarea>
+        <button class="btn btn-wa" type="submit">Send Order on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b style="color:var(--cream)">DINO'S — Gujranwala</b><br>Liberty Market, Sialkot Road, opp. Gymkhana<br>WhatsApp 0306-1500414 · Call 055-3251414</div>
+    <div>Demo website concept. Photos are illustrative<br>and not Dino's own photography.<br>Confirm prices and deals on WhatsApp.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923061500414?text=Assalamualaikum%20Dino%27s%2C%20mujhe%20order%20karna%20hai." target="_blank" rel="noopener">WhatsApp Order</a>
+
+<script>
+const items=["Smash Burgers","Oklahoma Beef","Cheesy Pizza","Loaded Fries","Grill Burgers","Wraps","Open till 2 AM","Delivery Available"];
+const track=document.getElementById('marquee');
+track.innerHTML=(items.concat(items)).map(t=>'<span>'+t+' &nbsp;·</span>').join('');
+const btn=document.getElementById('menuBtn'),menu=document.getElementById('mobileMenu');
+btn.addEventListener('click',()=>{const open=menu.classList.toggle('open');btn.setAttribute('aria-expanded',open)});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('orderForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('name').value.trim();
+  const item=document.getElementById('item').value;
+  const qty=document.getElementById('qty').value||1;
+  const note=document.getElementById('note').value.trim();
+  let msg="Assalamualaikum Dino's, mujhe order karna hai.\nItem: "+item+"\nQuantity: "+qty;
+  if(name)msg+="\nName: "+name;
+  if(note)msg+="\nNote: "+note;
+  window.open("https://wa.me/923061500414?text="+encodeURIComponent(msg),"_blank");
+});
+</script>
+</body>
+</html>
