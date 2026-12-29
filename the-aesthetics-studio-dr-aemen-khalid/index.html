@@ -219,7 +219,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(253,252,248,.92);backdro
 .closing p{margin:24px auto 0;color:var(--muted);line-height:1.7;max-width:48ch}
 .closing .hero-cta{justify-content:center}
 .closing .big-phone{display:block;margin-top:26px;font-family:"Fraunces",serif;font-size:clamp(1.6rem,4vw,2.3rem);color:var(--teal);text-decoration:none}
-footer{background:var(--teal);color:#cfe0d5;padding:44px 0 calc(104px + var(--bottom-pad))}
+footer{background:var(--teal);color:#cfe0d5;padding:44px 0 calc(124px + var(--bottom-pad))}
 .foot{display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center;justify-content:space-between}
 .foot .brand-name{color:#fff}
 .foot .brand-name small{color:#8fb3a2}
@@ -228,7 +228,7 @@ footer{background:var(--teal);color:#cfe0d5;padding:44px 0 calc(104px + var(--bo
 .foot a{text-decoration:none;font-weight:800;color:#fff}
 
 /* ---------- sticky pill ---------- */
-.pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + var(--bottom-pad));z-index:55;display:inline-flex;align-items:center;gap:11px;text-decoration:none;background:var(--teal);color:#fff;font-weight:800;font-size:.96rem;padding:16px 26px;border-radius:999px;box-shadow:0 16px 36px rgba(14,63,58,.38);white-space:nowrap;transition:transform .25s ease,opacity .3s ease,background .2s ease}
+.pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + var(--bottom-pad));z-index:55;display:inline-flex;align-items:center;gap:11px;text-decoration:none;background:var(--teal);color:#fff;font-weight:800;font-size:.96rem;padding:16px 26px;border-radius:999px;box-shadow:0 0 0 1.5px rgba(255,255,255,.5),0 16px 36px rgba(14,63,58,.38);white-space:nowrap;transition:transform .25s ease,opacity .3s ease,background .2s ease}
 .pill:hover{background:var(--teal-2);transform:translateX(-50%) translateY(-3px)}
 .pill svg{width:19px;height:19px}
 .pill .sep{width:1px;height:18px;background:rgba(255,255,255,.35)}
@@ -261,11 +261,21 @@ footer{background:var(--teal);color:#cfe0d5;padding:44px 0 calc(104px + var(--bo
   .brand-name{font-size:.9rem}
   .brand{gap:9px}
   .head-phone{padding:9px 12px;font-size:.8rem}
-  .price-chip{top:auto;bottom:118px;right:-4px}
-  .strip .track{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding-inline:18px}
-  .strip .track::-webkit-scrollbar{display:none}
-  .strip span{flex:none}
+  .hero-media::after{display:none}
+  .doc-card{left:12px;bottom:16px;max-width:min(240px,72%)}
+  .price-chip{top:16px;bottom:auto;right:12px;transform:none}
+  .strip .track{flex-wrap:wrap;justify-content:center;overflow:visible;padding:14px 10px;gap:6px 0}
+  .strip span{flex:none;padding:0 11px}
   .hero-facts span{display:block;line-height:1.5;margin-top:3px}
+}
+@media(max-width:400px){
+  .bar{gap:8px}
+  .mono{width:30px;height:30px;font-size:.78rem}
+  .brand{gap:7px}
+  .brand-name{font-size:.8rem}
+  .brand-name small{font-size:.5rem;letter-spacing:.14em}
+  .head-phone{padding:8px 10px;font-size:.76rem;gap:5px}
+  .head-phone svg{width:13px;height:13px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
