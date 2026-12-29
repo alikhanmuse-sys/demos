@@ -28,13 +28,12 @@
     --bottom-pad:max(env(safe-area-inset-bottom,0px),0px);
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;overflow-x:clip}
   body{
     margin:0;background:var(--paper);color:var(--ink);
     font-family:"Nunito",system-ui,sans-serif;
     overflow-x:clip;
     -webkit-font-smoothing:antialiased;
-    padding-bottom:calc(84px + var(--bottom-pad));
   }
   ::selection{background:var(--sun);color:var(--navy)}
   img{display:block;max-width:100%}
@@ -106,7 +105,6 @@
     position:relative;overflow:clip;
     padding:clamp(30px,5vw,64px) 0 clamp(38px,5vw,60px);
     background:
-      linear-gradient(rgba(14,124,196,.07) 1px,transparent 1px) 0 0/100% 34px,
       radial-gradient(560px 380px at 88% -6%,var(--sky-soft),transparent 70%),
       radial-gradient(480px 340px at -8% 96%,var(--sun-soft),transparent 70%),
       var(--paper);
@@ -205,22 +203,29 @@
     .photo-main img{height:380px}
   }
   @media (max-width:480px){
-    .collage{min-height:392px}
-    .photo-main{width:82%}
-    .photo-main img{height:330px}
-    .polaroid{width:50%}
-    .polaroid img{height:122px}
-    .sticker{left:0;top:0;padding:9px 13px}
+    .kicker{font-size:.64rem;letter-spacing:.09em;padding:7px 12px 7px 10px;gap:7px}
+    .collage{min-height:424px}
+    .photo-main{
+      width:80%;right:10px;top:34px;
+      border-radius:30px;transform:rotate(.6deg);
+      box-shadow:8px 10px 0 var(--sky);
+    }
+    .photo-main img{height:318px}
+    .polaroid{width:48%;left:2px;bottom:34px;transform:rotate(-3deg)}
+    .polaroid img{height:116px}
+    .polaroid figcaption{padding:6px 2px 3px;font-size:1.08rem;white-space:nowrap}
+    .sticker{left:0;top:0;padding:9px 13px;transform:rotate(-3deg)}
     .sticker b{font-size:.95rem}
-    .pencil-note{font-size:1.25rem;bottom:-8px}
-    .collage .sun-disc{width:88px;height:88px;top:-14px}
+    .pencil-note{font-size:1.22rem;bottom:0;right:4px}
+    .collage .sun-disc{width:80px;height:80px;top:-8px;right:2%}
   }
 
   /* ---------- ticker ---------- */
+  .ticker-clip{overflow:clip;padding:8px 0;margin:-2px 0 -8px;position:relative;z-index:4}
   .ticker{
     background:var(--navy);color:#fff;overflow:hidden;
     border-block:2px solid var(--navy);transform:rotate(-.6deg) scale(1.02);
-    margin:6px 0 -6px;position:relative;z-index:4;
+    position:relative;
   }
   .ticker-track{
     display:flex;gap:0;width:max-content;padding:11px 0;
@@ -247,11 +252,19 @@
 
   /* ---------- school day ---------- */
   .day{background:#fff;border-bottom:2px dashed var(--line)}
+  .swipe-hint{
+    display:none;margin:22px 0 0;font-weight:900;font-size:.82rem;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--sky);
+  }
+  @media (max-width:880px){.swipe-hint{display:block}}
   .day-scroll{
     display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);
-    gap:18px;margin-top:38px;overflow-x:auto;padding:8px 4px 18px;
+    gap:18px;margin-top:18px;overflow-x:auto;padding:8px 4px 18px;
     scroll-snap-type:x mandatory;scrollbar-width:none;
+    overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;
+    scroll-padding-left:4px;max-width:100%;
   }
+  @media (min-width:881px){.day-scroll{margin-top:38px}}
   .day-scroll::-webkit-scrollbar{display:none}
   .moment{
     scroll-snap-align:start;background:var(--paper);border:2px solid var(--navy);
@@ -337,8 +350,8 @@
     transform:rotate(.6deg);position:relative;
   }
   .ledger .tape{
-    position:absolute;top:-15px;left:50%;transform:translateX(-50%) rotate(-2deg);
-    background:rgba(255,197,49,.85);border:1.5px dashed rgba(18,53,91,.45);
+    position:absolute;top:-15px;left:50%;transform:translateX(-50%) rotate(-2deg);z-index:2;
+    background:var(--sun);border:1.5px dashed rgba(18,53,91,.45);
     font-weight:900;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
     color:var(--navy);padding:6px 20px;border-radius:4px;white-space:nowrap;
   }
@@ -350,19 +363,23 @@
     border-bottom:2px dotted rgba(18,53,91,.25);
   }
   .fee-row:last-child{border-bottom:none}
-  .fee-row .what{font-weight:900;color:var(--navy);font-size:1.04rem;line-height:1.3}
+  .fee-row .what{font-weight:900;color:var(--navy);font-size:1.04rem;line-height:1.3;min-width:0}
   .fee-row .what small{display:block;font-weight:700;color:var(--muted);font-size:.84rem;margin-top:2px}
   .fee-row .dots{flex:1;border-bottom:2px dotted rgba(18,53,91,.3);transform:translateY(-4px);min-width:18px}
-  .fee-row .amt{font-family:"Fredoka",sans-serif;font-weight:600;font-size:1.3rem;color:var(--navy);white-space:nowrap}
+  .fee-row .amt{font-family:"Fredoka",sans-serif;font-weight:600;font-size:1.3rem;color:var(--navy);white-space:nowrap;flex:none}
   .fee-row .amt small{font-family:"Nunito",sans-serif;font-size:.76rem;font-weight:900;color:var(--muted)}
   .fee-row.adm{background:var(--sun-soft);border:2px solid var(--navy);border-radius:16px;padding:15px 16px;margin-bottom:6px}
   .fee-row.adm .dots{border-color:rgba(18,53,91,.35)}
   .ledger .fine{margin:16px 0 0;font-size:.88rem;font-weight:700;line-height:1.55;color:var(--muted)}
   .ledger .fine a{color:var(--green-dark);font-weight:900}
   @media (max-width:880px){.fees-grid{grid-template-columns:1fr}}
-  @media (max-width:480px){
-    .fee-row .amt{font-size:1.12rem}
+  @media (max-width:560px){
+    .ledger{transform:none;box-shadow:6px 8px 0 var(--sun);padding:24px 18px 22px;margin-top:10px}
+    .fee-row{gap:8px;padding:14px 0}
+    .fee-row.adm{padding:14px 14px}
+    .fee-row .amt{font-size:1.1rem}
     .fee-row .what{font-size:.98rem}
+    .ledger h3{font-size:1.38rem}
   }
 
   /* ---------- parents ---------- */
@@ -373,9 +390,8 @@
   .letter{
     background:#fff;border:2px solid var(--navy);border-radius:8px 26px 26px 26px;
     padding:clamp(24px,3.5vw,38px);box-shadow:8px 10px 0 var(--sky-soft);
-    background-image:linear-gradient(rgba(14,124,196,.08) 1px,transparent 1px);
-    background-size:100% 32px;background-position:0 14px;
   }
+  @media (max-width:560px){.letter{box-shadow:5px 7px 0 var(--sky-soft)}}
   .letter .dear{font-family:"Caveat",cursive;font-size:1.9rem;font-weight:700;color:var(--sky);line-height:1}
   .letter p{font-weight:600;line-height:1.72;color:#37495E;margin:16px 0 0;font-size:1.02rem}
   .letter p strong{color:var(--navy)}
@@ -426,8 +442,13 @@
   .shot:nth-child(3){transform:rotate(-1.4deg)}
   .shot:nth-child(4){transform:rotate(2.2deg) translateY(16px)}
   @media (max-width:880px){
-    .shots{grid-template-columns:1fr 1fr}
+    .shots{grid-template-columns:1fr 1fr;gap:16px}
     .shot img{height:150px}
+    .shot figcaption{padding:7px 2px 5px;font-size:1.22rem}
+    .shot:nth-child(1){transform:rotate(-1.4deg)}
+    .shot:nth-child(2){transform:rotate(1deg) translateY(8px)}
+    .shot:nth-child(3){transform:rotate(-1deg)}
+    .shot:nth-child(4){transform:rotate(1.3deg) translateY(8px)}
   }
 
   /* ---------- faq + visit ---------- */
@@ -471,9 +492,14 @@
   details p{margin:0 0 18px;font-weight:600;line-height:1.65;color:var(--muted)}
   details p a{color:var(--green-dark);font-weight:900}
   @media (max-width:880px){.faq-grid{grid-template-columns:1fr}}
+  @media (max-width:560px){
+    .visit-card{transform:none;box-shadow:6px 8px 0 var(--sun);padding:24px 20px}
+    .visit-card .big-num{font-size:1.08rem;padding:12px 18px}
+    details{padding:4px 16px}
+  }
 
   /* ---------- footer ---------- */
-  footer{background:var(--navy-2);color:#fff;padding:56px 0 40px;overflow:clip}
+  footer{background:var(--navy-2);color:#fff;padding:56px 0 calc(118px + var(--bottom-pad));overflow:clip}
   .foot-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr) minmax(0,.8fr);gap:36px}
   .foot-brand .name{font-family:"Fredoka",sans-serif;font-weight:600;font-size:2rem;line-height:1.05}
   .foot-brand .name em{font-style:normal;color:var(--sun)}
@@ -586,11 +612,13 @@
   </div>
 
   <!-- TICKER -->
+  <div class="ticker-clip">
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
       <span>Admissions Open 2026&ndash;27 <i>&#10022;</i> Playgroup <i>&#10022;</i> Primary <i>&#10022;</i> Middle <i>&#10022;</i> Matric <i>&#10022;</i> Abbottabad <i>&#10022;</i></span>
       <span>Admissions Open 2026&ndash;27 <i>&#10022;</i> Playgroup <i>&#10022;</i> Primary <i>&#10022;</i> Middle <i>&#10022;</i> Matric <i>&#10022;</i> Abbottabad <i>&#10022;</i></span>
     </div>
+  </div>
   </div>
 
   <!-- SCHOOL DAY -->
@@ -601,6 +629,7 @@
         <h2>From morning assembly<br/>to home time.</h2>
         <p>No rushing, no shouting across corridors. A steady routine children settle into quickly &mdash; and parents can plan their own morning around.</p>
       </div>
+      <p class="swipe-hint">Swipe to see the whole day &rarr;</p>
       <div class="day-scroll">
         <article class="moment">
           <span class="time">7:45 am</span>
