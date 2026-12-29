@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Aesthetics Studio by Dr. Aemen Khalid | Rawalpindi</title>
+<meta name="description" content="Doctor-led aesthetic clinic in Bahria Town Phase 8, Rawalpindi. Skin, laser, facial and injectables consultation. Book on WhatsApp 0330 9042828.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;color:#14333a;background:#fff;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.12;letter-spacing:-.02em}
+a{text-decoration:none;color:inherit}img{display:block;max-width:100%}
+:root{--teal:#0e7c86;--deep:#083f46;--mint:#e6f4f4;--line:#d8e9ea;--mut:#557078}
+.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:11px;min-width:0}
+.mark{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:Manrope;font-weight:800;font-size:19px}
+.logo b{display:block;font-family:Manrope;font-size:16px;white-space:nowrap;color:var(--deep)}
+.logo span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);white-space:nowrap}
+.links{display:flex;gap:26px;font-size:14px;font-weight:600;color:#33565e}
+.links a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:13px 22px;border-radius:999px;background:var(--teal);color:#fff;font-weight:700;font-size:14px;border:1px solid var(--teal);transition:.25s}
+.btn:hover{background:var(--deep);transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--deep);border-color:#bcd8da}
+.burger{display:none;background:none;border:0;font-size:26px;color:var(--deep);cursor:pointer}
+.hero{background:linear-gradient(180deg,#f2fafa,#fff);padding:64px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:16px}
+.hero h1{font-size:clamp(38px,5.4vw,62px);color:var(--deep)}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero p{margin:20px 0 28px;color:var(--mut);font-size:17px;max-width:540px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.trust span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;color:#33565e}
+.hero-img{border-radius:26px;overflow:hidden;box-shadow:0 24px 60px rgba(8,63,70,.16)}
+.hero-img img{width:100%;height:540px;object-fit:cover}
+.note{font-size:12px;color:#7d969d;margin-top:10px}
+section{padding:78px 0}
+.sec-head{max-width:680px;margin-bottom:38px}
+.sec-head h2{font-size:clamp(30px,4vw,44px);color:var(--deep)}
+.sec-head p{color:var(--mut);margin-top:12px}
+.doctor{background:#fff}
+.doc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.doc-img{border-radius:26px;overflow:hidden}
+.doc-img img{width:100%;height:520px;object-fit:cover}
+.doc-card h2{font-size:clamp(32px,4vw,46px);color:var(--deep)}
+.role{color:var(--teal);font-weight:700;margin:10px 0 18px}
+.doc-card p{color:var(--mut);margin-bottom:16px}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+.points div{background:var(--mint);border-radius:14px;padding:16px;font-size:14px;font-weight:600;color:var(--deep)}
+.treat{background:#f4fafa}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(8,63,70,.10)}
+.num{width:44px;height:44px;border-radius:12px;background:var(--mint);color:var(--teal);display:grid;place-items:center;font-family:Manrope;font-weight:800;margin-bottom:18px}
+.card h3{font-size:20px;color:var(--deep);margin-bottom:9px}
+.card p{font-size:14px;color:var(--mut)}
+.card a{display:inline-block;margin-top:16px;font-size:14px;font-weight:700;color:var(--teal);white-space:nowrap}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{border-top:3px solid var(--teal);padding-top:20px}
+.step b{font-family:Manrope;color:var(--teal);font-size:14px;letter-spacing:.1em}
+.step h3{margin:8px 0;color:var(--deep);font-size:19px}
+.step p{font-size:14px;color:var(--mut)}
+.safety{margin-top:36px;background:var(--deep);color:#dff2f2;border-radius:22px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.safety h3{color:#fff;font-size:24px;margin-bottom:10px}
+.safety li{margin-left:18px;margin-bottom:8px;font-size:14px}
+.gallery{background:#f4fafa}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal figure{border-radius:18px;overflow:hidden}
+.gal img{width:100%;height:270px;object-fit:cover;transition:.4s}
+.gal figure:hover img{transform:scale(1.04)}
+.appt-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.info div{border-bottom:1px solid var(--line);padding:18px 0}
+.info b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:5px}
+.info span{font-size:17px;font-weight:600;color:var(--deep)}
+form{background:var(--mint);border-radius:22px;padding:30px}
+form h3{font-size:24px;color:var(--deep);margin-bottom:18px}
+label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px;color:var(--deep)}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #c4dcde;border-radius:12px;font:inherit;font-size:14px;background:#fff}
+form .btn{width:100%;margin-top:20px;cursor:pointer}
+footer{background:var(--deep);color:#cfe8e8;padding:42px 0;font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.float{position:fixed;right:18px;bottom:18px;z-index:60;background:#1faa59;color:#fff;font-weight:700;font-size:14px;padding:13px 20px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.22);white-space:nowrap}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:18px 4%;border-bottom:1px solid var(--line);gap:14px}
+.links.open{display:flex}.burger{display:block}.nav .btn{display:none}
+.hero-grid,.doc-grid,.appt-grid,.safety{grid-template-columns:1fr}
+.grid,.gal{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr 1fr}
+.hero-img img{height:380px}.doc-img img{height:420px}section{padding:56px 0}
+}
+@media(max-width:560px){
+.grid,.gal,.process-grid,.points{grid-template-columns:1fr}
+.logo b{font-size:14px}.hero{padding:42px 0 50px}.actions .btn{flex:1}
+.gal img{height:230px}
+}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><span class="mark">A</span><span><b>The Aesthetics Studio</b><span>By Dr. Aemen Khalid</span></span></a>
+<nav class="links" id="links"><a href="#doctor">Doctor</a><a href="#treatments">Treatments</a><a href="#process">Consultation</a><a href="#gallery">Gallery</a><a href="#appointment">Appointment</a></nav>
+<a class="btn" href="https://wa.me/923309042828?text=Assalamualaikum%2C%20I%20would%20like%20to%20book%20a%20consultation%20at%20The%20Aesthetics%20Studio.">Book on WhatsApp</a>
+<button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<div class="eyebrow">Bahria Town Phase 8, Rawalpindi</div>
+<h1>Doctor-led skin care, <em>planned around you.</em></h1>
+<p>The Aesthetics Studio by Dr. Aemen Khalid offers general aesthetic services for skin, laser and facial care — starting with a consultation, so suitability and options are discussed before any treatment is decided.</p>
+<div class="actions"><a class="btn" href="#appointment">Book a Consultation</a><a class="btn ghost" href="#treatments">View Treatments</a></div>
+<div class="trust"><span>Consultation first</span><span>Doctor-led clinic</span><span>WhatsApp 0330 9042828</span></div>
+</div>
+<div><div class="hero-img"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=1200&auto=format&fit=crop" alt="Illustrative facial skin treatment"></div>
+<p class="note">Illustrative image — not a photograph of this clinic or its patients.</p></div>
+</div></div>
+
+<section class="doctor" id="doctor"><div class="wrap doc-grid reveal">
+<div><div class="doc-img"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=1000&auto=format&fit=crop" alt="Illustrative doctor portrait"></div>
+<p class="note">Illustrative image — not a photograph of Dr. Aemen Khalid. Her own photo can be added here.</p></div>
+<div class="doc-card">
+<div class="eyebrow">Meet Your Doctor</div>
+<h2>Dr. Aemen Khalid</h2>
+<div class="role">Founder, The Aesthetics Studio — Rawalpindi</div>
+<p>Every visit begins with a conversation. Dr. Aemen Khalid listens to your concern, looks at your skin, and explains which general aesthetic options may be suitable for you — and which may not be.</p>
+<p>There is no pressure to decide on the spot. You can ask questions, understand the process and aftercare, and take time before choosing any treatment.</p>
+<div class="points"><div>Personal skin assessment</div><div>Honest, plain-language advice</div><div>Suitability checked first</div><div>Aftercare explained clearly</div></div>
+<a class="btn" href="https://wa.me/923309042828?text=Assalamualaikum%2C%20I%20would%20like%20a%20consultation%20with%20Dr.%20Aemen%20Khalid.">Consult Dr. Aemen</a>
+</div></div></section>
+
+<section class="treat" id="treatments"><div class="wrap">
+<div class="sec-head reveal"><div class="eyebrow">Treatments</div><h2>General aesthetic services</h2>
+<p>Treatment suitability varies from person to person. What is appropriate for your skin is confirmed during your consultation. Individual experiences and outcomes vary, and no specific result is promised.</p></div>
+<div class="grid">
+<article class="card reveal"><div class="num">01</div><h3>Skin Consultation</h3><p>A one-to-one discussion of your skin concern, history and goals, with general guidance on suitable next steps.</p><a href="#appointment">Book consultation</a></article>
+<article class="card reveal"><div class="num">02</div><h3>Facial Treatments</h3><p>Cleansing and hydrating facial care aimed at supporting a fresher, well-cared-for look, chosen for your skin type.</p><a href="#appointment">Ask on WhatsApp</a></article>
+<article class="card reveal"><div class="num">03</div><h3>Laser Services</h3><p>Laser-based services discussed after assessment of your skin and the area concerned, with preparation and aftercare explained.</p><a href="#appointment">Ask on WhatsApp</a></article>
+<article class="card reveal"><div class="num">04</div><h3>Skin Rejuvenation Care</h3><p>General treatments and routines that support skin texture and tone, planned gradually around your skin's response.</p><a href="#appointment">Book consultation</a></article>
+<article class="card reveal"><div class="num">05</div><h3>Injectables Consultation</h3><p>Questions about injectable options are discussed in consultation only, including suitability, possible risks and alternatives, before any decision is made.</p><a href="#appointment">Book consultation</a></article>
+<article class="card reveal"><div class="num">06</div><h3>Skincare Guidance</h3><p>Simple, practical guidance on cleansing, sun protection and daily care to support your skin between visits.</p><a href="#appointment">Ask on WhatsApp</a></article>
+</div></div></section>
+
+<section id="process"><div class="wrap">
+<div class="sec-head reveal"><div class="eyebrow">Safety &amp; Process</div><h2>How your visit works</h2>
+<p>A calm, step-by-step process — so you always know what happens next and can decide in your own time.</p></div>
+<div class="process-grid">
+<div class="step reveal"><b>STEP 01</b><h3>Book</h3><p>Message us on WhatsApp at 0330 9042828 to arrange a consultation time that suits you.</p></div>
+<div class="step reveal"><b>STEP 02</b><h3>Consult</h3><p>Dr. Aemen Khalid assesses your skin, asks about your history and discusses suitable options.</p></div>
+<div class="step reveal"><b>STEP 03</b><h3>Decide</h3><p>Benefits, limitations, possible risks and aftercare are explained. Nothing proceeds without your agreement.</p></div>
+<div class="step reveal"><b>STEP 04</b><h3>Follow Up</h3><p>You receive clear aftercare guidance and can message the clinic with questions after your visit.</p></div>
+</div>
+<div class="safety reveal">
+<div><h3>Our safety approach</h3><p style="font-size:14px">Aesthetic treatments are medical in nature and are never one-size-fits-all. That is why assessment comes before treatment at The Aesthetics Studio.</p></div>
+<ul>
+<li>Suitability is assessed individually, every time</li>
+<li>Possible risks and downtime are discussed beforehand</li>
+<li>You are told honestly if a treatment is not right for you</li>
+<li>No outcome is guaranteed — results vary by person</li>
+</ul>
+</div>
+</div></section>
+
+<section class="gallery" id="gallery"><div class="wrap">
+<div class="sec-head reveal"><div class="eyebrow">Gallery</div><h2>A calm, clinical setting</h2>
+<p>Illustrative images of aesthetic and skin care. These are not photographs of this clinic, its team or its patients.</p></div>
+<div class="gal">
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?q=80&w=900&auto=format&fit=crop" alt="Illustrative skin treatment"></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=900&auto=format&fit=crop" alt="Illustrative spa treatment room"></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=900&auto=format&fit=crop" alt="Illustrative relaxation treatment"></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=900&auto=format&fit=crop" alt="Illustrative skincare serum"></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=900&auto=format&fit=crop" alt="Illustrative wellness treatment"></figure>
+<figure class="reveal"><img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=900&auto=format&fit=crop" alt="Illustrative skincare products"></figure>
+</div></div></section>
+
+<section id="appointment"><div class="wrap appt-grid">
+<div class="reveal">
+<div class="eyebrow">Appointment</div>
+<h2 style="font-size:clamp(30px,4vw,44px);color:var(--deep)">Book your consultation</h2>
+<p style="color:var(--mut);margin-top:12px">Send a WhatsApp message or use the form — it opens WhatsApp with your details ready to send. The clinic will confirm your appointment time.</p>
+<div class="info">
+<div><b>WhatsApp</b><span><a href="https://wa.me/923309042828">0330 9042828</a></span></div>
+<div><b>Clinic Address</b><span>Plaza 35, Abubakar Avenue, Phase 8, Bahria Town, Rawalpindi</span></div>
+<div><b>Doctor</b><span>Dr. Aemen Khalid</span></div>
+</div></div>
+<form id="bookForm" class="reveal">
+<h3>Request an appointment</h3>
+<label for="name">Your name</label><input id="name" required placeholder="Full name">
+<label for="service">I am interested in</label>
+<select id="service"><option>Skin consultation</option><option>Facial treatments</option><option>Laser services</option><option>Skin rejuvenation care</option><option>Injectables consultation</option><option>Skincare guidance</option></select>
+<label for="msg">Your message</label><textarea id="msg" rows="3" placeholder="Preferred day or time, and your concern"></textarea>
+<button class="btn" type="submit">Send via WhatsApp</button>
+<p class="note">This form does not collect medical records. Please share health details only during your consultation.</p>
+</form>
+</div></section>
+
+<footer><div class="wrap foot">
+<div><b style="color:#fff;font-family:Manrope">The Aesthetics Studio</b><br>By Dr. Aemen Khalid, Rawalpindi</div>
+<div>Plaza 35, Abubakar Avenue, Phase 8,<br>Bahria Town, Rawalpindi</div>
+<div>WhatsApp: <a href="https://wa.me/923309042828">0330 9042828</a><br><span style="font-size:12px">Demo website — details to be confirmed by the clinic.</span></div>
+</div></footer>
+<a class="float" href="https://wa.me/923309042828?text=Assalamualaikum%2C%20I%20would%20like%20to%20book%20a%20consultation.">WhatsApp Us</a>
+<script>
+var b=document.getElementById('burger'),l=document.getElementById('links');
+b.onclick=function(){l.classList.toggle('open')};
+l.querySelectorAll('a').forEach(function(a){a.onclick=function(){l.classList.remove('open')}});
+document.getElementById('bookForm').onsubmit=function(e){e.preventDefault();
+var t='Assalamualaikum, I am '+document.getElementById('name').value+'. I would like to book: '+document.getElementById('service').value+'. '+document.getElementById('msg').value;
+window.open('https://wa.me/923309042828?text='+encodeURIComponent(t),'_blank')};
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add('in')})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script></body></html>
