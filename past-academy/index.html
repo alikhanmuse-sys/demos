@@ -103,8 +103,11 @@ footer b{font-size:24px}footer b span{color:#ff5a4e}footer p{color:#bbb;margin-t
 .herogrid,.split{grid-template-columns:1fr}.heroimg img{height:320px}.herocard{left:14px}
 nav{display:none}.searchwrap{max-width:none}}
 @media(max-width:620px){
-.bar{flex-wrap:wrap;padding:12px 14px;gap:10px}.logo b{font-size:24px}.explore{padding:9px 12px}
-.applytop{display:none}.searchwrap{order:3;flex-basis:100%}
+.bar{flex-wrap:wrap;padding:9px 14px;gap:8px 10px}.logo b{font-size:22px}.logo small{font-size:8px;letter-spacing:.18em}
+.explore{margin-left:auto;padding:7px 13px;font-size:14px;line-height:1.2}
+.applytop{display:none}header .searchwrap{order:3;flex-basis:100%}
+header .search input{padding:7px 14px;font-size:14px}
+header .search button{width:42px}header .search button svg{width:16px;height:16px}
 .herogrid{padding:38px 16px 44px;gap:30px}.wrap{padding:0 16px}section{padding:40px 0}
 .grid,.catgrid,.whygrid,.gal{grid-template-columns:1fr}.card .thumb{height:170px}
 .hero h1{font-size:38px}.herocard{position:static;margin-top:14px;max-width:none;box-shadow:0 8px 22px rgba(0,0,0,.1)}
@@ -117,7 +120,7 @@ nav{display:none}.searchwrap{max-width:none}}
   <button class="explore" onclick="document.getElementById('catmenu').classList.toggle('on')">Explore ▾</button>
   <div class="searchwrap">
     <form class="search" onsubmit="return doSearch('topq')">
-      <input id="topq" type="search" placeholder="What do you want to learn?" autocomplete="off" oninput="suggest(this,'topsug')">
+      <input id="topq" type="search" placeholder="Search courses" autocomplete="off" oninput="suggest(this,'topsug')">
       <button aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16 L22 22"/></svg></button>
     </form>
     <div class="suggest" id="topsug"></div>
